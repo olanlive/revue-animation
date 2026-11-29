@@ -7,6 +7,9 @@ Hors périmètre / déjà couvert ailleurs : 3D/VFX généraliste (voir `olanliv
 
 | Date | Découverte | Tags | Lien officiel | Ancre sur le site |
 |---|---|---|---|---|
+| 2026-11-29 | CS2 Rigs 0.5.0-alpha (rig complet 71 contrôleurs) | open-source, blender-addon, rigging, ik-fk, game, emerging | https://github.com/cravvnn/CS2-Rigs/releases/tag/v0.5.0-alpha | https://olanlive.github.io/revue-animation/#2026-11-29-cs2-rigs-0-5-0-alpha-rig-complet-71-controleurs |
+| 2026-11-29 | Pulse Sync 1.2.0 (animer sur le rythme) | open-source, blender-addon, keyframing, animation, emerging | https://github.com/flo06-blip/pulse-sync/releases/tag/v1.2.0 | https://olanlive.github.io/revue-animation/#2026-11-29-pulse-sync-1-2-0-animer-sur-le-rythme |
+| 2026-11-29 | Gacha Setup 3.9.2 (auto-rig et facerig de persos gacha) | open-source, blender-addon, rigging, auto-rig, facial | https://github.com/PaoloESAN/gacha-setup/releases/tag/v3.9.2 | https://olanlive.github.io/revue-animation/#2026-11-29-gacha-setup-3-9-2-auto-rig-et-facerig-de-persos-gacha |
 | 2026-11-28 | BlendCap 1.1 (mocap vidéo multi-caméra) | open-source, blender-addon, mocap, capture-video, facial | https://github.com/Arcomade/BlendCap/releases/tag/v1.1.0 | https://olanlive.github.io/revue-animation/#2026-11-28-blendcap-1-1-mocap-video-multi-camera |
 | 2026-11-28 | Retarget 6.0.0 (intégration CloudRig) | open-source, blender-addon, retargeting, rigging, cleanup | https://extensions.blender.org/add-ons/retarget/ | https://olanlive.github.io/revue-animation/#2026-11-28-retarget-6-0-0-integration-cloudrig |
 | 2026-11-28 | callable-lipsync (voix → visage ARKit en streaming) | open-source, lip-sync, facial, ia, local, emerging | https://github.com/callabledev/callable-lipsync | https://olanlive.github.io/revue-animation/#2026-11-28-callable-lipsync-voix-visage-arkit-en-streaming |

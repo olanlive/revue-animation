@@ -3981,5 +3981,66 @@
       "label_en": "GitHub — 'blender animation addon' search sorted by update",
       "url": "https://github.com/search?q=blender+animation+addon&type=repositories&s=updated&o=desc"
     }
+  },
+  {
+    "date": "2026-11-29",
+    "name": "CS2 Rigs 0.5.0-alpha (rig complet 71 contrôleurs)",
+    "name_en": "CS2 Rigs 0.5.0-alpha (71-control full-body rig)",
+    "summary": "Extension Blender 5.3 (MIT, Windows) sortie le 28 nov. : elle importe les agents de Counter-Strike 2 depuis ton install du jeu et construit un rig de 71 contrôleurs (IK/FK, doigts, regard, clignement) avec bascule Rig/Clip pour enchaîner les clips du jeu.",
+    "summary_en": "Blender 5.3 extension (MIT, Windows) released Nov 28: imports Counter-Strike 2 agents from your own game install and builds a 71-control rig (IK/FK, fingers, eye target, blink) with a Rig/Clip mode switch to chain the game's clips.",
+    "url": "https://github.com/cravvnn/CS2-Rigs/releases/tag/v0.5.0-alpha",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "rigging",
+      "ik-fk",
+      "game",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — recherche « blender rig » triée par mise à jour",
+      "label_en": "GitHub — 'blender rig' search sorted by update",
+      "url": "https://github.com/search?q=blender+rig&type=repositories&s=updated&o=desc"
+    }
+  },
+  {
+    "date": "2026-11-29",
+    "name": "Pulse Sync 1.2.0 (animer sur le rythme)",
+    "name_en": "Pulse Sync 1.2.0 (animate to the beat)",
+    "summary": "Add-on Blender 4.2+ (GPL-3.0) publié le 28 nov., 1.2.0 le 29 : clic droit sur n'importe quelle propriété, elle réagit en direct à un BPM ou à une bande de fréquences d'un fichier audio, puis tu bakes le tout en vraies keyframes.",
+    "summary_en": "Blender 4.2+ add-on (GPL-3.0) published Nov 28, 1.2.0 on Nov 29: right-click any property and it reacts live to a BPM or a frequency band of an audio file, then you bake it all into real keyframes.",
+    "url": "https://github.com/flo06-blip/pulse-sync/releases/tag/v1.2.0",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "keyframing",
+      "animation",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — recherche « blender animation addon » triée par mise à jour",
+      "label_en": "GitHub — 'blender animation addon' search sorted by update",
+      "url": "https://github.com/search?q=blender+animation+addon&type=repositories&s=updated&o=desc"
+    }
+  },
+  {
+    "date": "2026-11-29",
+    "name": "Gacha Setup 3.9.2 (auto-rig et facerig de persos gacha)",
+    "name_en": "Gacha Setup 3.9.2 (auto-rig and face rig for gacha characters)",
+    "summary": "Add-on Blender 5.2+ (GPL-3.0) qui rigge automatiquement les persos de Genshin, Honkai… avec facerig et shaders. La série 3.9 (18-28 nov.) unifie couches de rig et réglages, ajoute un mode animé pour tous les jeux et un nouveau facerig pour HI3.",
+    "summary_en": "Blender 5.2+ add-on (GPL-3.0) that auto-rigs Genshin, Honkai… characters with face rig and shaders. The 3.9 series (Nov 18-28) unifies rig layers and settings, adds an animated mode for every game and a new face rig for HI3.",
+    "url": "https://github.com/PaoloESAN/gacha-setup/releases/tag/v3.9.2",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "rigging",
+      "auto-rig",
+      "facial"
+    ],
+    "source": {
+      "label": "GitHub — recherche « blender rig » triée par mise à jour",
+      "label_en": "GitHub — 'blender rig' search sorted by update",
+      "url": "https://github.com/search?q=blender+rig&type=repositories&s=updated&o=desc"
+    }
   }
 ]

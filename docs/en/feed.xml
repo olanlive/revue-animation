@@ -5,8 +5,45 @@
     <link>https://olanlive.github.io/revue-animation/en/</link>
     <description>Animation watch — open source software, Blender animation add-ons, rigging, mocap and video capture, 2D animation (Grease Pencil, OpenToonz, Krita…).</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 09:51:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:51:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-animation/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>CS2 Rigs 0.5.0-alpha (71-control full-body rig)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-11-29-cs2-rigs-0-5-0-alpha-rig-complet-71-controleurs</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-29-cs2-rigs-0-5-0-alpha-rig-complet-71-controleurs</guid>
+      <pubDate>Sun, 29 Nov 2026 09:51:00 +0100</pubDate>
+      <description>Blender 5.3 extension (MIT, Windows) released Nov 28: imports Counter-Strike 2 agents from your own game install and builds a 71-control rig (IK/FK, fingers, eye target, blink) with a Rig/Clip mode switch to chain the game's clips.</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>rigging</category>
+      <category>ik-fk</category>
+      <category>game</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Pulse Sync 1.2.0 (animate to the beat)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-11-29-pulse-sync-1-2-0-animer-sur-le-rythme</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-29-pulse-sync-1-2-0-animer-sur-le-rythme</guid>
+      <pubDate>Sun, 29 Nov 2026 09:51:00 +0100</pubDate>
+      <description>Blender 4.2+ add-on (GPL-3.0) published Nov 28, 1.2.0 on Nov 29: right-click any property and it reacts live to a BPM or a frequency band of an audio file, then you bake it all into real keyframes.</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>keyframing</category>
+      <category>animation</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Gacha Setup 3.9.2 (auto-rig and face rig for gacha characters)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-11-29-gacha-setup-3-9-2-auto-rig-et-facerig-de-persos-gacha</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-29-gacha-setup-3-9-2-auto-rig-et-facerig-de-persos-gacha</guid>
+      <pubDate>Sun, 29 Nov 2026 09:51:00 +0100</pubDate>
+      <description>Blender 5.2+ add-on (GPL-3.0) that auto-rigs Genshin, Honkai… characters with face rig and shaders. The 3.9 series (Nov 18-28) unifies rig layers and settings, adds an animated mode for every game and a new face rig for HI3.</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>rigging</category>
+      <category>auto-rig</category>
+      <category>facial</category>
+    </item>
     <item>
       <title>BlendCap 1.1 (multi-camera video mocap)</title>
       <link>https://olanlive.github.io/revue-animation/en/#2026-11-28-blendcap-1-1-mocap-video-multi-camera</link>
@@ -1202,44 +1239,6 @@
       <category>auto-rig</category>
       <category>animation</category>
       <category>web</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Chimera (text prompt → animation on your skeleton)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-10-31-chimera-prompt-texte-animation-sur-ton-squelette</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-10-31-chimera-prompt-texte-animation-sur-ton-squelette</guid>
-      <pubDate>Sat, 31 Oct 2026 09:51:00 +0100</pubDate>
-      <description>Released Oct 30 under MIT: from a 3D model and a prompt, LTX-2.5 generates a motion video, then Chimera fits the original rig to it (even a 35-bone creature) and exports GLB, FBX and BVH. Open-weight models via local ComfyUI, tested on 16 GB VRAM.</description>
-      <category>open-source</category>
-      <category>ia</category>
-      <category>mocap</category>
-      <category>creature</category>
-      <category>comfyui</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Stick Figure Studio (rigged 2D animation in the browser)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-10-31-stick-figure-studio-animation-2d-riggee-dans-le-navigateur</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-10-31-stick-figure-studio-animation-2d-riggee-dans-le-navigateur</guid>
-      <pubDate>Sat, 31 Oct 2026 09:51:00 +0100</pubDate>
-      <description>Created Oct 30, MIT: a 2D animation studio in a single index.html, offline and dependency-free. A stick figure acts as the hidden rig under your artwork, with IK, timeline, camera, sound and MP4 export, plus an MCP server so an AI agent can drive scenes.</description>
-      <category>open-source</category>
-      <category>2d</category>
-      <category>rigging</category>
-      <category>web</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>LAK 2.0.0 (inspect a mocap clip in the browser)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-10-30-lak-2-0-0-inspecter-un-clip-de-mocap-dans-le-navigateur</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-10-30-lak-2-0-0-inspecter-un-clip-de-mocap-dans-le-navigateur</guid>
-      <pubDate>Fri, 30 Oct 2026 09:51:00 +0100</pubDate>
-      <description>First public release (Oct 29), Apache-2.0: open an FBX or GLB clip (mocap, keyframed or AI), step through it with joint trails, let it flag pops, jitter and rotation flips, then trim and re-export it. Everything stays on your device.</description>
-      <category>open-source</category>
-      <category>mocap</category>
-      <category>web</category>
-      <category>animation</category>
-      <category>cleanup</category>
       <category>emerging</category>
     </item>
   </channel>

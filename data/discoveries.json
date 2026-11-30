@@ -4042,5 +4042,110 @@
       "label_en": "GitHub — 'blender rig' search sorted by update",
       "url": "https://github.com/search?q=blender+rig&type=repositories&s=updated&o=desc"
     }
+  },
+  {
+    "date": "2026-11-30",
+    "name": "BlenderGameRig 1.8.2 (Rigify pour le jeu, hiérarchie d'os intacte)",
+    "name_en": "BlenderGameRig 1.8.2 (Rigify for games, bone hierarchy kept intact)",
+    "summary": "Fork de Rigify (GPL-3.0) pensé pour le jeu : il génère un rig IK/FK sans ajouter d'os de déformation ni toucher aux noms et à la hiérarchie d'origine. La série 1.8 (27 nov.) supporte Blender 5.3 et restaure actions/NLA quand tu régénères le rig.",
+    "summary_en": "A Rigify fork (GPL-3.0) built for games: it generates an IK/FK rig without adding deform bones or touching the original bone names and hierarchy. The 1.8 series (Nov 27) supports Blender 5.3 and restores actions/NLA when you regenerate the rig.",
+    "url": "https://github.com/SAM-tak/BlenderGameRig/releases/tag/v1.8.2",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "rigging",
+      "rigify",
+      "ik-fk",
+      "game"
+    ],
+    "source": {
+      "label": "Fil X — @dextune",
+      "label_en": "X feed — @dextune",
+      "url": "https://x.com/dextune/status/2126911535213576228"
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "name": "Bob's Rig 0.2.1 (contrôles d'anim autour du squelette de jeu)",
+    "name_en": "Bob's Rig 0.2.1 (animation controls around your game skeleton)",
+    "summary": "Extension Blender 5.2+ gratuite (GPL-3.0, 28 nov.) qui pose des contrôles d'animation autour de ton squelette existant : IK bras/jambes avec étirement, contact auto pieds et orteils au sol, mode Animation Offset, puis bake sur le squelette de jeu d'origine.",
+    "summary_en": "Free Blender 5.2+ extension (GPL-3.0, Nov 28) that builds animation controls around your existing skeleton: arm/leg IK with stretch, automatic foot and toe floor contact, an Animation Offset mode, then a bake back onto the original game skeleton.",
+    "url": "https://github.com/KingBobVideos/bobs-rig/releases/tag/v0.2.1",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "rigging",
+      "ik-fk",
+      "game",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — recherche « blender rig » triée par mise à jour",
+      "label_en": "GitHub — 'blender rig' search sorted by update",
+      "url": "https://github.com/search?q=blender+rig&type=repositories&s=updated&o=desc"
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "name": "RGB MoCap for Mac (mocap vidéo locale sur Apple Silicon)",
+    "name_en": "RGB MoCap for Mac (local video mocap on Apple Silicon)",
+    "summary": "Portage macOS de RGB MoCap (déjà vu le 28 oct.), sous MIT, poids des modèles sous leurs propres licences : vidéo → animation 3D avec GVHMR via Metal, sans CUDA ni cloud, mains, pieds, multi-personnes, export FBX/BVH/.blend et stream d'os vers Blender. Mis à jour le 30 nov.",
+    "summary_en": "macOS port of RGB MoCap (already covered Oct 28), MIT-licensed, model weights under their own licenses: video → 3D animation with GVHMR on Metal, no CUDA or cloud, hands, feet, multi-person, FBX/BVH/.blend export and bone streaming to Blender. Updated Nov 30.",
+    "url": "https://github.com/Deexv/RGBmocap-mac-version",
+    "tags": [
+      "open-source",
+      "mocap",
+      "capture-video",
+      "local",
+      "retargeting",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — recherche « motion capture » triée par mise à jour",
+      "label_en": "GitHub — 'motion capture' search sorted by update",
+      "url": "https://github.com/search?q=motion+capture&type=repositories&s=updated&o=desc"
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "name": "talkinghead (une photo + une voix → visage lip-syncé en temps réel)",
+    "name_en": "talkinghead (one photo + one voice → real-time lip-synced face)",
+    "summary": "Modèle de lip-sync ouvert (Apache-2.0, publié fin nov.) : il anime une photo à partir d'un clip de parole, en temps réel sur un portable, avec un téléchargement d'environ 170 Mo. CLI Python et démo dans le navigateur ; entraîné sur l'anglais et le népalais.",
+    "summary_en": "Open lip-sync model (Apache-2.0, released late Nov) that animates one photo from a speech clip, in real time on a laptop, from a download of about 170 MB. Python CLI and an in-browser demo; trained on English and Nepali.",
+    "url": "https://github.com/Ampixa/talkinghead",
+    "tags": [
+      "open-source",
+      "lip-sync",
+      "facial",
+      "ia",
+      "local",
+      "emerging"
+    ],
+    "source": {
+      "label": "Fil X — @SD_Tutorial",
+      "label_en": "X feed — @SD_Tutorial",
+      "url": "https://x.com/SD_Tutorial/status/2126942005880373444"
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "name": "Make It Alive 1.0.2 (un prompt → des clés sur le rig, IA en local)",
+    "name_en": "Make It Alive 1.0.2 (a prompt → keyframes on the rig, local AI)",
+    "summary": "Payant (12 $, 9 $ jusqu'au 1er déc.) : add-on Blender où tu tapes « fais un salto » et un petit LLM local (Qwen3.5 via llama.cpp) pose de vraies clés éditables sur le rig. Humains, quadrupèdes, véhicules ; pas de doigts ni de visage. Windows seulement.",
+    "summary_en": "Paid ($12, $9 until Dec 1): a Blender add-on where you type “do a backflip” and a small local LLM (Qwen3.5 via llama.cpp) writes real, editable keyframes on the rig. Humans, quadrupeds, vehicles; no fingers or faces. Windows only.",
+    "url": "https://blender.megistestudio.com/make-it-alive/",
+    "tags": [
+      "payant",
+      "blender-addon",
+      "animation",
+      "ia",
+      "local",
+      "keyframing"
+    ],
+    "source": {
+      "label": "Mastodon — @megistestudio, 28 nov.",
+      "label_en": "Mastodon — @megistestudio, Nov 28",
+      "url": "https://mastodon.social/@megistestudio/117694345696692459"
+    }
   }
 ]

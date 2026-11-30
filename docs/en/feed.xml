@@ -5,8 +5,73 @@
     <link>https://olanlive.github.io/revue-animation/en/</link>
     <description>Animation watch — open source software, Blender animation add-ons, rigging, mocap and video capture, 2D animation (Grease Pencil, OpenToonz, Krita…).</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:51:00 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 09:51:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-animation/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>BlenderGameRig 1.8.2 (Rigify for games, bone hierarchy kept intact)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-11-30-blendergamerig-1-8-2-rigify-pour-le-jeu-hierarchie-d-os-intacte</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-30-blendergamerig-1-8-2-rigify-pour-le-jeu-hierarchie-d-os-intacte</guid>
+      <pubDate>Mon, 30 Nov 2026 09:51:00 +0100</pubDate>
+      <description>A Rigify fork (GPL-3.0) built for games: it generates an IK/FK rig without adding deform bones or touching the original bone names and hierarchy. The 1.8 series (Nov 27) supports Blender 5.3 and restores actions/NLA when you regenerate the rig.</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>rigging</category>
+      <category>rigify</category>
+      <category>ik-fk</category>
+      <category>game</category>
+    </item>
+    <item>
+      <title>Bob's Rig 0.2.1 (animation controls around your game skeleton)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-11-30-bob-s-rig-0-2-1-controles-d-anim-autour-du-squelette-de-jeu</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-30-bob-s-rig-0-2-1-controles-d-anim-autour-du-squelette-de-jeu</guid>
+      <pubDate>Mon, 30 Nov 2026 09:51:00 +0100</pubDate>
+      <description>Free Blender 5.2+ extension (GPL-3.0, Nov 28) that builds animation controls around your existing skeleton: arm/leg IK with stretch, automatic foot and toe floor contact, an Animation Offset mode, then a bake back onto the original game skeleton.</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>rigging</category>
+      <category>ik-fk</category>
+      <category>game</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>RGB MoCap for Mac (local video mocap on Apple Silicon)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-11-30-rgb-mocap-for-mac-mocap-video-locale-sur-apple-silicon</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-30-rgb-mocap-for-mac-mocap-video-locale-sur-apple-silicon</guid>
+      <pubDate>Mon, 30 Nov 2026 09:51:00 +0100</pubDate>
+      <description>macOS port of RGB MoCap (already covered Oct 28), MIT-licensed, model weights under their own licenses: video → 3D animation with GVHMR on Metal, no CUDA or cloud, hands, feet, multi-person, FBX/BVH/.blend export and bone streaming to Blender. Updated Nov 30.</description>
+      <category>open-source</category>
+      <category>mocap</category>
+      <category>capture-video</category>
+      <category>local</category>
+      <category>retargeting</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>talkinghead (one photo + one voice → real-time lip-synced face)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-11-30-talkinghead-une-photo-une-voix-visage-lip-synce-en-temps-reel</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-30-talkinghead-une-photo-une-voix-visage-lip-synce-en-temps-reel</guid>
+      <pubDate>Mon, 30 Nov 2026 09:51:00 +0100</pubDate>
+      <description>Open lip-sync model (Apache-2.0, released late Nov) that animates one photo from a speech clip, in real time on a laptop, from a download of about 170 MB. Python CLI and an in-browser demo; trained on English and Nepali.</description>
+      <category>open-source</category>
+      <category>lip-sync</category>
+      <category>facial</category>
+      <category>ia</category>
+      <category>local</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Make It Alive 1.0.2 (a prompt → keyframes on the rig, local AI)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-11-30-make-it-alive-1-0-2-un-prompt-des-cles-sur-le-rig-ia-en-local</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-30-make-it-alive-1-0-2-un-prompt-des-cles-sur-le-rig-ia-en-local</guid>
+      <pubDate>Mon, 30 Nov 2026 09:51:00 +0100</pubDate>
+      <description>Paid ($12, $9 until Dec 1): a Blender add-on where you type “do a backflip” and a small local LLM (Qwen3.5 via llama.cpp) writes real, editable keyframes on the rig. Humans, quadrupeds, vehicles; no fingers or faces. Windows only.</description>
+      <category>payant</category>
+      <category>blender-addon</category>
+      <category>animation</category>
+      <category>ia</category>
+      <category>local</category>
+      <category>keyframing</category>
+    </item>
     <item>
       <title>CS2 Rigs 0.5.0-alpha (71-control full-body rig)</title>
       <link>https://olanlive.github.io/revue-animation/en/#2026-11-29-cs2-rigs-0-5-0-alpha-rig-complet-71-controleurs</link>
@@ -1177,68 +1242,6 @@
       <category>blender-addon</category>
       <category>rigging</category>
       <category>ik-fk</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>FBones 0.9.4 beta (offline 2D skeletal editor)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-01-fbones-0-9-4-beta-editeur-2d-squelettal-hors-ligne</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-01-fbones-0-9-4-beta-editeur-2d-squelettal-hors-ligne</guid>
-      <pubDate>Sun, 01 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Published Oct 31 under MIT: a 2D skeletal animation editor for Windows, macOS and Linux, no account or cloud. Bones, meshes, weights, constraints, dopesheet and graph editor; aims for Spine 4.3 compatibility, still partial (early beta).</description>
-      <category>open-source</category>
-      <category>2d</category>
-      <category>rigging</category>
-      <category>skeletal</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Mamulengo 0.2.0 (2D skeletal animation for Godot, AI-drivable)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-01-mamulengo-0-2-0-animation-2d-squelettale-pour-godot-pilotable-par-ia</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-01-mamulengo-0-2-0-animation-2d-squelettale-pour-godot-pilotable-par-ia</guid>
-      <pubDate>Sun, 01 Nov 2026 09:51:00 +0100</pubDate>
-      <description>v0.2.0 from Oct 30, MIT: rig from a layered PSD, animate on a timeline, and an MCP server lets an AI agent move bones live. A C++ core plays characters in Godot 4.5+ and the browser (WebAssembly), and reads and writes Spine 4.3 projects.</description>
-      <category>open-source</category>
-      <category>2d</category>
-      <category>rigging</category>
-      <category>godot</category>
-      <category>ia</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>MotionBridge (AI video → mocap on your own rig)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-10-31-motionbridge-video-ia-mocap-sur-ton-propre-rig</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-10-31-motionbridge-video-ia-mocap-sur-ton-propre-rig</guid>
-      <pubDate>Sat, 31 Oct 2026 09:51:00 +0100</pubDate>
-      <description>ComfyUI node pack released Oct 30 (Apache-2.0): a MiniMax H3 video or a text prompt (Kimodo) becomes a 77-joint skeleton, cleaned up and retargeted onto any humanoid rig, exported as BLEND/FBX/GLB. Runs locally on 8 GB VRAM; models keep their own licenses.</description>
-      <category>open-source</category>
-      <category>mocap</category>
-      <category>ia</category>
-      <category>retargeting</category>
-      <category>comfyui</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Golden Pose v1 (reference video → poses in Blender)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-10-31-golden-pose-v1-video-de-reference-poses-dans-blender</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-10-31-golden-pose-v1-video-de-reference-poses-dans-blender</guid>
-      <pubDate>Sat, 31 Oct 2026 09:51:00 +0100</pubDate>
-      <description>Out Oct 30: this Blender add-on finds the key poses in a reference video and poses your character with them, fingers included, in FK/IK on Auto-Rig Pro, Rigify or Mixamo rigs, locally on your PC. Paid: $10 launch price on Gumroad.</description>
-      <category>payant</category>
-      <category>blender-addon</category>
-      <category>mocap</category>
-      <category>capture-video</category>
-      <category>posing</category>
-    </item>
-    <item>
-      <title>ActionForge (auto-rig and animation in the browser)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-10-31-actionforge-auto-rig-et-animation-dans-le-navigateur</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-10-31-actionforge-auto-rig-et-animation-dans-le-navigateur</guid>
-      <pubDate>Sat, 31 Oct 2026 09:51:00 +0100</pubDate>
-      <description>Free beta spotted Oct 29, no install or account: load an unrigged GLB/FBX character, it auto-rigs it, you layer Quaternius CC0 clips per body part, fix with IK and export with UE5, Unity, Godot or Blender presets. Proprietary code.</description>
-      <category>gratuit</category>
-      <category>auto-rig</category>
-      <category>animation</category>
-      <category>web</category>
       <category>emerging</category>
     </item>
   </channel>

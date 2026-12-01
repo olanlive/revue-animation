@@ -5,8 +5,79 @@
     <link>https://olanlive.github.io/revue-animation/en/</link>
     <description>Animation watch — open source software, Blender animation add-ons, rigging, mocap and video capture, 2D animation (Grease Pencil, OpenToonz, Krita…).</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 09:51:00 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:51:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-animation/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Video Mocap 0.3.0 (video mocap onto your Rigify or Auto-Rig Pro rig)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-01-video-mocap-0-3-0-mocap-video-sur-ton-rig-rigify-ou-auto-rig-pro</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-01-video-mocap-0-3-0-mocap-video-sur-ton-rig-rigify-ou-auto-rig-pro</guid>
+      <pubDate>Tue, 01 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Blender add-on published Dec 1 (GPL-3.0): a phone or webcam video, analysed locally by MediaPipe, becomes keyframes on your Rigify or Auto-Rig Pro rig, adapted to its proportions, with root motion across the floor and keys on 2s/3s for an anime look.</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>mocap</category>
+      <category>capture-video</category>
+      <category>local</category>
+      <category>retargeting</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>ysc-flowhmr 0.4.0 (FlowHMR video mocap in ComfyUI)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-01-ysc-flowhmr-0-4-0-mocap-video-flowhmr-dans-comfyui</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-01-ysc-flowhmr-0-4-0-mocap-video-flowhmr-dans-comfyui</guid>
+      <pubDate>Tue, 01 Dec 2026 09:51:00 +0100</pubDate>
+      <description>A pack of 69 ComfyUI nodes created Nov 30: an ordinary video becomes SMPL-H motion (joints, GLB) via FlowHMR, locally, with person tracking, finger refinement and ground-contact fixes. Code is Apache-2.0, but the bundled VGGT folder is non-commercial.</description>
+      <category>open-source</category>
+      <category>comfyui</category>
+      <category>mocap</category>
+      <category>capture-video</category>
+      <category>ia</category>
+      <category>local</category>
+      <category>non-commercial</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>FlowHMR-Windows (portable video mocap app, v0.4.1 in the works)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-01-flowhmr-windows-appli-portable-de-mocap-video-v0-4-1-en-preparation</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-01-flowhmr-windows-appli-portable-de-mocap-video-v0-4-1-en-preparation</guid>
+      <pubDate>Tue, 01 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Portable Windows app (Apache-2.0, the FlowHMR team contributes): pick one or more people in a video, rebuild their 3D motion locally (NVIDIA, AMD, Intel or CPU), export retargeted FBX, VMD or VRMA. Version 0.4.1 adds per-bone keyframe reduction.</description>
+      <category>open-source</category>
+      <category>mocap</category>
+      <category>capture-video</category>
+      <category>local</category>
+      <category>retargeting</category>
+      <category>vrm</category>
+      <category>mmd</category>
+    </item>
+    <item>
+      <title>PIX 3D Tracking Realtime 0.1.0 (webcam → shape keys and hands in Blender)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-01-pix-3d-tracking-realtime-0-1-0-webcam-shape-keys-et-mains-dans-blender</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-01-pix-3d-tracking-realtime-0-1-0-webcam-shape-keys-et-mains-dans-blender</guid>
+      <pubDate>Tue, 01 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Released Nov 30 (MIT): a MediaPipe tracker reads face and hands from your webcam, smooths the signal and sends it over UDP to a Blender add-on that live-drives your character's shape keys (jaw, eyes, brows, mouth) and finger bones.</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>mocap</category>
+      <category>facial</category>
+      <category>shape-keys</category>
+      <category>webcam</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>RoAnime (video → Roblox R6 animation in the browser)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-01-roanime-video-animation-roblox-r6-dans-le-navigateur</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-01-roanime-video-animation-roblox-r6-dans-le-navigateur</guid>
+      <pubDate>Tue, 01 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Published Nov 30 (MIT): drop in a video, MediaPipe captures it locally in the browser and a solver retargets it onto Roblox's R6 rig; polish it on a timeline, then export to Roblox Studio. Optional BVH import (GVHMR/ExMR via RGBMocap).</description>
+      <category>open-source</category>
+      <category>mocap</category>
+      <category>capture-video</category>
+      <category>retargeting</category>
+      <category>web</category>
+      <category>game</category>
+      <category>emerging</category>
+    </item>
     <item>
       <title>BlenderGameRig 1.8.2 (Rigify for games, bone hierarchy kept intact)</title>
       <link>https://olanlive.github.io/revue-animation/en/#2026-11-30-blendergamerig-1-8-2-rigify-pour-le-jeu-hierarchie-d-os-intacte</link>
@@ -1183,66 +1254,6 @@
       <category>rigging</category>
       <category>spring-bones</category>
       <category>vrm</category>
-    </item>
-    <item>
-      <title>StableGen 0.4.0 (SkinTokens auto-rig in Blender)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-02-stablegen-0-4-0-auto-rig-skintokens-dans-blender</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-02-stablegen-0-4-0-auto-rig-skintokens-dans-blender</guid>
-      <pubDate>Mon, 02 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Released Oct 28: the StableGen Blender add-on adds “Auto-rig selected character”, skeleton + weights via SkinTokens locally (ComfyUI), then FBX/BVH animation retargeting onto the rig. GPL-3.0 code; some image models are non-commercial.</description>
-      <category>open-source</category>
-      <category>blender</category>
-      <category>rigging</category>
-      <category>ia</category>
-      <category>retargeting</category>
-    </item>
-    <item>
-      <title>bonewright (Rigify auto-rig from a GLB)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-02-bonewright-auto-rig-rigify-depuis-un-glb</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-02-bonewright-auto-rig-rigify-depuis-un-glb</guid>
-      <pubDate>Mon, 02 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Feed it a .glb, get back a skinned Rigify rig, with a gate that rejects bad meshes; humans, quadrupeds, BVH retargeting. MIT + GPL-3.0, Blender 5.2; joint placement via an LLM (~$1/rig) or a free mock mode. Commits up to Nov 2.</description>
-      <category>open-source</category>
-      <category>blender</category>
-      <category>rigging</category>
-      <category>ia</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Humanoid Retargeter 1.2.0 (s&amp;box)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-02-humanoid-retargeter-1-2-0-s-box</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-02-humanoid-retargeter-1-2-0-s-box</guid>
-      <pubDate>Mon, 02 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Nov 1 release: this C# retargeter for the s&amp;box editor (FBX, BVH, glTF, VRM, MMD from Mixamo, Rigify, UE Mannequin…) adds 2D retargeting to sprites, frame baking and twist helpers. Free for non-commercial use, no formal license.</description>
-      <category>gratuit</category>
-      <category>retargeting</category>
-      <category>mocap</category>
-      <category>2d</category>
-      <category>sbox</category>
-    </item>
-    <item>
-      <title>MetaWrap (Blender character → rigged MetaHuman)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-02-metawrap-perso-blender-metahuman-rigge</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-02-metawrap-perso-blender-metahuman-rigge</guid>
-      <pubDate>Mon, 02 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Announced Oct 29: a Blender add-on that wraps an AI character, scan or sculpt onto MetaHuman topology with the real facial rig, transfers textures and sends to Unreal in one click. Paid, $158 (Founder), Windows, Blender 5.0–5.2.</description>
-      <category>payant</category>
-      <category>blender</category>
-      <category>rigging</category>
-      <category>facial</category>
-      <category>unreal</category>
-    </item>
-    <item>
-      <title>BonePilot v5.2.26 (controller navigation for animating in Blender)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-01-bonepilot-v5-2-26-navigation-de-controleurs-pour-animer-dans-blender</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-01-bonepilot-v5-2-26-navigation-de-controleurs-pour-animer-dans-blender</guid>
-      <pubDate>Sun, 01 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Released Nov 1 under MIT: a Blender 5.2+ add-on for faster posing in Pose Mode. One-key IK/FK switch (native snap on Rigify), three pie menus filled from the rig's bone collections, fully rebindable keys and step-by-step undo.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>rigging</category>
-      <category>ik-fk</category>
-      <category>emerging</category>
     </item>
   </channel>
 </rss>

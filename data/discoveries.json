@@ -4147,5 +4147,116 @@
       "label_en": "Mastodon — @megistestudio, Nov 28",
       "url": "https://mastodon.social/@megistestudio/117694345696692459"
     }
+  },
+  {
+    "date": "2026-12-01",
+    "name": "Video Mocap 0.3.0 (mocap vidéo sur ton rig Rigify ou Auto-Rig Pro)",
+    "name_en": "Video Mocap 0.3.0 (video mocap onto your Rigify or Auto-Rig Pro rig)",
+    "summary": "Add-on Blender publié le 1er déc. (GPL-3.0) : une vidéo de téléphone ou de webcam, analysée en local par MediaPipe, devient des clés sur ton rig Rigify ou Auto-Rig Pro, adaptées à ses proportions, avec déplacement au sol (root motion) et clés en « 2s/3s » pour un rendu anime.",
+    "summary_en": "Blender add-on published Dec 1 (GPL-3.0): a phone or webcam video, analysed locally by MediaPipe, becomes keyframes on your Rigify or Auto-Rig Pro rig, adapted to its proportions, with root motion across the floor and keys on 2s/3s for an anime look.",
+    "url": "https://github.com/ArgoVesta07/blender-video-mocap/releases/tag/v0.3.0",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "mocap",
+      "capture-video",
+      "local",
+      "retargeting",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — recherche « mocap » triée par mise à jour",
+      "label_en": "GitHub — 'mocap' search sorted by update",
+      "url": "https://github.com/search?q=mocap&type=repositories&s=updated&o=desc"
+    }
+  },
+  {
+    "date": "2026-12-01",
+    "name": "ysc-flowhmr 0.4.0 (mocap vidéo FlowHMR dans ComfyUI)",
+    "name_en": "ysc-flowhmr 0.4.0 (FlowHMR video mocap in ComfyUI)",
+    "summary": "Pack de 69 nœuds ComfyUI créé le 30 nov. : une vidéo ordinaire devient un mouvement SMPL-H (joints, GLB) via FlowHMR, en local, avec suivi de personnes, affinage des doigts et correction des contacts au sol. Code Apache-2.0, mais le dossier VGGT inclus est non commercial.",
+    "summary_en": "A pack of 69 ComfyUI nodes created Nov 30: an ordinary video becomes SMPL-H motion (joints, GLB) via FlowHMR, locally, with person tracking, finger refinement and ground-contact fixes. Code is Apache-2.0, but the bundled VGGT folder is non-commercial.",
+    "url": "https://github.com/Yscgreedy/ysc-flowhmr",
+    "tags": [
+      "open-source",
+      "comfyui",
+      "mocap",
+      "capture-video",
+      "ia",
+      "local",
+      "non-commercial",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — recherche « motion capture » triée par mise à jour",
+      "label_en": "GitHub — 'motion capture' search sorted by update",
+      "url": "https://github.com/search?q=motion+capture&type=repositories&s=updated&o=desc"
+    }
+  },
+  {
+    "date": "2026-12-01",
+    "name": "FlowHMR-Windows (appli portable de mocap vidéo, v0.4.1 en préparation)",
+    "name_en": "FlowHMR-Windows (portable video mocap app, v0.4.1 in the works)",
+    "summary": "Appli Windows portable (Apache-2.0, l'équipe FlowHMR y contribue) : choisis une ou plusieurs personnes dans une vidéo, reconstruis leur mouvement 3D en local (NVIDIA, AMD, Intel ou CPU), exporte en FBX retargeté, VMD ou VRMA. La 0.4.1 ajoute la réduction de clés par os.",
+    "summary_en": "Portable Windows app (Apache-2.0, the FlowHMR team contributes): pick one or more people in a video, rebuild their 3D motion locally (NVIDIA, AMD, Intel or CPU), export retargeted FBX, VMD or VRMA. Version 0.4.1 adds per-bone keyframe reduction.",
+    "url": "https://github.com/xiaoerofficial021-collab/FlowHMR-Windows",
+    "tags": [
+      "open-source",
+      "mocap",
+      "capture-video",
+      "local",
+      "retargeting",
+      "vrm",
+      "mmd"
+    ],
+    "source": {
+      "label": "GitHub — recherche « motion capture » triée par mise à jour",
+      "label_en": "GitHub — 'motion capture' search sorted by update",
+      "url": "https://github.com/search?q=motion+capture&type=repositories&s=updated&o=desc"
+    }
+  },
+  {
+    "date": "2026-12-01",
+    "name": "PIX 3D Tracking Realtime 0.1.0 (webcam → shape keys et mains dans Blender)",
+    "name_en": "PIX 3D Tracking Realtime 0.1.0 (webcam → shape keys and hands in Blender)",
+    "summary": "Sorti le 30 nov. (MIT) : un tracker MediaPipe lit visage et mains à la webcam, lisse le signal et l'envoie en UDP à un add-on Blender qui pilote en direct les shape keys (mâchoire, yeux, sourcils, bouche) et les os des doigts de ton perso.",
+    "summary_en": "Released Nov 30 (MIT): a MediaPipe tracker reads face and hands from your webcam, smooths the signal and sends it over UDP to a Blender add-on that live-drives your character's shape keys (jaw, eyes, brows, mouth) and finger bones.",
+    "url": "https://github.com/Gowtham1745/PIX-3D-Tracking-Realtime",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "mocap",
+      "facial",
+      "shape-keys",
+      "webcam",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — recherche « motion capture » triée par mise à jour",
+      "label_en": "GitHub — 'motion capture' search sorted by update",
+      "url": "https://github.com/search?q=motion+capture&type=repositories&s=updated&o=desc"
+    }
+  },
+  {
+    "date": "2026-12-01",
+    "name": "RoAnime (vidéo → animation Roblox R6 dans le navigateur)",
+    "name_en": "RoAnime (video → Roblox R6 animation in the browser)",
+    "summary": "Publié le 30 nov. (MIT) : dépose une vidéo, MediaPipe la capture en local dans le navigateur et un solveur la retargete sur le rig R6 de Roblox ; tu peaufines sur une timeline puis exportes vers Roblox Studio. Import BVH (GVHMR/ExMR via RGBMocap) en option.",
+    "summary_en": "Published Nov 30 (MIT): drop in a video, MediaPipe captures it locally in the browser and a solver retargets it onto Roblox's R6 rig; polish it on a timeline, then export to Roblox Studio. Optional BVH import (GVHMR/ExMR via RGBMocap).",
+    "url": "https://github.com/aprendizrbx-sys/RoAnime",
+    "tags": [
+      "open-source",
+      "mocap",
+      "capture-video",
+      "retargeting",
+      "web",
+      "game",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — recherche « mocap » triée par mise à jour",
+      "label_en": "GitHub — 'mocap' search sorted by update",
+      "url": "https://github.com/search?q=mocap&type=repositories&s=updated&o=desc"
+    }
   }
 ]

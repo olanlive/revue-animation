@@ -4258,5 +4258,140 @@
       "label_en": "GitHub — 'mocap' search sorted by update",
       "url": "https://github.com/search?q=mocap&type=repositories&s=updated&o=desc"
     }
+  },
+  {
+    "date": "2026-12-02",
+    "name": "Rigify For UE 0.9.5 (control rig Rigify pour MetaHuman et squelettes UE)",
+    "name_en": "Rigify For UE 0.9.5 (Rigify control rig for MetaHuman and UE skeletons)",
+    "summary": "Publié le 1er déc. (0.9.0 → 0.9.5 dans la journée) : add-on Blender qui pose un rig Rigify IK/FK sur un squelette MetaHuman/UE sans toucher à ses os, avec face board, import Mixamo et retarget d'une anim déjà dans la scène. Libre (GPL-3.0+).",
+    "summary_en": "Published Dec 1 (0.9.0 → 0.9.5 the same day): a Blender add-on that puts a Rigify IK/FK rig on a MetaHuman/UE skeleton without touching its bones, with a face board, Mixamo import and retargeting of an animation already in the scene. Free software (GPL-3.0+).",
+    "url": "https://github.com/ThomasDM40-dev/rigify-for-ue-releases",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "rigging",
+      "rigify",
+      "ik-fk",
+      "metahuman",
+      "unreal",
+      "facial",
+      "retargeting",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — recherche « blender rig in:name,description » triée par mise à jour",
+      "label_en": "GitHub — 'blender rig in:name,description' search sorted by update",
+      "url": "https://github.com/search?q=blender+rig+in%3Aname%2Cdescription&type=repositories&s=updated&o=desc"
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "name": "SysMocap 0.8.1 (mocap vidéo temps réel vers avatar VRM)",
+    "name_en": "SysMocap 0.8.1 (real-time video mocap to a VRM avatar)",
+    "summary": "Appli de mocap temps réel depuis webcam ou vidéo (MediaPipe) qui anime un avatar 3D, pour VTuber et OBS. La 0.8.1 (1er déc.) protège le relais réseau par lien privé et corrige le mapping des mains et du pouce sur VRM. Libre (MPL-2.0).",
+    "summary_en": "A real-time mocap app driven by webcam or video (MediaPipe) that animates a 3D avatar, for VTubing and OBS. Version 0.8.1 (Dec 1) protects network forwarding with a private link and fixes hand and thumb mapping on VRM. Free software (MPL-2.0).",
+    "url": "https://github.com/xianfei/SysMocap",
+    "tags": [
+      "open-source",
+      "mocap",
+      "capture-video",
+      "webcam",
+      "local",
+      "vrm",
+      "vtuber"
+    ],
+    "source": {
+      "label": "GitHub — recherche « motion capture » triée par mise à jour",
+      "label_en": "GitHub — 'motion capture' search sorted by update",
+      "url": "https://github.com/search?q=motion+capture&type=repositories&s=updated&o=desc"
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "name": "pyoko 0.5.0 (moteur de lip-sync temps réel en Rust, sur CPU)",
+    "name_en": "pyoko 0.5.0 (real-time lip-sync engine in Rust, on CPU)",
+    "summary": "Moteur de lip-sync temps réel 100 % CPU (modèle de ~1,2 Mo) pour le mandarin, le japonais et l'anglais, avec clignements et mouvements de tête en option et sortie vers Live2D ou VRM. La 0.5.0 (2 déc.) unifie l'API Rust, Python et web. Libre (MIT ou Apache-2.0).",
+    "summary_en": "A 100% CPU real-time lip-sync engine (a ~1.2 MB model) for Mandarin, Japanese and English, with optional blinks and head motion and output to Live2D or VRM. Version 0.5.0 (Dec 2) unifies the Rust, Python and web APIs. Free software (MIT or Apache-2.0).",
+    "url": "https://github.com/tsubaki39/pyoko",
+    "tags": [
+      "open-source",
+      "lip-sync",
+      "visemes",
+      "local",
+      "live2d",
+      "vrm",
+      "rust",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — recherche « lip sync » triée par mise à jour",
+      "label_en": "GitHub — 'lip sync' search sorted by update",
+      "url": "https://github.com/search?q=lip+sync&type=repositories&s=updated&o=desc"
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "name": "LyricVMD 1.0.0 (lip-sync MMD calé sur les paroles)",
+    "name_en": "LyricVMD 1.0.0 (MMD lip-sync aligned to the lyrics)",
+    "summary": "Sortie le 2 déc. : appli Windows portable qui génère un VMD de lip-sync MMD (あいうえお) à partir d'une chanson : le volume de la voix règle l'ouverture, les paroles alignées (chinois, japonais, anglais, coréen) les voyelles, sans tremblement. Libre (MIT).",
+    "summary_en": "Released Dec 2: a portable Windows app that generates an MMD lip-sync VMD (a-i-u-e-o) from a song: vocal loudness sets mouth opening, the aligned lyrics (Chinese, Japanese, English, Korean) set the vowels, without jitter. Free software (MIT).",
+    "url": "https://github.com/CCshpeech/LyricVMD",
+    "tags": [
+      "open-source",
+      "lip-sync",
+      "mmd",
+      "vmd",
+      "local",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — recherche « lip sync » triée par mise à jour",
+      "label_en": "GitHub — 'lip sync' search sorted by update",
+      "url": "https://github.com/search?q=lip+sync&type=repositories&s=updated&o=desc"
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "name": "Catchlight 0.5.0 (perso 2.5D auto-riggé depuis des calques)",
+    "name_en": "Catchlight 0.5.0 (2.5D character auto-rigged from layers)",
+    "summary": "Moteur d'animation 2.5D temps réel. La 0.5.0 (1er déc.) auto-rigge un perso depuis des calques PSD (clignements, tours de tête, cheveux, parole) et ajoute lip-sync en direct et lecteur web. Libre (Apache-2.0) ; dessin yeux/bouche via l'API OpenAI payante, en option.",
+    "summary_en": "A real-time 2.5D animation engine. Version 0.5.0 (Dec 1) auto-rigs a character from PSD layers (blinks, head turns, hair, speech) and adds live lip-sync and a web player. Free software (Apache-2.0); optional eye/mouth drawing via the paid OpenAI API.",
+    "url": "https://github.com/hyperlogue/catchlight",
+    "tags": [
+      "open-source",
+      "2d",
+      "puppet",
+      "auto-rig",
+      "lip-sync",
+      "rust",
+      "emerging"
+    ],
+    "source": {
+      "label": "Fil X — @rickye55",
+      "label_en": "X feed — @rickye55",
+      "url": "https://x.com/rickye55/status/2127747027970740432"
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "name": "animate-me (ta vidéo → anim sur un perso riggé dans Blender, via agent IA)",
+    "name_en": "animate-me (your video → animation on a rigged character in Blender, via an AI agent)",
+    "summary": "Publié le 1er déc. : estime ta pose image par image depuis une vidéo (MediaPipe, en local), lisse et retargete le mouvement sur une armature humanoïde dans Blender. Pilotable depuis Claude Code ou Codex, ou via une page web locale qui filme à la webcam. Libre (MIT).",
+    "summary_en": "Published Dec 1: estimates your pose frame by frame from a video (MediaPipe, locally), smooths it and retargets the motion onto a humanoid armature in Blender. Drivable from Claude Code or Codex, or through a local web page that records from the webcam. Free software (MIT).",
+    "url": "https://github.com/JonTelep/animate-me",
+    "tags": [
+      "open-source",
+      "mocap",
+      "capture-video",
+      "retargeting",
+      "local",
+      "ia",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — recherche « blender rig in:name,description » triée par mise à jour",
+      "label_en": "GitHub — 'blender rig in:name,description' search sorted by update",
+      "url": "https://github.com/search?q=blender+rig+in%3Aname%2Cdescription&type=repositories&s=updated&o=desc"
+    }
   }
 ]

@@ -5,8 +5,95 @@
     <link>https://olanlive.github.io/revue-animation/en/</link>
     <description>Animation watch — open source software, Blender animation add-ons, rigging, mocap and video capture, 2D animation (Grease Pencil, OpenToonz, Krita…).</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:51:00 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:51:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-animation/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Rigify For UE 0.9.5 (Rigify control rig for MetaHuman and UE skeletons)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-02-rigify-for-ue-0-9-5-control-rig-rigify-pour-metahuman-et-squelettes-ue</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-02-rigify-for-ue-0-9-5-control-rig-rigify-pour-metahuman-et-squelettes-ue</guid>
+      <pubDate>Wed, 02 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Published Dec 1 (0.9.0 → 0.9.5 the same day): a Blender add-on that puts a Rigify IK/FK rig on a MetaHuman/UE skeleton without touching its bones, with a face board, Mixamo import and retargeting of an animation already in the scene. Free software (GPL-3.0+).</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>rigging</category>
+      <category>rigify</category>
+      <category>ik-fk</category>
+      <category>metahuman</category>
+      <category>unreal</category>
+      <category>facial</category>
+      <category>retargeting</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>SysMocap 0.8.1 (real-time video mocap to a VRM avatar)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-02-sysmocap-0-8-1-mocap-video-temps-reel-vers-avatar-vrm</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-02-sysmocap-0-8-1-mocap-video-temps-reel-vers-avatar-vrm</guid>
+      <pubDate>Wed, 02 Dec 2026 09:51:00 +0100</pubDate>
+      <description>A real-time mocap app driven by webcam or video (MediaPipe) that animates a 3D avatar, for VTubing and OBS. Version 0.8.1 (Dec 1) protects network forwarding with a private link and fixes hand and thumb mapping on VRM. Free software (MPL-2.0).</description>
+      <category>open-source</category>
+      <category>mocap</category>
+      <category>capture-video</category>
+      <category>webcam</category>
+      <category>local</category>
+      <category>vrm</category>
+      <category>vtuber</category>
+    </item>
+    <item>
+      <title>pyoko 0.5.0 (real-time lip-sync engine in Rust, on CPU)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-02-pyoko-0-5-0-moteur-de-lip-sync-temps-reel-en-rust-sur-cpu</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-02-pyoko-0-5-0-moteur-de-lip-sync-temps-reel-en-rust-sur-cpu</guid>
+      <pubDate>Wed, 02 Dec 2026 09:51:00 +0100</pubDate>
+      <description>A 100% CPU real-time lip-sync engine (a ~1.2 MB model) for Mandarin, Japanese and English, with optional blinks and head motion and output to Live2D or VRM. Version 0.5.0 (Dec 2) unifies the Rust, Python and web APIs. Free software (MIT or Apache-2.0).</description>
+      <category>open-source</category>
+      <category>lip-sync</category>
+      <category>visemes</category>
+      <category>local</category>
+      <category>live2d</category>
+      <category>vrm</category>
+      <category>rust</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>LyricVMD 1.0.0 (MMD lip-sync aligned to the lyrics)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-02-lyricvmd-1-0-0-lip-sync-mmd-cale-sur-les-paroles</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-02-lyricvmd-1-0-0-lip-sync-mmd-cale-sur-les-paroles</guid>
+      <pubDate>Wed, 02 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Released Dec 2: a portable Windows app that generates an MMD lip-sync VMD (a-i-u-e-o) from a song: vocal loudness sets mouth opening, the aligned lyrics (Chinese, Japanese, English, Korean) set the vowels, without jitter. Free software (MIT).</description>
+      <category>open-source</category>
+      <category>lip-sync</category>
+      <category>mmd</category>
+      <category>vmd</category>
+      <category>local</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Catchlight 0.5.0 (2.5D character auto-rigged from layers)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-02-catchlight-0-5-0-perso-2-5d-auto-rigge-depuis-des-calques</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-02-catchlight-0-5-0-perso-2-5d-auto-rigge-depuis-des-calques</guid>
+      <pubDate>Wed, 02 Dec 2026 09:51:00 +0100</pubDate>
+      <description>A real-time 2.5D animation engine. Version 0.5.0 (Dec 1) auto-rigs a character from PSD layers (blinks, head turns, hair, speech) and adds live lip-sync and a web player. Free software (Apache-2.0); optional eye/mouth drawing via the paid OpenAI API.</description>
+      <category>open-source</category>
+      <category>2d</category>
+      <category>puppet</category>
+      <category>auto-rig</category>
+      <category>lip-sync</category>
+      <category>rust</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>animate-me (your video → animation on a rigged character in Blender, via an AI agent)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-02-animate-me-ta-video-anim-sur-un-perso-rigge-dans-blender-via-agent-ia</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-02-animate-me-ta-video-anim-sur-un-perso-rigge-dans-blender-via-agent-ia</guid>
+      <pubDate>Wed, 02 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Published Dec 1: estimates your pose frame by frame from a video (MediaPipe, locally), smooths it and retargets the motion onto a humanoid armature in Blender. Drivable from Claude Code or Codex, or through a local web page that records from the webcam. Free software (MIT).</description>
+      <category>open-source</category>
+      <category>mocap</category>
+      <category>capture-video</category>
+      <category>retargeting</category>
+      <category>local</category>
+      <category>ia</category>
+      <category>emerging</category>
+    </item>
     <item>
       <title>Video Mocap 0.3.0 (video mocap onto your Rigify or Auto-Rig Pro rig)</title>
       <link>https://olanlive.github.io/revue-animation/en/#2026-12-01-video-mocap-0-3-0-mocap-video-sur-ton-rig-rigify-ou-auto-rig-pro</link>
@@ -1180,80 +1267,6 @@
       <category>mocap</category>
       <category>facial</category>
       <category>emerging</category>
-    </item>
-    <item>
-      <title>Ara 3D Gen (rigged, animated humans, self-hosted)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-04-ara-3d-gen-humains-rigges-et-animes-auto-heberge</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-04-ara-3d-gen-humains-rigges-et-animes-auto-heberge</guid>
-      <pubDate>Wed, 04 Nov 2026 09:51:00 +0100</pubDate>
-      <description>A human character generator built on MakeHuman (CC0) that runs in your browser or from the CLI: Mixamo-named auto-rig, 77 animations including mocap, lip-sync visemes, GLB/FBX export. Quick build mode added Nov 2. MIT, no account.</description>
-      <category>open-source</category>
-      <category>rigging</category>
-      <category>animation</category>
-      <category>lip-sync</category>
-      <category>web</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>NK Auto IK 1.0.0 (one-click arm and leg IK)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-03-nk-auto-ik-1-0-0-ik-bras-et-jambes-en-un-clic</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-03-nk-auto-ik-1-0-0-ik-bras-et-jambes-en-un-clic</guid>
-      <pubDate>Tue, 03 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Published Oct 29 on Blender Extensions: on a humanoid armature it detects arms and legs and sets up IK controls that bend knees and elbows the right way, no more reversed knees. GPL-3.0, Blender 4.5 LTS and up.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>rigging</category>
-      <category>ik-fk</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>BBone to Bones 0.1.0 (bendy bones → real bone chains)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-03-bbone-to-bones-0-1-0-bendy-bones-vraies-chaines-dos</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-03-bbone-to-bones-0-1-0-bendy-bones-vraies-chaines-dos</guid>
-      <pubDate>Tue, 03 Nov 2026 09:51:00 +0100</pubDate>
-      <description>First release on Nov 2: the add-on converts your bendy bones into standard bone chains with weight transfer, action baking (Slotted Actions included) and Unity, Unreal and Godot export presets; you can revert to B-Bones. GPL-3.0.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>rigging</category>
-      <category>bendy-bones</category>
-      <category>export</category>
-    </item>
-    <item>
-      <title>MoCapGate 0.3.3 beta 9 (local video mocap)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-03-mocapgate-0-3-3-beta-9-mocap-video-locale</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-03-mocapgate-0-3-3-beta-9-mocap-video-locale</guid>
-      <pubDate>Tue, 03 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Released Nov 3 (Windows): the app turns a video into an animated skeleton (GEM-X or GVHMR), with cleanup, foot contacts, BVH/Maya or FBX/GLB export via Blender, and adds calibrated multi-camera sessions. Apache-2.0 code; GVHMR/SMPL-X restrictive.</description>
-      <category>open-source</category>
-      <category>mocap</category>
-      <category>capture-video</category>
-      <category>local</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>JustRigIt (auto-rig + local video mocap)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-03-justrigit-auto-rig-mocap-video-en-local</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-03-justrigit-auto-rig-mocap-video-en-local</guid>
-      <pubDate>Tue, 03 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Published Nov 3: film a move on your phone, it captures it locally with NVIDIA’s GEM-X (fingers included), plants the feet, rigs your character if needed and exports for Unreal, Unity, Godot or Blender. AGPL-3.0; capture on Windows with an 8 GB+ RTX GPU.</description>
-      <category>open-source</category>
-      <category>mocap</category>
-      <category>auto-rig</category>
-      <category>capture-video</category>
-      <category>local</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>HairDeck (stylized hair + spring bones from one image)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-03-hairdeck-cheveux-stylises-spring-bones-depuis-une-image</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-03-hairdeck-cheveux-stylises-spring-bones-depuis-une-image</guid>
-      <pubDate>Tue, 03 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Code and weights released Oct 30: from a single image, HairDeck generates stylized hair cards and the spring-bone chains that animate them, skinning included, GLB or VRM export. Apache-2.0, Windows since Nov 2 and Mac since Nov 3.</description>
-      <category>open-source</category>
-      <category>ia</category>
-      <category>rigging</category>
-      <category>spring-bones</category>
-      <category>vrm</category>
     </item>
   </channel>
 </rss>

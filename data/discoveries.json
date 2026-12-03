@@ -4393,5 +4393,140 @@
       "label_en": "GitHub — 'blender rig in:name,description' search sorted by update",
       "url": "https://github.com/search?q=blender+rig+in%3Aname%2Cdescription&type=repositories&s=updated&o=desc"
     }
+  },
+  {
+    "date": "2026-12-03",
+    "name": "Glo.Skel 1.1 (vidéo → BVH pour Blender, corps, doigts, visage et animaux)",
+    "name_en": "Glo.Skel 1.1 (video → BVH for Blender: body, fingers, face and animals)",
+    "summary": "Sorti le 2 déc. (1.0 puis 1.1) : transforme la vidéo d'une personne ou d'un quadrupède en squelette .bvh, hors ligne sur CPU (MediaPipe), avec doigts, visage en shape keys, boucle, pieds verrouillés et script qui l'applique à un rig Mixamo, VRM, Rigify ou MMD. Libre (MIT).",
+    "summary_en": "Released Dec 2 (1.0, then 1.1): turns a video of a person or a four-legged animal into a .bvh skeleton, offline on CPU (MediaPipe), with fingers, face as shape keys, loops, foot lock and a script that applies it to a Mixamo, VRM, Rigify or MMD rig. Free software (MIT).",
+    "url": "https://github.com/dbFirG/Glo-Skel",
+    "tags": [
+      "open-source",
+      "mocap",
+      "capture-video",
+      "local",
+      "facial",
+      "shape-keys",
+      "retargeting",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — recherche « blender mocap » triée par mise à jour",
+      "label_en": "GitHub — 'blender mocap' search sorted by update",
+      "url": "https://github.com/search?q=blender+mocap&type=repositories&s=updated&o=desc"
+    }
+  },
+  {
+    "date": "2026-12-03",
+    "name": "RISO Rig 1.0.0 (contrôleurs, retarget Mixamo et picker pour humanoïdes)",
+    "name_en": "RISO Rig 1.0.0 (controls, Mixamo retargeting and picker for humanoids)",
+    "summary": "Publié le 2 déc. : add-on Blender 5.0+ qui analyse un squelette déjà skinné et construit un rig de contrôle humanoïde, applique des anims Mixamo FBX et fournit un picker éditable (version Maya à part). Pas encore de rig facial. Libre (GPL-3.0+, données CC0).",
+    "summary_en": "Published Dec 2: a Blender 5.0+ add-on that analyzes an already skinned skeleton and builds a humanoid control rig, applies Mixamo FBX animations and provides an editable picker (separate Maya version). No facial rig yet. Free software (GPL-3.0+, CC0 data).",
+    "url": "https://github.com/jungsori/riso-blender",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "rigging",
+      "controllers",
+      "retargeting",
+      "mixamo",
+      "picker",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — topic rigging trié par mise à jour",
+      "label_en": "GitHub — rigging topic sorted by update",
+      "url": "https://github.com/topics/rigging?o=desc&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-03",
+    "name": "sam-to-bvh (vidéo de téléphone → BVH Mixamo avec SAM 3D Body)",
+    "name_en": "sam-to-bvh (phone video → Mixamo BVH with SAM 3D Body)",
+    "summary": "Publié le 2 déc. : une commande transforme une vidéo de téléphone en BVH aux noms Mixamo, en T-pose et avec vrai déplacement racine, via les rotations de SAM 3D Body (Meta), à poser sur tout rig humanoïde. Linux + GPU NVIDIA. Code libre (MIT), poids sous SAM License.",
+    "summary_en": "Published Dec 2: one command turns a phone video into a BVH with Mixamo bone names, a T-pose rest and real root motion, using SAM 3D Body (Meta) joint rotations, ready for any humanoid rig. Linux + NVIDIA GPU. Free code (MIT), weights under the SAM License.",
+    "url": "https://github.com/nlarion/sam-to-bvh",
+    "tags": [
+      "open-source",
+      "mocap",
+      "capture-video",
+      "local",
+      "retargeting",
+      "mixamo",
+      "root-motion",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — recherche « video to bvh » triée par mise à jour",
+      "label_en": "GitHub — 'video to bvh' search sorted by update",
+      "url": "https://github.com/search?q=video+to+bvh&type=repositories&s=updated&o=desc"
+    }
+  },
+  {
+    "date": "2026-12-03",
+    "name": "Open Lip Sync (bouche cartoon parlante sur n'importe quelle vidéo ou image)",
+    "name_en": "Open Lip Sync (a talking cartoon mouth on any video or picture)",
+    "summary": "Lancé le 1er déc. : à partir d'une vidéo, photo ou dessin et d'un fichier voix, dessine une bouche cartoon qui suit le visage et les mots (whisper.cpp → 9 formes de bouche classiques), hors ligne ; mode « énergie » pour le chant ou les animaux. Libre (MIT).",
+    "summary_en": "Launched Dec 1: from a video, photo or drawing plus a voice file, it draws a cartoon mouth that follows the face and the words (whisper.cpp → 9 classic mouth shapes), offline; an 'energy' mode handles singing or animals. Free software (MIT).",
+    "url": "https://openlipsync.com/",
+    "tags": [
+      "open-source",
+      "lip-sync",
+      "visemes",
+      "2d",
+      "local",
+      "emerging"
+    ],
+    "source": {
+      "label": "Fil X — @beausterling_",
+      "label_en": "X feed — @beausterling_",
+      "url": "https://x.com/beausterling_/status/2128363707369677267"
+    }
+  },
+  {
+    "date": "2026-12-03",
+    "name": "Face Rig Sliders (curseurs d'expressions et de pose pour rigs façon Fortnite)",
+    "name_en": "Face Rig Sliders (expression and pose sliders for Fortnite-style rigs)",
+    "summary": "Publié le 3 déc. : add-on Blender 4.2+ qui crée, depuis les os FACIAL_* et le corps Unreal, des curseurs d'expressions, de corps et de doigts, des poignées IK avec bascule FK/IK auto, du jiggle sur les os dyn_* et des presets de poses, plus des miniatures UEFN. Libre (GPL-2.0+).",
+    "summary_en": "Published Dec 3: a Blender 4.2+ add-on that builds expression, body and finger sliders from FACIAL_* face bones and Unreal body bones, IK handles with automatic FK/IK switching, jiggle on dyn_* bones and pose presets, plus UEFN thumbnails. Free software (GPL-2.0+).",
+    "url": "https://github.com/oRJapps/face-rig-sliders",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "facial",
+      "rigging",
+      "ik-fk",
+      "posing",
+      "unreal",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — recherche « blender rig in:name,description » triée par mise à jour",
+      "label_en": "GitHub — 'blender rig in:name,description' search sorted by update",
+      "url": "https://github.com/search?q=blender+rig+in%3Aname%2Cdescription&type=repositories&s=updated&o=desc"
+    }
+  },
+  {
+    "date": "2026-12-03",
+    "name": "DotAnim 1.5.4 (clips .anim Unity ↔ Blender sans passer par le FBX)",
+    "name_en": "DotAnim 1.5.4 (Unity .anim clips ↔ Blender without going through FBX)",
+    "summary": "Publiée le 2 déc. : extension Blender 4.2–5.3+ qui importe et exporte directement les AnimationClip .anim de Unity 2022.3/Unity 6 sur une armature, sans aller-retour FBX, en pur Python sans dépendance. Libre (GPL-3.0+, cœur MIT ou GPL).",
+    "summary_en": "Released Dec 2: a Blender 4.2–5.3+ extension that imports and exports Unity 2022.3/Unity 6 .anim AnimationClips directly on an armature, with no FBX round-trip, in pure Python with no dependencies. Free software (GPL-3.0+, core MIT or GPL).",
+    "url": "https://github.com/Bilibili-Hysz/DotAnim-Unity-Anim-for-Blender",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "animation",
+      "unity",
+      "export",
+      "game",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — recherche « topic:blender-addon animation » triée par mise à jour",
+      "label_en": "GitHub — 'topic:blender-addon animation' search sorted by update",
+      "url": "https://github.com/search?q=topic%3Ablender-addon+animation&type=repositories&s=updated&o=desc"
+    }
   }
 ]

@@ -5,8 +5,95 @@
     <link>https://olanlive.github.io/revue-animation/en/</link>
     <description>Animation watch — open source software, Blender animation add-ons, rigging, mocap and video capture, 2D animation (Grease Pencil, OpenToonz, Krita…).</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 09:51:00 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:51:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-animation/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Glo.Skel 1.1 (video → BVH for Blender: body, fingers, face and animals)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-03-glo-skel-1-1-video-bvh-pour-blender-corps-doigts-visage-et-animaux</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-03-glo-skel-1-1-video-bvh-pour-blender-corps-doigts-visage-et-animaux</guid>
+      <pubDate>Thu, 03 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Released Dec 2 (1.0, then 1.1): turns a video of a person or a four-legged animal into a .bvh skeleton, offline on CPU (MediaPipe), with fingers, face as shape keys, loops, foot lock and a script that applies it to a Mixamo, VRM, Rigify or MMD rig. Free software (MIT).</description>
+      <category>open-source</category>
+      <category>mocap</category>
+      <category>capture-video</category>
+      <category>local</category>
+      <category>facial</category>
+      <category>shape-keys</category>
+      <category>retargeting</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>RISO Rig 1.0.0 (controls, Mixamo retargeting and picker for humanoids)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-03-riso-rig-1-0-0-controleurs-retarget-mixamo-et-picker-pour-humanoides</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-03-riso-rig-1-0-0-controleurs-retarget-mixamo-et-picker-pour-humanoides</guid>
+      <pubDate>Thu, 03 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Published Dec 2: a Blender 5.0+ add-on that analyzes an already skinned skeleton and builds a humanoid control rig, applies Mixamo FBX animations and provides an editable picker (separate Maya version). No facial rig yet. Free software (GPL-3.0+, CC0 data).</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>rigging</category>
+      <category>controllers</category>
+      <category>retargeting</category>
+      <category>mixamo</category>
+      <category>picker</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>sam-to-bvh (phone video → Mixamo BVH with SAM 3D Body)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-03-sam-to-bvh-video-de-telephone-bvh-mixamo-avec-sam-3d-body</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-03-sam-to-bvh-video-de-telephone-bvh-mixamo-avec-sam-3d-body</guid>
+      <pubDate>Thu, 03 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Published Dec 2: one command turns a phone video into a BVH with Mixamo bone names, a T-pose rest and real root motion, using SAM 3D Body (Meta) joint rotations, ready for any humanoid rig. Linux + NVIDIA GPU. Free code (MIT), weights under the SAM License.</description>
+      <category>open-source</category>
+      <category>mocap</category>
+      <category>capture-video</category>
+      <category>local</category>
+      <category>retargeting</category>
+      <category>mixamo</category>
+      <category>root-motion</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Open Lip Sync (a talking cartoon mouth on any video or picture)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-03-open-lip-sync-bouche-cartoon-parlante-sur-n-importe-quelle-video-ou-image</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-03-open-lip-sync-bouche-cartoon-parlante-sur-n-importe-quelle-video-ou-image</guid>
+      <pubDate>Thu, 03 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Launched Dec 1: from a video, photo or drawing plus a voice file, it draws a cartoon mouth that follows the face and the words (whisper.cpp → 9 classic mouth shapes), offline; an 'energy' mode handles singing or animals. Free software (MIT).</description>
+      <category>open-source</category>
+      <category>lip-sync</category>
+      <category>visemes</category>
+      <category>2d</category>
+      <category>local</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Face Rig Sliders (expression and pose sliders for Fortnite-style rigs)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-03-face-rig-sliders-curseurs-d-expressions-et-de-pose-pour-rigs-facon-fortnite</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-03-face-rig-sliders-curseurs-d-expressions-et-de-pose-pour-rigs-facon-fortnite</guid>
+      <pubDate>Thu, 03 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Published Dec 3: a Blender 4.2+ add-on that builds expression, body and finger sliders from FACIAL_* face bones and Unreal body bones, IK handles with automatic FK/IK switching, jiggle on dyn_* bones and pose presets, plus UEFN thumbnails. Free software (GPL-2.0+).</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>facial</category>
+      <category>rigging</category>
+      <category>ik-fk</category>
+      <category>posing</category>
+      <category>unreal</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>DotAnim 1.5.4 (Unity .anim clips ↔ Blender without going through FBX)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-03-dotanim-1-5-4-clips-anim-unity-blender-sans-passer-par-le-fbx</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-03-dotanim-1-5-4-clips-anim-unity-blender-sans-passer-par-le-fbx</guid>
+      <pubDate>Thu, 03 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Released Dec 2: a Blender 4.2–5.3+ extension that imports and exports Unity 2022.3/Unity 6 .anim AnimationClips directly on an armature, with no FBX round-trip, in pure Python with no dependencies. Free software (GPL-3.0+, core MIT or GPL).</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>animation</category>
+      <category>unity</category>
+      <category>export</category>
+      <category>game</category>
+      <category>emerging</category>
+    </item>
     <item>
       <title>Rigify For UE 0.9.5 (Rigify control rig for MetaHuman and UE skeletons)</title>
       <link>https://olanlive.github.io/revue-animation/en/#2026-12-02-rigify-for-ue-0-9-5-control-rig-rigify-pour-metahuman-et-squelettes-ue</link>
@@ -1192,80 +1279,6 @@
       <category>retargeting</category>
       <category>mocap</category>
       <category>licence-absente</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Video-to-3D-Mocap Studio (local multi-person mocap)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-05-video-to-3d-mocap-studio-mocap-multi-personnes-locale</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-05-video-to-3d-mocap-studio-mocap-multi-personnes-locale</guid>
-      <pubDate>Thu, 05 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Published Nov 4 (MIT): local multi-person video→3D mocap studio (YOLO11-pose), fills in out-of-frame legs, exports FBX/BVH/blend with Mixamo white mannequins plus a Blender retarget script. Local web UI, CPU/CUDA/Apple Silicon.</description>
-      <category>open-source</category>
-      <category>mocap</category>
-      <category>capture-video</category>
-      <category>multi-person</category>
-      <category>local</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>CTRL_DEF 0.3.0 (Auto Rig Layers DEF/MCH/ORG/CTRL)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-05-ctrl-def-0-3-0-auto-rig-layers-def-mch-org-ctrl</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-05-ctrl-def-0-3-0-auto-rig-layers-def-mch-org-ctrl</guid>
-      <pubDate>Thu, 05 Nov 2026 09:51:00 +0100</pubDate>
-      <description>First covered Oct 25 as 0.1.2; Nov 2 ships 0.3.0 (GPL-3.0, Blender 4.2+): a real Auto Rig Layers DEF/MCH/ORG/CTRL pipeline with Rigify-style presets, cycle-safe chained generation, world +Y IK targets and optional poles.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>rigging</category>
-      <category>ik-fk</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>rigfx 0.3.0 (2D pixel-art animation retarget)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-05-rigfx-0-3-0-retarget-danim-pixel-art-2d</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-05-rigfx-0-3-0-retarget-danim-pixel-art-2d</guid>
-      <pubDate>Thu, 05 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Released Nov 5 (MIT): retargets a 2D pixel-art animation library onto bodies of any proportions (no GPU) — 12 moves × 17 characters, Aseprite JSON sprite-sheet export. Live demo on the site.</description>
-      <category>open-source</category>
-      <category>2d</category>
-      <category>retargeting</category>
-      <category>pixel-art</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Weight Paint Box — Auto Weights (Nov 2 update)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-05-weight-paint-box-auto-weights-maj-2-nov</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-05-weight-paint-box-auto-weights-maj-2-nov</guid>
-      <pubDate>Thu, 05 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Nov 2 update (paid ~$30, GPL, Blender 5.0–5.2): the box/cylinder weight-paint add-on adds Auto Weights (clothes, fingers, hair), Ebb &amp; Flow to reshape a group without repainting, plus Draw Bone/Rigify mode.</description>
-      <category>payant</category>
-      <category>blender-addon</category>
-      <category>weight-paint</category>
-      <category>skinning</category>
-      <category>rigging</category>
-    </item>
-    <item>
-      <title>BVH Motion Retargeter 4.0.0 (BVH, VMD → Mixamo, UE5, VRM)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-04-bvh-motion-retargeter-4-0-0-bvh-vmd-mixamo-ue5-vrm</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-04-bvh-motion-retargeter-4-0-0-bvh-vmd-mixamo-ue5-vrm</guid>
-      <pubDate>Wed, 04 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Released Nov 4: this Blender 4.2+ add-on that retargets BVH mocap to Mixamo, UE5 or VRM rigs can now import, edit and re-export VMD (MMD) motion, denoise rotations and repair root motion. MIT, English and Chinese UI.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>retargeting</category>
-      <category>mocap</category>
-      <category>vmd</category>
-    </item>
-    <item>
-      <title>Yorishiro 0.1.5 (Live2D VTubing on Linux)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-04-yorishiro-0-1-5-vtubing-live2d-sous-linux</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-04-yorishiro-0-1-5-vtubing-live2d-sous-linux</guid>
-      <pubDate>Wed, 04 Nov 2026 09:51:00 +0100</pubDate>
-      <description>A Live2D VTubing app for Linux, launched Oct 31, with its own GPU face (52 ARKit expressions) and hand tracking via Vulkan and a transparent OBS output over PipeWire. 0.1.5 (Nov 4) self-updates. Free, public code but no license.</description>
-      <category>gratuit</category>
-      <category>2d</category>
-      <category>live2d</category>
-      <category>mocap</category>
-      <category>facial</category>
       <category>emerging</category>
     </item>
   </channel>

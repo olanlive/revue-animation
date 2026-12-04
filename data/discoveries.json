@@ -4528,5 +4528,90 @@
       "label_en": "GitHub — 'topic:blender-addon animation' search sorted by update",
       "url": "https://github.com/search?q=topic%3Ablender-addon+animation&type=repositories&s=updated&o=desc"
     }
+  },
+  {
+    "date": "2026-12-04",
+    "name": "Sablewren Motion Studio 1.0 (vidéo de téléphone → clips FBX sur ton rig, en local)",
+    "name_en": "Sablewren Motion Studio 1.0 (phone video → FBX clips on your rig, locally)",
+    "summary": "Sortie le 3 déc. : appli Windows de mocap 100 % locale qui transforme une vidéo en clips d'anim sur ton rig façon Mixamo via Blender 5.x en headless, avec 1 ou 2 acteurs et l'arme tenue en main. Un FBX par clip pour Unity. Libre (MIT).",
+    "summary_en": "Released Dec 3: a 100% local Windows mocap app that turns a video into animation clips on your Mixamo-style rig through headless Blender 5.x, with one or two actors and a held weapon solved from the hands. One FBX per clip for Unity. Free software (MIT).",
+    "url": "https://github.com/Ballaii/sablewren-motion-studio",
+    "tags": [
+      "open-source",
+      "mocap",
+      "capture-video",
+      "local",
+      "retargeting",
+      "blender",
+      "unity",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — recherche « mocap » (créés après le 25 nov.) triée par mise à jour",
+      "label_en": "GitHub — 'mocap' search (created after Nov 25) sorted by update",
+      "url": "https://github.com/search?q=mocap+created%3A%3E2026-11-25&type=repositories&s=updated&o=desc"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "name": "iClone 8.77 — Voice Performer (animation faciale complète depuis la voix)",
+    "name_en": "iClone 8.77 — Voice Performer (full facial animation from voice)",
+    "summary": "Sorti le 1er déc. : iClone 8.77 intègre Voice Performer, qui génère toute l'anim faciale (lip-sync Audio2Face, émotions, 12 styles de jeu, idle) depuis un audio, ton micro ou un TTS ElevenLabs. Payant : iClone dès 199 $/an, application du résultat aux crédits.",
+    "summary_en": "Released Dec 1: iClone 8.77 builds in Voice Performer, which generates full facial animation (Audio2Face lip-sync, emotions, 12 acting styles, idle) from an audio file, your mic or ElevenLabs TTS. Paid: iClone from $199/yr, applying results costs credits.",
+    "url": "https://www.reallusion.com/iclone/voice-performer.html",
+    "tags": [
+      "payant",
+      "lip-sync",
+      "facial",
+      "ia",
+      "iclone"
+    ],
+    "source": {
+      "label": "CG Channel — tag animation",
+      "label_en": "CG Channel — animation tag",
+      "url": "https://www.cgchannel.com/2026/12/reallusion-releases-iclone-8-77-with-voice-performer/"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "name": "Talking Heads 1.0.0 (lip-sync par shape keys dans Godot)",
+    "name_en": "Talking Heads 1.0.0 (shape-key lip-sync in Godot)",
+    "summary": "Publié le 30 nov. : add-on Godot 4.8+ dont le nœud TalkingHead anime bouche, paupières et sourire avec les shape keys de ton perso, calé sur les repères de Rhubarb Lip Sync ou le volume de la voix ; dans le navigateur, il copie ta webcam. Libre (MIT).",
+    "summary_en": "Published Nov 30: a Godot 4.8+ add-on whose TalkingHead node drives mouth, eyelids and smile with your character's shape keys, timed to Rhubarb Lip Sync cues or voice loudness; in the browser it can mirror your webcam. Free software (MIT).",
+    "url": "https://github.com/kirbycope/godot-talking-heads",
+    "tags": [
+      "open-source",
+      "lip-sync",
+      "shape-keys",
+      "facial",
+      "godot",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — recherche « shape keys » (créés après le 20 nov.) triée par mise à jour",
+      "label_en": "GitHub — 'shape keys' search (created after Nov 20) sorted by update",
+      "url": "https://github.com/search?q=%22shape+keys%22+created%3A%3E2026-11-20&type=repositories&s=updated&o=desc"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "name": "tc-mocap (full-body tracking par caméra vers VRChat et VMC)",
+    "name_en": "tc-mocap (camera full-body tracking to VRChat and VMC)",
+    "summary": "Lancé le 3 déc. : mocap en Rust qui estime le corps depuis une caméra USB ou un téléphone et envoie hanches et pieds à VRChat en OSC ou à tout récepteur VMC ; démo jouable dans le navigateur. Expérimental, pas encore validé sur vrai matériel. Libre (MPL-2.0).",
+    "summary_en": "Launched Dec 3: a Rust mocap tool that estimates your body from a USB camera or phone and sends hip and foot trackers to VRChat over OSC or to any VMC receiver; browser demo included. Experimental, not yet validated on real hardware. Free software (MPL-2.0).",
+    "url": "https://github.com/tik-choco/tc-mocap",
+    "tags": [
+      "open-source",
+      "mocap",
+      "capture-video",
+      "vrchat",
+      "vmc",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — recherche « mocap » (créés après le 25 nov.) triée par mise à jour",
+      "label_en": "GitHub — 'mocap' search (created after Nov 25) sorted by update",
+      "url": "https://github.com/search?q=mocap+created%3A%3E2026-11-25&type=repositories&s=updated&o=desc"
+    }
   }
 ]

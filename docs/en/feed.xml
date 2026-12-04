@@ -5,8 +5,61 @@
     <link>https://olanlive.github.io/revue-animation/en/</link>
     <description>Animation watch — open source software, Blender animation add-ons, rigging, mocap and video capture, 2D animation (Grease Pencil, OpenToonz, Krita…).</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 09:51:00 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:51:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-animation/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Sablewren Motion Studio 1.0 (phone video → FBX clips on your rig, locally)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-04-sablewren-motion-studio-1-0-video-de-telephone-clips-fbx-sur-ton-rig-en-local</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-04-sablewren-motion-studio-1-0-video-de-telephone-clips-fbx-sur-ton-rig-en-local</guid>
+      <pubDate>Fri, 04 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Released Dec 3: a 100% local Windows mocap app that turns a video into animation clips on your Mixamo-style rig through headless Blender 5.x, with one or two actors and a held weapon solved from the hands. One FBX per clip for Unity. Free software (MIT).</description>
+      <category>open-source</category>
+      <category>mocap</category>
+      <category>capture-video</category>
+      <category>local</category>
+      <category>retargeting</category>
+      <category>blender</category>
+      <category>unity</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>iClone 8.77 — Voice Performer (full facial animation from voice)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-04-iclone-8-77-voice-performer-animation-faciale-complete-depuis-la-voix</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-04-iclone-8-77-voice-performer-animation-faciale-complete-depuis-la-voix</guid>
+      <pubDate>Fri, 04 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Released Dec 1: iClone 8.77 builds in Voice Performer, which generates full facial animation (Audio2Face lip-sync, emotions, 12 acting styles, idle) from an audio file, your mic or ElevenLabs TTS. Paid: iClone from $199/yr, applying results costs credits.</description>
+      <category>payant</category>
+      <category>lip-sync</category>
+      <category>facial</category>
+      <category>ia</category>
+      <category>iclone</category>
+    </item>
+    <item>
+      <title>Talking Heads 1.0.0 (shape-key lip-sync in Godot)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-04-talking-heads-1-0-0-lip-sync-par-shape-keys-dans-godot</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-04-talking-heads-1-0-0-lip-sync-par-shape-keys-dans-godot</guid>
+      <pubDate>Fri, 04 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Published Nov 30: a Godot 4.8+ add-on whose TalkingHead node drives mouth, eyelids and smile with your character's shape keys, timed to Rhubarb Lip Sync cues or voice loudness; in the browser it can mirror your webcam. Free software (MIT).</description>
+      <category>open-source</category>
+      <category>lip-sync</category>
+      <category>shape-keys</category>
+      <category>facial</category>
+      <category>godot</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>tc-mocap (camera full-body tracking to VRChat and VMC)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-04-tc-mocap-full-body-tracking-par-camera-vers-vrchat-et-vmc</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-04-tc-mocap-full-body-tracking-par-camera-vers-vrchat-et-vmc</guid>
+      <pubDate>Fri, 04 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Launched Dec 3: a Rust mocap tool that estimates your body from a USB camera or phone and sends hip and foot trackers to VRChat over OSC or to any VMC receiver; browser demo included. Experimental, not yet validated on real hardware. Free software (MPL-2.0).</description>
+      <category>open-source</category>
+      <category>mocap</category>
+      <category>capture-video</category>
+      <category>vrchat</category>
+      <category>vmc</category>
+      <category>emerging</category>
+    </item>
     <item>
       <title>Glo.Skel 1.1 (video → BVH for Blender: body, fingers, face and animals)</title>
       <link>https://olanlive.github.io/revue-animation/en/#2026-12-03-glo-skel-1-1-video-bvh-pour-blender-corps-doigts-visage-et-animaux</link>
@@ -1230,55 +1283,6 @@
       <category>open-source</category>
       <category>rigging</category>
       <category>viewer</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>face-builder (photos → rigged GLB avatar, no generative AI)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-06-face-builder-photos-avatar-glb-rigge-sans-ia-generative</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-06-face-builder-photos-avatar-glb-rigge-sans-ia-generative</guid>
-      <pubDate>Fri, 06 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Updated Nov 5 (Apache-2.0): 100% local pipeline (Blender + MPFB) that builds a MakeHuman body, projects your photo, dresses from CC0 and retargets walk/idle/type/sit into an animated .glb. No generative AI; author quotes ~6/10 likeness.</description>
-      <category>open-source</category>
-      <category>rigging</category>
-      <category>animation</category>
-      <category>retargeting</category>
-      <category>local</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Hand &amp; Body Rigs 1.1.0 (pose-ready hand and Sentinel GLBs)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-06-hand-body-rigs-1-1-0-mains-et-sentinel-glb-prets-a-poser</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-06-hand-body-rigs-1-1-0-mains-et-sentinel-glb-prets-a-poser</guid>
-      <pubDate>Fri, 06 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Published Nov 5: reusable GLB rig pack (L/R hands + Armored Sentinel V2) with JSON joint mappings and motion previews. MIT on the Sentinel; the hands/ package keeps its own license — check before commercial use.</description>
-      <category>open-source</category>
-      <category>rigging</category>
-      <category>glb</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Rig Bridge 0.4.1 (modular Blender control rigs)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-05-rig-bridge-0-4-1-control-rigs-modulaires-blender</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-05-rig-bridge-0-4-1-control-rigs-modulaires-blender</guid>
-      <pubDate>Thu, 05 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Released Nov 4 (GPL-3.0, Blender 4.2+): Unreal-style Modular Control Rig add-on — detects Mixamo, UE5, Daz, CC/AccuRIG and 16 other standards, drops modules on sockets and compiles a control rig without changing the original bones.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>rigging</category>
-      <category>control-rig</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Bulletproof Retarget 1.3.2</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-05-bulletproof-retarget-1-3-2</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-05-bulletproof-retarget-1-3-2</guid>
-      <pubDate>Thu, 05 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Released Nov 4 (Blender 5.0+, free zip): one-click retarget across P2M, Mixamo, Rigify, UE5, OptiTrack, ARP, Daz, VRM, CC and more — auto-detects up to 58 joints, Full/In Place root motion, FK/IK bake. Warning: no license file on the repo.</description>
-      <category>gratuit</category>
-      <category>blender-addon</category>
-      <category>retargeting</category>
-      <category>mocap</category>
-      <category>licence-absente</category>
       <category>emerging</category>
     </item>
   </channel>

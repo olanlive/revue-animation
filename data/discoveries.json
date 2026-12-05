@@ -4613,5 +4613,107 @@
       "label_en": "GitHub — 'mocap' search (created after Nov 25) sorted by update",
       "url": "https://github.com/search?q=mocap+created%3A%3E2026-11-25&type=repositories&s=updated&o=desc"
     }
+  },
+  {
+    "date": "2026-12-05",
+    "name": "rtm-mocap (mocap webcam en direct sur ton rig dans Blender, doigts compris)",
+    "name_en": "rtm-mocap (live webcam mocap onto your rig in Blender, fingers included)",
+    "summary": "Publié le 5 déc. (MIT) : un tracker MediaPipe Holistic lit ta webcam et un add-on Blender retargete en direct bras, poignets et doigts sur un rig Mixamo, signal lissé (One Euro). Tout en local, Windows et Blender 4.2+ ; pensé pour poser des persos, même assis.",
+    "summary_en": "Released Dec 5 (MIT): a MediaPipe Holistic tracker reads your webcam and a Blender add-on retargets arms, wrists and fingers live onto a Mixamo rig, with One Euro smoothing. Fully local, Windows and Blender 4.2+; built for posing characters, even seated ones.",
+    "url": "https://github.com/mherbold/rtm-mocap",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "mocap",
+      "capture-video",
+      "local",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — recherche « blender rig in:name,description » triée par mise à jour",
+      "label_en": "GitHub — 'blender rig in:name,description' search sorted by update",
+      "url": "https://github.com/search?q=blender+rig+in%3Aname%2Cdescription&type=repositories&s=updated&o=desc"
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "name": "BYOMocap (acteur virtuel en vidéo IA → mocap 3D sur ton perso, dans ComfyUI)",
+    "name_en": "BYOMocap (virtual actor in AI video → 3D mocap on your character, in ComfyUI)",
+    "summary": "Lancé le 4 déc. (MIT) : tu diriges « Jet », un acteur virtuel taillé pour la vision, dans un modèle vidéo (MiniMax-H3, Wan), puis FlowHMR et WiLoR extraient corps et mains et Blender retargete en IK sur ton perso glTF. Nœuds ComfyUI ou CLI ; gros GPU, poids sous licences tierces.",
+    "summary_en": "Launched Dec 4 (MIT): you direct 'Jet', a vision-friendly virtual actor, in a video model (MiniMax-H3, Wan), then FlowHMR and WiLoR extract body and hands and Blender retargets with IK onto your glTF character. ComfyUI nodes or CLI; big GPU, weights under third-party licenses.",
+    "url": "https://github.com/aigengame/BYOMocap",
+    "tags": [
+      "open-source",
+      "comfyui",
+      "mocap",
+      "ia",
+      "retargeting",
+      "blender",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — topic motion-capture (tri par mise à jour)",
+      "label_en": "GitHub — motion-capture topic (sorted by update)",
+      "url": "https://github.com/topics/motion-capture?o=desc&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "name": "Blender 5.4 — nouveau système animfilter (Dope Sheet et Graph Editor réorganisés)",
+    "name_en": "Blender 5.4 — new animfilter system (Dope Sheet and Graph Editor reorganized)",
+    "summary": "Arrivé le 4 déc. dans les builds 5.4 (option expérimentale) : le système qui alimente les éditeurs d'anim, vieux de 17 ans, est remplacé. Canaux rangés par Action, data-blocks plus dupliqués, F-Curves triées par propriété, filtre Minimal et état replié propre à chaque éditeur.",
+    "summary_en": "Landed Dec 4 in 5.4 builds (experimental option): the 17-year-old system feeding the animation editors is replaced. Channels grouped by Action, no more duplicated data-blocks, F-Curves sorted by property, a Minimal filter and per-editor collapsed state.",
+    "url": "https://developer.blender.org/docs/release_notes/5.4/animation_rigging/",
+    "tags": [
+      "open-source",
+      "blender",
+      "keyframing",
+      "graph-editor"
+    ],
+    "source": {
+      "label": "Mastodon — @sybren@fosstodon.org, 4 déc.",
+      "label_en": "Mastodon — @sybren@fosstodon.org, Dec 4",
+      "url": "https://fosstodon.org/@sybren/117728680931230839"
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "name": "ShapeKeyTool 4.0.8 (shape keys du corps synchronisées sur tous les vêtements)",
+    "name_en": "ShapeKeyTool 4.0.8 (body shape keys synced across every outfit)",
+    "summary": "Annoncé le 26 nov., gratuit : relie un corps à ses vêtements et recopie en direct ses valeurs de shape keys sur les clés de même nom ; masque visèmes VRC, MMD et ARKit, repère les clés vides ou en double et les supprime sans crash. Blender 4.2–5.3, licence non précisée.",
+    "summary_en": "Announced Nov 26, free: links a body to its outfits and copies its shape key values live to same-named keys; hides VRC visemes, MMD and ARKit keys, finds empty or duplicate keys and deletes them without crashes. Blender 4.2–5.3, license not stated.",
+    "url": "https://jinxxy.com/Hyroe/shapekeytool",
+    "tags": [
+      "gratuit",
+      "blender-addon",
+      "shape-keys",
+      "facial",
+      "vrchat"
+    ],
+    "source": {
+      "label": "ModelingTechNote — ShapeKeyTool (4 déc. 2026)",
+      "label_en": "ModelingTechNote — ShapeKeyTool (Dec 4, 2026)",
+      "url": "https://modelingtechnote.com/2026/12/04/shapekeytool/"
+    }
+  },
+  {
+    "date": "2026-12-05",
+    "name": "skinning_tools_qt 1.0.6 (poids de skin Maya au chiffre près, pose gardée)",
+    "name_en": "skinning_tools_qt 1.0.6 (precise Maya skin weights while posed)",
+    "summary": "Sorti le 25 nov., v1.0.6 le 30 nov. (MIT) : une fenêtre Maya pour tes poids de skin — peinture avec préréglages, ±0,001 sur les sommets choisis en gardant l'articulation pliée, tableau sommets × influences éditable et copie de poids dans l'ordre de sélection. Maya 2022+ Windows.",
+    "summary_en": "Released Nov 25, v1.0.6 on Nov 30 (MIT): one Maya window for your skin weights — preset-driven painting, ±0.001 nudges on selected vertices while the joint stays bent, an editable vertices × influences table and weight copy in selection order. Maya 2022+ on Windows.",
+    "url": "https://github.com/gadget-design/skinning_tools_qt",
+    "tags": [
+      "open-source",
+      "maya",
+      "rigging",
+      "skinning",
+      "weight-paint"
+    ],
+    "source": {
+      "label": "ModelingTechNote — skinning_tools_qt (5 déc. 2026)",
+      "label_en": "ModelingTechNote — skinning_tools_qt (Dec 5, 2026)",
+      "url": "https://modelingtechnote.com/2026/12/05/skinning-tools-qt/"
+    }
   }
 ]

@@ -5,8 +5,70 @@
     <link>https://olanlive.github.io/revue-animation/en/</link>
     <description>Animation watch — open source software, Blender animation add-ons, rigging, mocap and video capture, 2D animation (Grease Pencil, OpenToonz, Krita…).</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:51:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 09:51:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-animation/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>rtm-mocap (live webcam mocap onto your rig in Blender, fingers included)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-05-rtm-mocap-mocap-webcam-en-direct-sur-ton-rig-dans-blender-doigts-compris</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-05-rtm-mocap-mocap-webcam-en-direct-sur-ton-rig-dans-blender-doigts-compris</guid>
+      <pubDate>Sat, 05 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Released Dec 5 (MIT): a MediaPipe Holistic tracker reads your webcam and a Blender add-on retargets arms, wrists and fingers live onto a Mixamo rig, with One Euro smoothing. Fully local, Windows and Blender 4.2+; built for posing characters, even seated ones.</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>mocap</category>
+      <category>capture-video</category>
+      <category>local</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>BYOMocap (virtual actor in AI video → 3D mocap on your character, in ComfyUI)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-05-byomocap-acteur-virtuel-en-video-ia-mocap-3d-sur-ton-perso-dans-comfyui</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-05-byomocap-acteur-virtuel-en-video-ia-mocap-3d-sur-ton-perso-dans-comfyui</guid>
+      <pubDate>Sat, 05 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Launched Dec 4 (MIT): you direct 'Jet', a vision-friendly virtual actor, in a video model (MiniMax-H3, Wan), then FlowHMR and WiLoR extract body and hands and Blender retargets with IK onto your glTF character. ComfyUI nodes or CLI; big GPU, weights under third-party licenses.</description>
+      <category>open-source</category>
+      <category>comfyui</category>
+      <category>mocap</category>
+      <category>ia</category>
+      <category>retargeting</category>
+      <category>blender</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Blender 5.4 — new animfilter system (Dope Sheet and Graph Editor reorganized)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-05-blender-5-4-nouveau-systeme-animfilter-dope-sheet-et-graph-editor-reorganises</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-05-blender-5-4-nouveau-systeme-animfilter-dope-sheet-et-graph-editor-reorganises</guid>
+      <pubDate>Sat, 05 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Landed Dec 4 in 5.4 builds (experimental option): the 17-year-old system feeding the animation editors is replaced. Channels grouped by Action, no more duplicated data-blocks, F-Curves sorted by property, a Minimal filter and per-editor collapsed state.</description>
+      <category>open-source</category>
+      <category>blender</category>
+      <category>keyframing</category>
+      <category>graph-editor</category>
+    </item>
+    <item>
+      <title>ShapeKeyTool 4.0.8 (body shape keys synced across every outfit)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-05-shapekeytool-4-0-8-shape-keys-du-corps-synchronisees-sur-tous-les-vetements</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-05-shapekeytool-4-0-8-shape-keys-du-corps-synchronisees-sur-tous-les-vetements</guid>
+      <pubDate>Sat, 05 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Announced Nov 26, free: links a body to its outfits and copies its shape key values live to same-named keys; hides VRC visemes, MMD and ARKit keys, finds empty or duplicate keys and deletes them without crashes. Blender 4.2–5.3, license not stated.</description>
+      <category>gratuit</category>
+      <category>blender-addon</category>
+      <category>shape-keys</category>
+      <category>facial</category>
+      <category>vrchat</category>
+    </item>
+    <item>
+      <title>skinning_tools_qt 1.0.6 (precise Maya skin weights while posed)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-05-skinning-tools-qt-1-0-6-poids-de-skin-maya-au-chiffre-pres-pose-gardee</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-05-skinning-tools-qt-1-0-6-poids-de-skin-maya-au-chiffre-pres-pose-gardee</guid>
+      <pubDate>Sat, 05 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Released Nov 25, v1.0.6 on Nov 30 (MIT): one Maya window for your skin weights — preset-driven painting, ±0.001 nudges on selected vertices while the joint stays bent, an editable vertices × influences table and weight copy in selection order. Maya 2022+ on Windows.</description>
+      <category>open-source</category>
+      <category>maya</category>
+      <category>rigging</category>
+      <category>skinning</category>
+      <category>weight-paint</category>
+    </item>
     <item>
       <title>Sablewren Motion Studio 1.0 (phone video → FBX clips on your rig, locally)</title>
       <link>https://olanlive.github.io/revue-animation/en/#2026-12-04-sablewren-motion-studio-1-0-video-de-telephone-clips-fbx-sur-ton-rig-en-local</link>
@@ -1223,67 +1285,6 @@
       <category>animation</category>
       <category>retargeting</category>
       <category>game</category>
-    </item>
-    <item>
-      <title>OpenAnimEasy 0.2.0 (free AnimEasy alternative)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-07-openanimeasy-0-2-0-alternative-libre-a-animeasy</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-07-openanimeasy-0-2-0-alternative-libre-a-animeasy</guid>
-      <pubDate>Sat, 07 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Released Nov 6 (GPL-3.0, Blender 4.4+/5.2): a free AnimEasy alternative — 36+ timing/curve/spacing/posing operators, JSON pose library, and in 0.2.0 editable motion paths in the 3D View.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>animation</category>
-      <category>motion-paths</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Kimodo Motion Importer 1.0.0 (Kimodo NPZ → your rig)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-07-kimodo-motion-importer-1-0-0-npz-kimodo-ton-rig</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-07-kimodo-motion-importer-1-0-0-npz-kimodo-ton-rig</guid>
-      <pubDate>Sat, 07 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Released Nov 4 (Apache-2.0): imports Kimodo motions (.npz, SOMA/SMPL-X/G1) and retargets them onto your Mixamo, Rigify, UE or VRM rig — auto bone map, scaled root motion, a ready-to-edit Blender action.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>retargeting</category>
-      <category>mocap</category>
-      <category>ia</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Rigby2D 0.5.0 (Defold, sprite sheets, auto mesh)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-07-rigby2d-0-5-0-defold-sprite-sheets-mesh-auto</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-07-rigby2d-0-5-0-defold-sprite-sheets-mesh-auto</guid>
-      <pubDate>Sat, 07 Nov 2026 09:51:00 +0100</pubDate>
-      <description>First covered Oct 15; Nov 6 ships 0.5.0 (MIT): native C++ Defold runtime (frame-perfect), sprite-sheet/atlas export, one-click mesh from image alpha, Godot out of preview, Win/Mac/Linux installers.</description>
-      <category>open-source</category>
-      <category>2d</category>
-      <category>rigging</category>
-      <category>skeletal</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Editable Motion Paths 2.0.0 (editable arcs in the 3D View)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-06-editable-motion-paths-2-0-0-arcs-editables-dans-la-vue-3d</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-06-editable-motion-paths-2-0-0-arcs-editables-dans-la-vue-3d</guid>
-      <pubDate>Fri, 06 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Released Nov 5 (GPL-3.0, Blender 4.4+): motion paths become an editable mesh — keys, Bézier handles, sculpt, timing chart, dissolve for mocap cleanup. Location/rotation/scale/value, several bones, Global/Local/Camera space; every edit lands as ordinary F-Curves.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>animation</category>
-      <category>motion-paths</category>
-      <category>mocap</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>UniView 2.1.0 (asset &amp; rig visualizer)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-06-uniview-2-1-0-visualiseur-dassets-et-de-rigs</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-06-uniview-2-1-0-visualiseur-dassets-et-de-rigs</guid>
-      <pubDate>Fri, 06 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Released today (MIT, Python/PyQt6/ModernGL): a lightweight viewer to inspect an asset and its skeleton — interactive FK gimbal, wireframe overlay, live bbox, Blender-style orientation. Handy for rig review outside a DCC.</description>
-      <category>open-source</category>
-      <category>rigging</category>
-      <category>viewer</category>
-      <category>emerging</category>
     </item>
   </channel>
 </rss>

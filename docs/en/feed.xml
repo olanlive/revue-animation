@@ -5,8 +5,75 @@
     <link>https://olanlive.github.io/revue-animation/en/</link>
     <description>Animation watch — open source software, Blender animation add-ons, rigging, mocap and video capture, 2D animation (Grease Pencil, OpenToonz, Krita…).</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 09:51:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:51:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-animation/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2T3 Mocap for ComfyUI (video → clean mocap, planted feet, on SAM 3D Body)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-06-2t3-mocap-pour-comfyui-video-mocap-propre-pieds-ancres-sur-sam-3d-body</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-06-2t3-mocap-pour-comfyui-video-mocap-propre-pieds-ancres-sur-sam-3d-body</guid>
+      <pubDate>Sun, 06 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Published Dec 6 (MIT): ComfyUI nodes that solve the whole SAM 3D Body clip at once — IK-planted feet, depth-smoothed trajectory, rebuilt arms and fingers — then export BVH or GLB with Mixamo bone names for Blender, Unreal, Unity and Godot.</description>
+      <category>open-source</category>
+      <category>comfyui</category>
+      <category>mocap</category>
+      <category>capture-video</category>
+      <category>ia</category>
+      <category>retargeting</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>MotionEdit 3.0.0 (non-destructive FBX editing with a Premiere-style timeline)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-06-motionedit-3-0-0-montage-fbx-non-destructif-avec-timeline-facon-premiere</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-06-motionedit-3-0-0-montage-fbx-non-destructif-avec-timeline-facon-premiere</guid>
+      <pubDate>Sun, 06 Dec 2026 09:51:00 +0100</pubDate>
+      <description>v3.0.0 on Dec 5 (MIT): an FBX animation clip editor with an NLE timeline (razor, slip, roll, ripple), 3D source/program monitors, plus optional local MotionBricks AI inbetweening and RGB MoCap retargeting. Trim, mirror, loop without breaking the skeleton. Windows.</description>
+      <category>open-source</category>
+      <category>fbx</category>
+      <category>mocap</category>
+      <category>ia</category>
+      <category>montage-anim</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>V2B Studio 2.2.0 (film clip → animated mannequin and camera in Blender)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-06-v2b-studio-2-2-0-extrait-de-film-mannequin-anime-et-camera-dans-blender</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-06-v2b-studio-2-2-0-extrait-de-film-mannequin-anime-et-camera-dans-blender</guid>
+      <pubDate>Sun, 06 Dec 2026 09:51:00 +0100</pubDate>
+      <description>v2.2.0 on Dec 4: a Windows app that turns a video shot into a Blender mannequin animation, with multi-shot splitting, multi-person tracking, Retarget Studio, camera motion and an MCP server, running locally on GPU. Non-commercial license, not open source.</description>
+      <category>non-commercial</category>
+      <category>blender</category>
+      <category>mocap</category>
+      <category>capture-video</category>
+      <category>retargeting</category>
+      <category>local</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>BBrbx 3.2.6 (Blender ⇄ Roblox Studio rigs and animations in one click)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-06-bbrbx-3-2-6-rigs-et-animations-blender-roblox-studio-en-un-clic</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-06-bbrbx-3-2-6-rigs-et-animations-blender-roblox-studio-en-un-clic</guid>
+      <pubDate>Sun, 06 Dec 2026 09:51:00 +0100</pubDate>
+      <description>GPL-3.0 fork of RBXMonkey, v3.2.6 on Dec 5: edit a weapon or viewmodel rig in Blender and sync it to Studio in one click, import every action at once, upload batches, and Studio flags anything it plays differently from Blender.</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>roblox</category>
+      <category>rigging</category>
+      <category>animation</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>vrm-expressions (VRM expressions wired automatically from shape keys)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-06-vrm-expressions-expressions-vrm-cablees-automatiquement-depuis-les-shape-keys</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-06-vrm-expressions-expressions-vrm-cablees-automatiquement-depuis-les-shape-keys</guid>
+      <pubDate>Sun, 06 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Published Dec 5 (MIT): a Python tool that reads a .vrm, recognises VRoid, ARKit 52, VRChat or MMD shape keys and wires them to VRM expressions (visemes, blinks, emotions, eye look), building any missing ones. The rest of the model is left untouched.</description>
+      <category>open-source</category>
+      <category>vrm</category>
+      <category>shape-keys</category>
+      <category>facial</category>
+      <category>lip-sync</category>
+      <category>emerging</category>
+    </item>
     <item>
       <title>rtm-mocap (live webcam mocap onto your rig in Blender, fingers included)</title>
       <link>https://olanlive.github.io/revue-animation/en/#2026-12-05-rtm-mocap-mocap-webcam-en-direct-sur-ton-rig-dans-blender-doigts-compris</link>
@@ -1223,68 +1290,6 @@
       <category>puppet</category>
       <category>local</category>
       <category>emerging</category>
-    </item>
-    <item>
-      <title>LivLiv Player 0.3.0 (2.5D web character with lip sync)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-08-livliv-player-0-3-0-perso-2-5d-pour-le-web-avec-lip-sync</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-08-livliv-player-0-3-0-perso-2-5d-pour-le-web-avec-lip-sync</guid>
-      <pubDate>Sun, 08 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Open-sourced Nov 5 (Apache-2.0), on npm since 0.3.0 on Nov 6: a ~30 KB WebGL2 player that makes a 2.5D character talk (lip sync from mic, audio or video), follows your face via webcam and also plays VRM and PNGTuber. 21 characters, own licences.</description>
-      <category>open-source</category>
-      <category>2d</category>
-      <category>lip-sync</category>
-      <category>web</category>
-      <category>vrm</category>
-      <category>facial</category>
-    </item>
-    <item>
-      <title>Annex Labeler 1.0 (C3D mocap marker labeling on Mac)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-08-annex-labeler-1-0-labellisation-de-marqueurs-mocap-c3d-sur-mac</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-08-annex-labeler-1-0-labellisation-de-marqueurs-mocap-c3d-sur-mac</guid>
-      <pubDate>Sun, 08 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Released Nov 6 on the Mac App Store: opens C3D files from any mocap system, labels markers by click, fills gaps with splines and re-exports C3D, for free. The Pro subscription adds model-based auto-labeling (reads .vsk) and rigid-body gap filling.</description>
-      <category>freemium</category>
-      <category>mocap</category>
-      <category>c3d</category>
-      <category>cleanup</category>
-      <category>macos</category>
-    </item>
-    <item>
-      <title>Tr_overlap (overlap and follow-through baked to keys, Blender and Maya)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-08-tr-overlap-overlap-et-follow-through-cuits-en-cles-blender-et-maya</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-08-tr-overlap-overlap-et-follow-through-cuits-en-cles-blender-et-maya</guid>
-      <pubDate>Sun, 08 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Spotted Nov 7: select your controls or bones, click, and Tr_overlap bakes overlap, spring or cloth-like motion for hair and clothes into keys, with colliders, wind and loop mode, leaving your action intact. Free edition, Pro at $11.99.</description>
-      <category>freemium</category>
-      <category>blender-addon</category>
-      <category>maya</category>
-      <category>animation</category>
-      <category>secondary-motion</category>
-    </item>
-    <item>
-      <title>BlenderBiped 0.8.9 (Rigify Biped-style controls)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-07-blenderbiped-0-8-9-rigify-facon-biped-3ds-max</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-07-blenderbiped-0-8-9-rigify-facon-biped-3ds-max</guid>
-      <pubDate>Sat, 07 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Released Nov 5 (GPL-2.0+, Blender 5.2+ Rigify): a Biped feature set — FK when you rotate the upper arm/thigh, IK when you move the hand/foot, auto sync, Planted/Sliding keys, FBX import for Mixamo/Biped/Humanoid.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>rigging</category>
-      <category>ik-fk</category>
-      <category>rigify</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Moveset 1.3.8 (animation library for any humanoid rig)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-07-moveset-1-3-8-bibliotheque-danims-pour-tout-rig-humain</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-07-moveset-1-3-8-bibliotheque-danims-pour-tout-rig-humain</guid>
-      <pubDate>Sat, 07 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Updated Nov 6 (GPL, Blender 4.2–5.2): 893 retargetable clips for Rigify/Mixamo/UE/VRoid — Miner and sword-and-shield kits, 13 manner packs, freemium (55 free clips on itch, full pack ~$30).</description>
-      <category>freemium</category>
-      <category>blender-addon</category>
-      <category>animation</category>
-      <category>retargeting</category>
-      <category>game</category>
     </item>
   </channel>
 </rss>

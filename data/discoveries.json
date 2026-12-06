@@ -4715,5 +4715,112 @@
       "label_en": "ModelingTechNote — skinning_tools_qt (Dec 5, 2026)",
       "url": "https://modelingtechnote.com/2026/12/05/skinning-tools-qt/"
     }
+  },
+  {
+    "date": "2026-12-06",
+    "name": "2T3 Mocap pour ComfyUI (vidéo → mocap propre, pieds ancrés, sur SAM 3D Body)",
+    "name_en": "2T3 Mocap for ComfyUI (video → clean mocap, planted feet, on SAM 3D Body)",
+    "summary": "Publié le 6 déc. (MIT) : des nœuds ComfyUI qui résolvent tout le clip SAM 3D Body d'un coup — pieds ancrés par IK, trajectoire lissée en profondeur, bras et doigts reconstruits — puis exportent BVH ou GLB aux noms Mixamo pour Blender, Unreal, Unity et Godot.",
+    "summary_en": "Published Dec 6 (MIT): ComfyUI nodes that solve the whole SAM 3D Body clip at once — IK-planted feet, depth-smoothed trajectory, rebuilt arms and fingers — then export BVH or GLB with Mixamo bone names for Blender, Unreal, Unity and Godot.",
+    "url": "https://github.com/DavidSchobl/ComfyUI-2T3-Mocap",
+    "tags": [
+      "open-source",
+      "comfyui",
+      "mocap",
+      "capture-video",
+      "ia",
+      "retargeting",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « bvh », triée par mise à jour (6 déc.)",
+      "label_en": "GitHub search — “bvh”, sorted by update (Dec 6)",
+      "url": "https://github.com/search?q=bvh&type=repositories&s=updated&o=desc"
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "name": "MotionEdit 3.0.0 (montage FBX non destructif avec timeline façon Premiere)",
+    "name_en": "MotionEdit 3.0.0 (non-destructive FBX editing with a Premiere-style timeline)",
+    "summary": "v3.0.0 le 5 déc. (MIT) : un éditeur de clips d'animation FBX avec timeline NLE (cutter, slip, roll, ripple), moniteurs source/programme en 3D, et en option l'intervalle IA local MotionBricks et le retarget RGB MoCap. Trim, miroir, boucle sans casser le squelette. Windows.",
+    "summary_en": "v3.0.0 on Dec 5 (MIT): an FBX animation clip editor with an NLE timeline (razor, slip, roll, ripple), 3D source/program monitors, plus optional local MotionBricks AI inbetweening and RGB MoCap retargeting. Trim, mirror, loop without breaking the skeleton. Windows.",
+    "url": "https://github.com/Aikawa-ai/MotionEdit",
+    "tags": [
+      "open-source",
+      "fbx",
+      "mocap",
+      "ia",
+      "montage-anim",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — topic motion-capture, trié par mise à jour (6 déc.)",
+      "label_en": "GitHub — motion-capture topic, sorted by update (Dec 6)",
+      "url": "https://github.com/topics/motion-capture?o=desc&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "name": "V2B Studio 2.2.0 (extrait de film → mannequin animé et caméra dans Blender)",
+    "name_en": "V2B Studio 2.2.0 (film clip → animated mannequin and camera in Blender)",
+    "summary": "v2.2.0 le 4 déc. : appli Windows qui transforme un plan vidéo en animation de mannequin Blender, avec découpe multi-plans, suivi de plusieurs personnes, Retarget Studio, mouvement de caméra et serveur MCP, en local sur GPU. Licence non commerciale, pas libre.",
+    "summary_en": "v2.2.0 on Dec 4: a Windows app that turns a video shot into a Blender mannequin animation, with multi-shot splitting, multi-person tracking, Retarget Studio, camera motion and an MCP server, running locally on GPU. Non-commercial license, not open source.",
+    "url": "https://github.com/crazyjack44/V2B-Studio",
+    "tags": [
+      "non-commercial",
+      "blender",
+      "mocap",
+      "capture-video",
+      "retargeting",
+      "local",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — topic motion-capture, trié par mise à jour (6 déc.)",
+      "label_en": "GitHub — motion-capture topic, sorted by update (Dec 6)",
+      "url": "https://github.com/topics/motion-capture?o=desc&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "name": "BBrbx 3.2.6 (rigs et animations Blender ⇄ Roblox Studio en un clic)",
+    "name_en": "BBrbx 3.2.6 (Blender ⇄ Roblox Studio rigs and animations in one click)",
+    "summary": "Fork GPL-3.0 de RBXMonkey, v3.2.6 le 5 déc. : tu modifies un rig d'arme ou de viewmodel dans Blender et tu le synchronises dans Studio en un clic, tu importes toutes les actions d'un coup, tu envoies des lots et Studio signale ce qu'il joue autrement que Blender.",
+    "summary_en": "GPL-3.0 fork of RBXMonkey, v3.2.6 on Dec 5: edit a weapon or viewmodel rig in Blender and sync it to Studio in one click, import every action at once, upload batches, and Studio flags anything it plays differently from Blender.",
+    "url": "https://github.com/Budloks/BBrbx",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "roblox",
+      "rigging",
+      "animation",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « blender rig », triée par mise à jour (6 déc.)",
+      "label_en": "GitHub search — “blender rig”, sorted by update (Dec 6)",
+      "url": "https://github.com/search?q=blender+rig&type=repositories&s=updated&o=desc"
+    }
+  },
+  {
+    "date": "2026-12-06",
+    "name": "vrm-expressions (expressions VRM câblées automatiquement depuis les shape keys)",
+    "name_en": "vrm-expressions (VRM expressions wired automatically from shape keys)",
+    "summary": "Publié le 5 déc. (MIT) : un outil Python qui lit un .vrm, reconnaît les shape keys VRoid, ARKit 52, VRChat ou MMD et les branche sur les expressions VRM (visèmes, clignements, émotions, regard), en créant celles qui manquent. Le reste du modèle reste intact.",
+    "summary_en": "Published Dec 5 (MIT): a Python tool that reads a .vrm, recognises VRoid, ARKit 52, VRChat or MMD shape keys and wires them to VRM expressions (visemes, blinks, emotions, eye look), building any missing ones. The rest of the model is left untouched.",
+    "url": "https://github.com/zmmwwdkrvz-sketch/vrm-expressions",
+    "tags": [
+      "open-source",
+      "vrm",
+      "shape-keys",
+      "facial",
+      "lip-sync",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « lipsync », triée par mise à jour (6 déc.)",
+      "label_en": "GitHub search — “lipsync”, sorted by update (Dec 6)",
+      "url": "https://github.com/search?q=lipsync&type=repositories&s=updated&o=desc"
+    }
   }
 ]

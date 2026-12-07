@@ -5,8 +5,45 @@
     <link>https://olanlive.github.io/revue-animation/en/</link>
     <description>Animation watch — open source software, Blender animation add-ons, rigging, mocap and video capture, 2D animation (Grease Pencil, OpenToonz, Krita…).</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 09:51:00 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:51:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-animation/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Mannequin Matcher 1.0.1 (your rigged character matched to the UE5 or UEFN mannequin)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-07-mannequin-matcher-1-0-1-ton-perso-rigge-aligne-sur-le-mannequin-ue5-ou-uefn</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-07-mannequin-matcher-1-0-1-ton-perso-rigge-aligne-sur-le-mannequin-ue5-ou-uefn</guid>
+      <pubDate>Mon, 07 Dec 2026 09:51:00 +0100</pubDate>
+      <description>GPL-3.0 Blender extension released Dec 6: one click removes bones the UE5/UEFN mannequin lacks (weights moved to the parent), switches to centimetres, and matches rest pose and bone orientation. Unreal's animations, retargeter and hand IK then work unchanged.</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>rigging</category>
+      <category>retargeting</category>
+      <category>unreal</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>FBX to Blender Rig 0.2.0 (FBX animations transferred to your rig, in XYZ Euler)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-07-fbx-to-blender-rig-0-2-0-anims-fbx-transferees-sur-ton-rig-en-euler-xyz</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-07-fbx-to-blender-rig-0-2-0-anims-fbx-transferees-sur-ton-rig-en-euler-xyz</guid>
+      <pubDate>Mon, 07 Dec 2026 09:51:00 +0100</pubDate>
+      <description>AGPL-3.0 Blender add-on, v0.2.0 on Dec 7: transfers the action of an imported FBX armature (mocap, RGBMoCap…) to your existing rig, converting quaternions to continuous XYZ Euler, with optional root orientation fix, into a new action that leaves the source intact.</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>retargeting</category>
+      <category>mocap</category>
+      <category>fbx</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>MOCAPFAN HTR Importer (HTR mocap files straight into Blender)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-07-mocapfan-htr-importer-fichiers-de-mocap-htr-directement-dans-blender</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-07-mocapfan-htr-importer-fichiers-de-mocap-htr-directement-dans-blender</guid>
+      <pubDate>Mon, 07 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Free, open-source (GPL-3.0) add-on presented Dec 3: imports Motion Analysis Cortex HTR files into Blender 4.5+, fixed or variable-length skeletons, all six rotation orders, as a standard armature and action ready for your retargeting tools.</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>mocap</category>
+      <category>import</category>
+    </item>
     <item>
       <title>2T3 Mocap for ComfyUI (video → clean mocap, planted feet, on SAM 3D Body)</title>
       <link>https://olanlive.github.io/revue-animation/en/#2026-12-06-2t3-mocap-pour-comfyui-video-mocap-propre-pieds-ancres-sur-sam-3d-body</link>
@@ -1249,46 +1286,6 @@
       <category>blender-addon</category>
       <category>mocap</category>
       <category>performance</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Webcam Avatar Studio 1.2.0 (webcam mocap down to the fingers, BVH export)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-08-webcam-avatar-studio-1-2-0-mocap-webcam-jusquaux-doigts-export-bvh</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-08-webcam-avatar-studio-1-2-0-mocap-webcam-jusquaux-doigts-export-bvh</guid>
-      <pubDate>Sun, 08 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Released Nov 7: a plain webcam captures face, body, hands and every finger, drives VSeeFace/Warudo over VMC and exports BVH for Blender. 1.2.0 shows your VRM in OBS without a VTuber app. MIT code, but non-commercial models.</description>
-      <category>non-commercial</category>
-      <category>mocap</category>
-      <category>webcam</category>
-      <category>vrm</category>
-      <category>local</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>reanimate-motion (video → BVH on any character)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-08-reanimate-motion-video-bvh-sur-nimporte-quel-perso</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-08-reanimate-motion-video-bvh-sur-nimporte-quel-perso</guid>
-      <pubDate>Sun, 08 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Published Nov 7 (MIT): this command-line kit tracks the body frame by frame in a video, cleans and solves it into a BVH with Mixamo bone names, then keys your Blender rig or a three.js character. Runs locally, with checks proving each rule.</description>
-      <category>open-source</category>
-      <category>mocap</category>
-      <category>capture-video</category>
-      <category>retargeting</category>
-      <category>local</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>RuiC-2D (one illustration → rigged, lip-synced 2D avatar)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-08-ruic-2d-une-illustration-avatar-2d-rigge-et-lip-synce</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-08-ruic-2d-une-illustration-avatar-2d-rigge-et-lip-synce</guid>
-      <pubDate>Sun, 08 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Published Nov 6 (MIT): from a single front-facing illustration, this local editor splits the parts, adds a deformable mesh, syncs the mouth to your voice, animates blinks and tail on a timeline and runs from your webcam (MediaPipe) into OBS.</description>
-      <category>open-source</category>
-      <category>2d</category>
-      <category>rigging</category>
-      <category>lip-sync</category>
-      <category>puppet</category>
-      <category>local</category>
       <category>emerging</category>
     </item>
   </channel>

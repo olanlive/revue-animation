@@ -4822,5 +4822,66 @@
       "label_en": "GitHub search — “lipsync”, sorted by update (Dec 6)",
       "url": "https://github.com/search?q=lipsync&type=repositories&s=updated&o=desc"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "name": "Mannequin Matcher 1.0.1 (ton perso riggé aligné sur le mannequin UE5 ou UEFN)",
+    "name_en": "Mannequin Matcher 1.0.1 (your rigged character matched to the UE5 or UEFN mannequin)",
+    "summary": "Extension Blender GPL-3.0 sortie le 6 déc. : en un clic, elle retire les os absents du mannequin UE5/UEFN (poids reportés au parent), met en centimètres, recale la rest pose et l'orientation des os. Les anims, le retargeter et l'IK des mains d'Unreal marchent tels quels.",
+    "summary_en": "GPL-3.0 Blender extension released Dec 6: one click removes bones the UE5/UEFN mannequin lacks (weights moved to the parent), switches to centimetres, and matches rest pose and bone orientation. Unreal's animations, retargeter and hand IK then work unchanged.",
+    "url": "https://github.com/PolygonHive/mannequin-matcher",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "rigging",
+      "retargeting",
+      "unreal",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « blender rig », triée par mise à jour (7 déc.)",
+      "label_en": "GitHub search — “blender rig”, sorted by update (Dec 7)",
+      "url": "https://github.com/search?q=blender+rig&type=repositories&s=updated&o=desc"
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "name": "FBX to Blender Rig 0.2.0 (anims FBX transférées sur ton rig, en Euler XYZ)",
+    "name_en": "FBX to Blender Rig 0.2.0 (FBX animations transferred to your rig, in XYZ Euler)",
+    "summary": "Add-on Blender AGPL-3.0, v0.2.0 le 7 déc. : il transfère l'action d'une armature FBX (mocap, RGBMoCap…) sur ton rig existant en convertissant les quaternions en Euler XYZ continus, avec correction de l'orientation du root, dans une nouvelle action sans toucher la source.",
+    "summary_en": "AGPL-3.0 Blender add-on, v0.2.0 on Dec 7: transfers the action of an imported FBX armature (mocap, RGBMoCap…) to your existing rig, converting quaternions to continuous XYZ Euler, with optional root orientation fix, into a new action that leaves the source intact.",
+    "url": "https://github.com/plannetzero89-commits/FBX-to-Blender-Rig",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "retargeting",
+      "mocap",
+      "fbx",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « blender rig », triée par mise à jour (7 déc.)",
+      "label_en": "GitHub search — “blender rig”, sorted by update (Dec 7)",
+      "url": "https://github.com/search?q=blender+rig&type=repositories&s=updated&o=desc"
+    }
+  },
+  {
+    "date": "2026-12-07",
+    "name": "MOCAPFAN HTR Importer (fichiers de mocap HTR directement dans Blender)",
+    "name_en": "MOCAPFAN HTR Importer (HTR mocap files straight into Blender)",
+    "summary": "Add-on gratuit et libre (GPL-3.0) présenté le 3 déc. : il importe les fichiers HTR de Motion Analysis Cortex dans Blender 4.5+, squelettes à longueur fixe ou variable, six ordres de rotation, en armature et action standard prêtes pour tes outils de retarget.",
+    "summary_en": "Free, open-source (GPL-3.0) add-on presented Dec 3: imports Motion Analysis Cortex HTR files into Blender 4.5+, fixed or variable-length skeletons, all six rotation orders, as a standard armature and action ready for your retargeting tools.",
+    "url": "https://mocapfan.jp/htr-importer-en/",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "mocap",
+      "import"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « mocap », triée par mise à jour (7 déc.)",
+      "label_en": "GitHub search — “mocap”, sorted by update (Dec 7)",
+      "url": "https://github.com/search?q=mocap&type=repositories&s=updated&o=desc"
+    }
   }
 ]

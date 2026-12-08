@@ -5,8 +5,68 @@
     <link>https://olanlive.github.io/revue-animation/</link>
     <description>Veille animation — logiciels open source, add-ons Blender d’animation, rigging, mocap et capture vidéo, animation 2D (Grease Pencil, OpenToonz, Krita…).</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 07 Dec 2026 09:51:00 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:51:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-animation/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ML Inbetweener 1.0.0 (l'IA génère le mouvement entre tes poses clés, Blender et Maya)</title>
+      <link>https://olanlive.github.io/revue-animation/#2026-12-08-ml-inbetweener-1-0-0-l-ia-genere-le-mouvement-entre-tes-poses-cles-blender-et-maya</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-12-08-ml-inbetweener-1-0-0-l-ia-genere-le-mouvement-entre-tes-poses-cles-blender-et-maya</guid>
+      <pubDate>Tue, 08 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Outil libre (GPL-3.0) de Mauro Lopez, TD chez Naughty Dog, sorti le 6 déc. : tu poses tes clés, un transformer crée le mouvement entre elles, avec curseurs de style, poignées mains/pieds et pieds verrouillés. Poids entraînés entre autres sur LAFAN1 (non commercial).</description>
+      <category>open-source</category>
+      <category>ia</category>
+      <category>blender-addon</category>
+      <category>maya</category>
+      <category>keyframing</category>
+    </item>
+    <item>
+      <title>Mocap Cleaner 3.1.0 (mocap lissée et allégée en clés, prête pour le jeu)</title>
+      <link>https://olanlive.github.io/revue-animation/#2026-12-08-mocap-cleaner-3-1-0-mocap-lissee-et-allegee-en-cles-prete-pour-le-jeu</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-12-08-mocap-cleaner-3-1-0-mocap-lissee-et-allegee-en-cles-prete-pour-le-jeu</guid>
+      <pubDate>Tue, 08 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Extension Blender 4.4+ libre (Apache-2.0) publiée le 7 déc. : elle lisse le jitter, retire les pops et le glissement des pieds, corrige les flips de rotation et réduit les clés (166 000 → ~4 000 dans la démo), avec budget de clés et presets.</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>mocap</category>
+      <category>cleanup</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>GaitKeeper 0.9.0 (contrôle qualité de tes clips : pieds qui patinent, genoux à l'envers)</title>
+      <link>https://olanlive.github.io/revue-animation/#2026-12-08-gaitkeeper-0-9-0-controle-qualite-de-tes-clips-pieds-qui-patinent-genoux-a-l-envers</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-12-08-gaitkeeper-0-9-0-controle-qualite-de-tes-clips-pieds-qui-patinent-genoux-a-l-envers</guid>
+      <pubDate>Tue, 08 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Add-on Blender 4.2+ gratuit et libre (GPL-3.0), bêta sortie le 5 déc. : il note chaque clip PASS/WARN/FAIL (pieds qui patinent ou s'enfoncent, genoux à l'envers, pops, boucles qui accrochent), bipèdes et quadrupèdes, et corrige sur une copie du clip.</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>animation</category>
+      <category>cleanup</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Live Animation Retargeting (retarget mocap → rig en direct, offsets réglés pendant la lecture)</title>
+      <link>https://olanlive.github.io/revue-animation/#2026-12-08-live-animation-retargeting-retarget-mocap-rig-en-direct-offsets-regles-pendant-la-lecture</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-12-08-live-animation-retargeting-retarget-mocap-rig-en-direct-offsets-regles-pendant-la-lecture</guid>
+      <pubDate>Tue, 08 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Add-on Blender 4.2+ libre (GPL-3.0) mis en ligne le 7 déc., inspiré de l'Animation Retargeting Tool de Maya : la mocap pilote ton rig en temps réel, tu règles offsets et influence par os en lecture, auto-map Mixamo/Rokoko/UE vers Rigify ou ARP, puis bake.</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>retargeting</category>
+      <category>mocap</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>AnimToolShed 1.0.0 (AnimToolBox reprise pour Blender 5 : contrôles temporaires, Smart Bake)</title>
+      <link>https://olanlive.github.io/revue-animation/#2026-12-08-animtoolshed-1-0-0-animtoolbox-reprise-pour-blender-5-controles-temporaires-smart-bake</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-12-08-animtoolshed-1-0-0-animtoolbox-reprise-pour-blender-5-controles-temporaires-smart-bake</guid>
+      <pubDate>Tue, 08 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Fork libre (GPL-2.0+) d'AnimToolBox de Tal Hershkovich, sorti le 5 déc. et refait pour Blender 5 : contrôles temporaires FK/IK, Smart Bake qui garde tes clés, motion path éditable dans le viewport, inbetweens et outils de clés, actions à slots gérées.</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>animation</category>
+      <category>keyframing</category>
+      <category>motion-paths</category>
+    </item>
     <item>
       <title>Mannequin Matcher 1.0.1 (ton perso riggé aligné sur le mannequin UE5 ou UEFN)</title>
       <link>https://olanlive.github.io/revue-animation/#2026-12-07-mannequin-matcher-1-0-1-ton-perso-rigge-aligne-sur-le-mannequin-ue5-ou-uefn</link>
@@ -1225,67 +1285,6 @@
       <category>rigging</category>
       <category>ik-fk</category>
       <category>control-rig</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>zh-lipsync 0.1.0 (lip-sync phonétique pour le mandarin)</title>
-      <link>https://olanlive.github.io/revue-animation/#2026-11-10-zh-lipsync-0-1-0-lip-sync-phonetique-pour-le-mandarin</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-11-10-zh-lipsync-0-1-0-lip-sync-phonetique-pour-le-mandarin</guid>
-      <pubDate>Tue, 10 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Sorti le 10 nov. : transforme une voix en mandarin (avec sous-titres si tu en as) en timeline JSON de formes de bouche a/i/u/e/o/n calées sur chaque syllabe, pas sur le volume. Local via faster-whisper, export au format Rhubarb. MIT, pensé pour avatars 2D.</description>
-      <category>open-source</category>
-      <category>lip-sync</category>
-      <category>visemes</category>
-      <category>local</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>BVH Motion Retargeter 5.0.0 (nettoyage de mocap : contacts et bras)</title>
-      <link>https://olanlive.github.io/revue-animation/#2026-11-09-bvh-motion-retargeter-5-0-0-nettoyage-de-mocap-contacts-et-bras</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-11-09-bvh-motion-retargeter-5-0-0-nettoyage-de-mocap-contacts-et-bras</guid>
-      <pubDate>Mon, 09 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Sortie le 9 nov., déjà vue le 4 nov. en 4.0 : la V5 devient un atelier de nettoyage de mocap dans Blender. Tu marques talons, orteils ou mains en contact, l’addon corrige racine et chaînes dans le temps et répare les rotations de bras ratées (jusqu’à 3 s). MIT.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>mocap</category>
-      <category>retargeting</category>
-      <category>cleanup</category>
-      <category>vmd</category>
-    </item>
-    <item>
-      <title>RigSwitch (changement de tenue ou d’accessoire en un clic sur n’importe quel rig)</title>
-      <link>https://olanlive.github.io/revue-animation/#2026-11-09-rigswitch-changement-de-tenue-ou-daccessoire-en-un-clic-sur-nimporte-quel-rig</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-11-09-rigswitch-changement-de-tenue-ou-daccessoire-en-un-clic-sur-nimporte-quel-rig</guid>
-      <pubDate>Mon, 09 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Publié le 8 nov. : RigSwitch crée en un clic un slider qui permute tenues et accessoires sur ton rig, avec des drivers natifs, donc le rig marche chez n’importe qui sans l’addon. Blender 4.2 à 5.2. Version Lite gratuite, complète à 12 $ sur BlendKit.</description>
-      <category>freemium</category>
-      <category>blender-addon</category>
-      <category>rigging</category>
-      <category>drivers</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Loop Noise 1.0.0 (bruit de F-curve qui boucle sans saut)</title>
-      <link>https://olanlive.github.io/revue-animation/#2026-11-09-loop-noise-1-0-0-bruit-de-f-curve-qui-boucle-sans-saut</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-11-09-loop-noise-1-0-0-bruit-de-f-curve-qui-boucle-sans-saut</guid>
-      <pubDate>Mon, 09 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Publié le 1er nov. : le même bruit que le modificateur Noise de Blender, mais cyclique sur la plage de frames choisie, sans saut de position ni de vitesse au raccord. Idéal pour idles, respiration et camera shake en boucle. GPL-3.0.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>animation</category>
-      <category>f-curves</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Faster Scrubbing 1.6.2 (scrub fluide sur les grosses mocap)</title>
-      <link>https://olanlive.github.io/revue-animation/#2026-11-09-faster-scrubbing-1-6-2-scrub-fluide-sur-les-grosses-mocap</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-11-09-faster-scrubbing-1-6-2-scrub-fluide-sur-les-grosses-mocap</guid>
-      <pubDate>Mon, 09 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Mis à jour le 5 nov. : cache automatiquement les clés dans le Dope Sheet et le Graph Editor pendant la lecture ou le scrub, pour que la timeline ne rame plus sur des mocap de milliers de frames. La 1.6.2 détecte le scrub via les handlers de frame. GPL-3.0.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>mocap</category>
-      <category>performance</category>
       <category>emerging</category>
     </item>
   </channel>

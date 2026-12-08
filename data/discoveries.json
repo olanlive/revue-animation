@@ -4883,5 +4883,105 @@
       "label_en": "GitHub search — “mocap”, sorted by update (Dec 7)",
       "url": "https://github.com/search?q=mocap&type=repositories&s=updated&o=desc"
     }
+  },
+  {
+    "date": "2026-12-08",
+    "name": "ML Inbetweener 1.0.0 (l'IA génère le mouvement entre tes poses clés, Blender et Maya)",
+    "name_en": "ML Inbetweener 1.0.0 (AI generates the motion between your key poses, Blender and Maya)",
+    "summary": "Outil libre (GPL-3.0) de Mauro Lopez, TD chez Naughty Dog, sorti le 6 déc. : tu poses tes clés, un transformer crée le mouvement entre elles, avec curseurs de style, poignées mains/pieds et pieds verrouillés. Poids entraînés entre autres sur LAFAN1 (non commercial).",
+    "summary_en": "Open-source (GPL-3.0) tool by Naughty Dog TD Mauro Lopez, released Dec 6: set your keys and a transformer creates the motion in between, with style sliders, hand/foot handles and foot locking. Weights trained on data including LAFAN1 (non-commercial).",
+    "url": "https://github.com/lopezmauro/ml-Inbetweener",
+    "tags": [
+      "open-source",
+      "ia",
+      "blender-addon",
+      "maya",
+      "keyframing"
+    ],
+    "source": {
+      "label": "CG Channel — tag animation (7 déc.)",
+      "label_en": "CG Channel — animation tag (Dec 7)",
+      "url": "https://www.cgchannel.com/tag/animation/"
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "name": "Mocap Cleaner 3.1.0 (mocap lissée et allégée en clés, prête pour le jeu)",
+    "name_en": "Mocap Cleaner 3.1.0 (mocap smoothed and cut down in keys, game-ready)",
+    "summary": "Extension Blender 4.4+ libre (Apache-2.0) publiée le 7 déc. : elle lisse le jitter, retire les pops et le glissement des pieds, corrige les flips de rotation et réduit les clés (166 000 → ~4 000 dans la démo), avec budget de clés et presets.",
+    "summary_en": "Open-source (Apache-2.0) Blender 4.4+ extension released Dec 7: smooths jitter, removes pops and foot sliding, fixes rotation flips and cuts keys (166,000 → ~4,000 in the demo), with a key budget mode and presets.",
+    "url": "https://github.com/ytaxx/mocap-cleaner",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "mocap",
+      "cleanup",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — topic motion-capture, trié par mise à jour (8 déc.)",
+      "label_en": "GitHub — motion-capture topic, sorted by update (Dec 8)",
+      "url": "https://github.com/topics/motion-capture?o=desc&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "name": "GaitKeeper 0.9.0 (contrôle qualité de tes clips : pieds qui patinent, genoux à l'envers)",
+    "name_en": "GaitKeeper 0.9.0 (quality check for your clips: skating feet, backward knees)",
+    "summary": "Add-on Blender 4.2+ gratuit et libre (GPL-3.0), bêta sortie le 5 déc. : il note chaque clip PASS/WARN/FAIL (pieds qui patinent ou s'enfoncent, genoux à l'envers, pops, boucles qui accrochent), bipèdes et quadrupèdes, et corrige sur une copie du clip.",
+    "summary_en": "Free, open-source (GPL-3.0) Blender 4.2+ add-on, beta released Dec 5: grades each clip PASS/WARN/FAIL (skating or sinking feet, backward knees, pops, hitching loops), for bipeds and quadrupeds, and fixes on a copy of the clip.",
+    "url": "https://github.com/connor-ignites/gaitkeeper",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "animation",
+      "cleanup",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « mocap », dépôts créés depuis le 4 déc.",
+      "label_en": "GitHub search — “mocap”, repos created since Dec 4",
+      "url": "https://github.com/search?q=mocap+created%3A%3E2026-12-04&type=repositories"
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "name": "Live Animation Retargeting (retarget mocap → rig en direct, offsets réglés pendant la lecture)",
+    "name_en": "Live Animation Retargeting (live mocap → rig retargeting, offsets tweaked during playback)",
+    "summary": "Add-on Blender 4.2+ libre (GPL-3.0) mis en ligne le 7 déc., inspiré de l'Animation Retargeting Tool de Maya : la mocap pilote ton rig en temps réel, tu règles offsets et influence par os en lecture, auto-map Mixamo/Rokoko/UE vers Rigify ou ARP, puis bake.",
+    "summary_en": "Open-source (GPL-3.0) Blender 4.2+ add-on published Dec 7, inspired by Maya's Animation Retargeting Tool: mocap drives your rig in real time, you tweak per-bone offsets and influence during playback, auto-map Mixamo/Rokoko/UE to Rigify or ARP, then bake.",
+    "url": "https://github.com/PabloTamarizCajas/Blender_Live_Animation_Retargeting",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "retargeting",
+      "mocap",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « retarget », dépôts créés depuis le 3 déc.",
+      "label_en": "GitHub search — “retarget”, repos created since Dec 3",
+      "url": "https://github.com/search?q=retarget+created%3A%3E2026-12-03&type=repositories"
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "name": "AnimToolShed 1.0.0 (AnimToolBox reprise pour Blender 5 : contrôles temporaires, Smart Bake)",
+    "name_en": "AnimToolShed 1.0.0 (AnimToolBox reworked for Blender 5: temp controls, Smart Bake)",
+    "summary": "Fork libre (GPL-2.0+) d'AnimToolBox de Tal Hershkovich, sorti le 5 déc. et refait pour Blender 5 : contrôles temporaires FK/IK, Smart Bake qui garde tes clés, motion path éditable dans le viewport, inbetweens et outils de clés, actions à slots gérées.",
+    "summary_en": "Open-source (GPL-2.0+) fork of Tal Hershkovich's AnimToolBox, released Dec 5 and rebuilt for Blender 5: temporary FK/IK controls, a Smart Bake that keeps your keys, an editable motion path in the viewport, inbetweens and key tools, slotted actions supported.",
+    "url": "https://github.com/CloudyTabzy/AnimToolShed",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "animation",
+      "keyframing",
+      "motion-paths"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « rigging blender », dépôts créés depuis le 3 déc.",
+      "label_en": "GitHub search — “rigging blender”, repos created since Dec 3",
+      "url": "https://github.com/search?q=rigging+blender+created%3A%3E2026-12-03&type=repositories"
+    }
   }
 ]

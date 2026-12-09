@@ -4983,5 +4983,87 @@
       "label_en": "GitHub search — “rigging blender”, repos created since Dec 3",
       "url": "https://github.com/search?q=rigging+blender+created%3A%3E2026-12-03&type=repositories"
     }
+  },
+  {
+    "date": "2026-12-09",
+    "name": "PickWalk 1.0 (navigue dans ton rig Rigify aux flèches du clavier)",
+    "name_en": "PickWalk 1.0 (walk your Rigify rig with the arrow keys)",
+    "summary": "L'add-on de brave rabbit passe en 1.0 (vidéo du 7 déc.) : Ctrl+flèches pour sauter d'un contrôleur à son parent, ses enfants, ses voisins ou au côté opposé, façon pickwalk de Maya, avec des Walk Targets générés depuis un metarig Rigify. Prix libre dès 0 €, licence non précisée.",
+    "summary_en": "brave rabbit's add-on hits 1.0 (video on Dec 7): Ctrl+arrows jump from a control to its parent, children, siblings or the opposite side, Maya pickwalk style, with Walk Targets generated from a Rigify metarig. Pay what you want from €0, license not stated.",
+    "url": "https://braverabbit.gumroad.com/l/pickwalkBlender",
+    "tags": [
+      "gratuit",
+      "blender-addon",
+      "rigging",
+      "rigify",
+      "controllers"
+    ],
+    "source": {
+      "label": "ModelingTechNote — PickWalk 1.0 (9 déc. 2026)",
+      "label_en": "ModelingTechNote — PickWalk 1.0 (Dec 9, 2026)",
+      "url": "https://modelingtechnote.com/2026/12/09/pickwalk-1/"
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "name": "PoseBridge (l'IA MotionBricks de NVIDIA remplit les intervalles entre tes poses, sur CPU)",
+    "name_en": "PoseBridge (NVIDIA's MotionBricks AI fills the gaps between your poses, on CPU)",
+    "summary": "Sorti le 5 déc. : tu poses quelques clés dans Blender et l'IA MotionBricks de NVIDIA génère le mouvement entre elles, en local sur CPU via ONNX Runtime, puis le retarget sur un perso Mixamo ou Rigify en un clic. Prix libre dès 5 $, code Apache-2.0, modèle sous licence NVIDIA.",
+    "summary_en": "Released Dec 5: set a few keys in Blender and NVIDIA's MotionBricks AI generates the motion in between, locally on CPU via ONNX Runtime, then retargets it to a Mixamo or Rigify character in one click. Pay what you want from $5, Apache-2.0 code, model under NVIDIA's license.",
+    "url": "https://atomic1111.gumroad.com/l/posebridge",
+    "tags": [
+      "payant",
+      "blender-addon",
+      "ia",
+      "keyframing",
+      "retargeting",
+      "local"
+    ],
+    "source": {
+      "label": "ModelingTechNote — PoseBridge (7 déc. 2026)",
+      "label_en": "ModelingTechNote — PoseBridge (Dec 7, 2026)",
+      "url": "https://modelingtechnote.com/2026/12/07/posebridge/"
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "name": "Basic Rigging Tools (chaînes MCH, IK à pole vector automatique et formes de contrôleurs)",
+    "name_en": "Basic Rigging Tools (MCH chains, auto pole-vector IK and control shapes)",
+    "summary": "Add-on Blender 4.0+ libre (GPL-3.0) publié le 7 déc. : il duplique tes chaînes DEF en MCH contraintes, monte une IK 2 os avec pole vector placé automatiquement, habille les contrôleurs (anneau, boîte, sphère…) et aligne en espace monde.",
+    "summary_en": "Open-source (GPL-3.0) Blender 4.0+ add-on published Dec 7: it duplicates your DEF chains into constrained MCH ones, builds a 2-bone IK with an automatically placed pole vector, adds control shapes (ring, box, sphere…) and matches in world space.",
+    "url": "https://github.com/PabloTamarizCajas/Blender_Basic_Rigging_Tools",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "rigging",
+      "ik-fk",
+      "controllers",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « rigging », dépôts créés depuis le 4 déc.",
+      "label_en": "GitHub search — “rigging”, repos created since Dec 4",
+      "url": "https://github.com/search?q=rigging+created%3A%3E%3D2026-12-04&type=repositories&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "name": "MMD Gaze Tracker 1.0.0 (les yeux de ton modèle MMD suivent la caméra)",
+    "name_en": "MMD Gaze Tracker 1.0.0 (your MMD model's eyes follow the camera)",
+    "summary": "Sorti le 9 déc. (MIT) : il calcule un VMD d'os des yeux pour qu'un modèle PMX regarde un point fixe ou suive une caméra MMD animée, avec limite d'angle et amortissement pour un regard qui traîne un peu, comme un vrai.",
+    "summary_en": "Released Dec 9 (MIT): it bakes an eye-bone VMD so a PMX model looks at a fixed point or follows an animated MMD camera, with an angle limit and damping so the gaze lags a little, like a real one.",
+    "url": "https://github.com/StarofVoyage/mmd-gaze-tracker",
+    "tags": [
+      "open-source",
+      "mmd",
+      "vmd",
+      "facial",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — topic motion-capture, trié par mise à jour (9 déc.)",
+      "label_en": "GitHub — motion-capture topic, sorted by update (Dec 9)",
+      "url": "https://github.com/topics/motion-capture?o=desc&s=updated"
+    }
   }
 ]

@@ -5065,5 +5065,66 @@
       "label_en": "GitHub — motion-capture topic, sorted by update (Dec 9)",
       "url": "https://github.com/topics/motion-capture?o=desc&s=updated"
     }
+  },
+  {
+    "date": "2026-12-10",
+    "name": "DEMoCap 1.12 (mocap en VR : simule l'acteur pour préparer la capture sans casque)",
+    "name_en": "DEMoCap 1.12 (VR mocap: simulate the actor to prepare a capture without a headset)",
+    "summary": "Sortie le 9 déc. de ce logiciel libre (GPL-3.0) de mocap avec équipement VR : la 1.12 ajoute la simulation d'acteur, pour tester ton perso et corriger les soucis pendant la préparation sans enfiler le casque. Add-on Blender pour l'import et le flux en direct.",
+    "summary_en": "Released Dec 9, this free software (GPL-3.0) VR-gear motion capture app adds actor simulation in 1.12: test your character and fix problems while preparing a capture without putting on the headset. Blender add-on for import and live streaming.",
+    "url": "https://dragondreams.ch/index.php/democap/",
+    "tags": [
+      "open-source",
+      "mocap",
+      "vr",
+      "blender-addon"
+    ],
+    "source": {
+      "label": "Blender Artists — fil « DEMoCap 1.12 Release » (9 déc.)",
+      "label_en": "Blender Artists — “DEMoCap 1.12 Release” thread (Dec 9)",
+      "url": "https://blenderartists.org/t/democap-1-12-release/1660070"
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "name": "Boneless (pose et anime un mesh sans os ni skinning, moteur ARAP)",
+    "name_en": "Boneless (pose and animate a mesh with no bones or skinning, ARAP engine)",
+    "summary": "Annoncé le 28 nov. : tu poses des nœuds de contrôle sur n'importe quel mesh et un moteur ARAP en C++ le déforme sans os, skinning ni rig ; nœuds animables par clés, mini-chaînes IK, miroir, bake en .mdd. Payant dès 17,55 $, sous GPL, Blender 4.5+ Windows/Linux.",
+    "summary_en": "Announced Nov 28: drop control nodes on any mesh and a C++ ARAP engine deforms it with no bones, skinning or rig; keyframable nodes, small IK chains, mirroring, .mdd bake. Paid from $17.55, GPL, Blender 4.5+ on Windows/Linux.",
+    "url": "https://superhivemarket.com/products/boneless",
+    "tags": [
+      "payant",
+      "blender-addon",
+      "rigging",
+      "animation",
+      "deformation"
+    ],
+    "source": {
+      "label": "Blender Artists — fil « Boneless - Pin it. Pose it. No Bones » (28 nov.)",
+      "label_en": "Blender Artists — “Boneless - Pin it. Pose it. No Bones” thread (Nov 28)",
+      "url": "https://blenderartists.org/t/boneless-pin-it-pose-it-no-bones/1658835"
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "name": "MoCap ADB (mocap corps, doigts et visage depuis ton Android ou une vidéo, en local)",
+    "name_en": "MoCap ADB (body, finger and face mocap from your Android phone or a video, locally)",
+    "summary": "Publié le 9 déc. : la caméra d'un Android en USB (ou un clip vidéo) devient une mocap corps entier, doigts et 52 expressions ARKit, en local sur CPU, retargetée sur Mixamo, Rigify, VRM… Export BVH/FBX et flux live vers Blender. Gratuit, mais sans licence déclarée.",
+    "summary_en": "Published Dec 9: an Android phone camera over USB (or a video clip) becomes full-body, finger and 52-ARKit-expression mocap, locally on CPU, retargeted to Mixamo, Rigify, VRM… BVH/FBX export and live stream to Blender. Free, but no license declared.",
+    "url": "https://github.com/Underh0st/Mocap-In-android-via-ADB",
+    "tags": [
+      "gratuit",
+      "mocap",
+      "capture-video",
+      "local",
+      "blender-addon",
+      "licence-absente",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « mocap », dépôts créés depuis le 7 déc.",
+      "label_en": "GitHub search — “mocap”, repos created since Dec 7",
+      "url": "https://github.com/search?q=mocap+created%3A%3E%3D2026-12-07&type=repositories&s=updated"
+    }
   }
 ]

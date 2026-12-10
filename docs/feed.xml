@@ -5,8 +5,45 @@
     <link>https://olanlive.github.io/revue-animation/</link>
     <description>Veille animation — logiciels open source, add-ons Blender d’animation, rigging, mocap et capture vidéo, animation 2D (Grease Pencil, OpenToonz, Krita…).</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 09 Dec 2026 09:51:00 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:51:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-animation/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>DEMoCap 1.12 (mocap en VR : simule l'acteur pour préparer la capture sans casque)</title>
+      <link>https://olanlive.github.io/revue-animation/#2026-12-10-democap-1-12-mocap-en-vr-simule-l-acteur-pour-preparer-la-capture-sans-casque</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-12-10-democap-1-12-mocap-en-vr-simule-l-acteur-pour-preparer-la-capture-sans-casque</guid>
+      <pubDate>Thu, 10 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Sortie le 9 déc. de ce logiciel libre (GPL-3.0) de mocap avec équipement VR : la 1.12 ajoute la simulation d'acteur, pour tester ton perso et corriger les soucis pendant la préparation sans enfiler le casque. Add-on Blender pour l'import et le flux en direct.</description>
+      <category>open-source</category>
+      <category>mocap</category>
+      <category>vr</category>
+      <category>blender-addon</category>
+    </item>
+    <item>
+      <title>Boneless (pose et anime un mesh sans os ni skinning, moteur ARAP)</title>
+      <link>https://olanlive.github.io/revue-animation/#2026-12-10-boneless-pose-et-anime-un-mesh-sans-os-ni-skinning-moteur-arap</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-12-10-boneless-pose-et-anime-un-mesh-sans-os-ni-skinning-moteur-arap</guid>
+      <pubDate>Thu, 10 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Annoncé le 28 nov. : tu poses des nœuds de contrôle sur n'importe quel mesh et un moteur ARAP en C++ le déforme sans os, skinning ni rig ; nœuds animables par clés, mini-chaînes IK, miroir, bake en .mdd. Payant dès 17,55 $, sous GPL, Blender 4.5+ Windows/Linux.</description>
+      <category>payant</category>
+      <category>blender-addon</category>
+      <category>rigging</category>
+      <category>animation</category>
+      <category>deformation</category>
+    </item>
+    <item>
+      <title>MoCap ADB (mocap corps, doigts et visage depuis ton Android ou une vidéo, en local)</title>
+      <link>https://olanlive.github.io/revue-animation/#2026-12-10-mocap-adb-mocap-corps-doigts-et-visage-depuis-ton-android-ou-une-video-en-local</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-12-10-mocap-adb-mocap-corps-doigts-et-visage-depuis-ton-android-ou-une-video-en-local</guid>
+      <pubDate>Thu, 10 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Publié le 9 déc. : la caméra d'un Android en USB (ou un clip vidéo) devient une mocap corps entier, doigts et 52 expressions ARKit, en local sur CPU, retargetée sur Mixamo, Rigify, VRM… Export BVH/FBX et flux live vers Blender. Gratuit, mais sans licence déclarée.</description>
+      <category>gratuit</category>
+      <category>mocap</category>
+      <category>capture-video</category>
+      <category>local</category>
+      <category>blender-addon</category>
+      <category>licence-absente</category>
+      <category>emerging</category>
+    </item>
     <item>
       <title>PickWalk 1.0 (navigue dans ton rig Rigify aux flèches du clavier)</title>
       <link>https://olanlive.github.io/revue-animation/#2026-12-09-pickwalk-1-0-navigue-dans-ton-rig-rigify-aux-fleches-du-clavier</link>
@@ -1246,44 +1283,6 @@
       <category>blender-addon</category>
       <category>rigging</category>
       <category>licence-absente</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>ComfyUI Motion Previs Studio (mocap vidéo et prévis 3D)</title>
-      <link>https://olanlive.github.io/revue-animation/#2026-11-12-comfyui-motion-previs-studio-mocap-video-et-previs-3d</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-11-12-comfyui-motion-previs-studio-mocap-video-et-previs-3d</guid>
-      <pubDate>Thu, 12 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Lancé fin oct. sous MIT et mis à jour le 10 nov. : un studio de prévis 3D relié à ton ComfyUI local, avec mocap vidéo multi-personnes (NLF, SMPL) retargetée sur le Y-Bot Mixamo, placement de caméra et export vers des workflows vidéo IA.</description>
-      <category>open-source</category>
-      <category>comfyui</category>
-      <category>mocap</category>
-      <category>capture-video</category>
-      <category>ia</category>
-      <category>local</category>
-    </item>
-    <item>
-      <title>Large Motion Matching Model (motion matching Mamba)</title>
-      <link>https://olanlive.github.io/revue-animation/#2026-11-12-large-motion-matching-model-motion-matching-mamba</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-11-12-large-motion-matching-model-motion-matching-mamba</guid>
-      <pubDate>Thu, 12 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Projet MIT mis à jour le 11 nov. : un petit modèle Mamba qui génère chaque frame la pose d’un perso piloté au joystick, en s’appuyant sur une base de mocap éditable : un nouveau clip ajouté est utilisable sans réentraîner. Code de recherche, mocap LaFAN1 à télécharger à part.</description>
-      <category>open-source</category>
-      <category>ia</category>
-      <category>motion-matching</category>
-      <category>game</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Audio to Viseme Sync 0.2.0 (lip-sync Blender via MFA ou Rhubarb)</title>
-      <link>https://olanlive.github.io/revue-animation/#2026-11-11-audio-to-viseme-sync-0-2-0-lip-sync-blender-via-mfa-ou-rhubarb</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-11-11-audio-to-viseme-sync-0-2-0-lip-sync-blender-via-mfa-ou-rhubarb</guid>
-      <pubDate>Wed, 11 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Publié le 11 nov. sous MIT : un add-on Blender 5.0 qui passe ton dialogue enregistré dans Montreal Forced Aligner ou Rhubarb, en local, et pose des clés éditables sur les visèmes de ton armature (contrôles DAZ ou tes propres propriétés viseme_*).</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>lip-sync</category>
-      <category>visemes</category>
-      <category>local</category>
       <category>emerging</category>
     </item>
   </channel>

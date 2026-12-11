@@ -5126,5 +5126,70 @@
       "label_en": "GitHub search — “mocap”, repos created since Dec 7",
       "url": "https://github.com/search?q=mocap+created%3A%3E%3D2026-12-07&type=repositories&s=updated"
     }
+  },
+  {
+    "date": "2026-12-11",
+    "name": "Spider Walker (marche procédurale pour tes créatures à plusieurs pattes)",
+    "name_en": "Spider Walker (procedural walking for your multi-legged creatures)",
+    "summary": "Publié le 10 déc. sous MIT : un add-on Blender 5.2+ où les pattes se posent seules sur le sol quand tu bouges le corps, puis un bake en clés qui planifie les pas pour qu'aucune patte ne dépasse sa chaîne IK. Démarche alternée façon araignée.",
+    "summary_en": "Released Dec 10 under MIT: a Blender 5.2+ add-on where legs step onto surfaces on their own as you move the body, then a bake to keyframes schedules steps so no leg overextends its IK chain. Alternating spider-like gait.",
+    "url": "https://github.com/dhaynes-rbx/dhaynes-spider-walker",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "animation",
+      "creature",
+      "ik-fk",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « blender addon », dépôts créés depuis le 8 déc.",
+      "label_en": "GitHub search — “blender addon”, repos created since Dec 8",
+      "url": "https://github.com/search?q=blender+addon+created%3A%3E2026-12-08&type=repositories&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "name": "MetaHuman-Mocap (mocap MetaHuman Animator depuis un fichier vidéo, dans UE 5.8)",
+    "name_en": "MetaHuman-Mocap (MetaHuman Animator mocap from a video file, in UE 5.8)",
+    "summary": "Publié le 9 déc. sous MIT : un plugin éditeur Unreal Engine 5.8 qui passe un .mp4 ou .mov dans la mocap sans marqueurs de MetaHuman Animator, hors ligne, et exporte des AnimSequence sur ton squelette. Plafonds CPU, RAM et VRAM réglables. Windows uniquement.",
+    "summary_en": "Released Dec 9 under MIT: an Unreal Engine 5.8 editor plugin that runs an .mp4 or .mov through MetaHuman Animator's markerless mocap, offline, and exports AnimSequences onto your skeleton. Adjustable CPU, RAM and VRAM caps. Windows only.",
+    "url": "https://github.com/AMAP-N/MetaHuman-Mocap",
+    "tags": [
+      "open-source",
+      "unreal",
+      "metahuman",
+      "mocap",
+      "capture-video",
+      "local",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « mocap », dépôts créés depuis le 8 déc.",
+      "label_en": "GitHub search — “mocap”, repos created since Dec 8",
+      "url": "https://github.com/search?q=mocap+created%3A%3E2026-12-08&type=repositories&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "name": "Adelia Motion (une vidéo devient une animation VRMA, dans ton navigateur)",
+    "name_en": "Adelia Motion (turn a video into a VRMA animation, in your browser)",
+    "summary": "Publié le 11 déc. sous Apache 2.0 : une page web qui transforme un clip d'une personne (1 à 30 s) en animation VRMA pour avatars VRM, avec aperçu du squelette et mode haut du corps. La vidéo ne quitte pas ton navigateur (MediaPipe). Ni doigts ni visage.",
+    "summary_en": "Released Dec 11 under Apache 2.0: a web page that turns a clip of one person (1–30 s) into a VRMA animation for VRM avatars, with skeleton preview and an upper-body mode. The video never leaves your browser (MediaPipe). No fingers or face.",
+    "url": "https://github.com/thisararukshan00-bit/adelia-motion",
+    "tags": [
+      "open-source",
+      "mocap",
+      "capture-video",
+      "vrm",
+      "web",
+      "local",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « motion capture », dépôts créés depuis le 8 déc.",
+      "label_en": "GitHub search — “motion capture”, repos created since Dec 8",
+      "url": "https://github.com/search?q=motion+capture+created%3A%3E2026-12-08&type=repositories&s=updated"
+    }
   }
 ]

@@ -5,8 +5,49 @@
     <link>https://olanlive.github.io/revue-animation/</link>
     <description>Veille animation — logiciels open source, add-ons Blender d’animation, rigging, mocap et capture vidéo, animation 2D (Grease Pencil, OpenToonz, Krita…).</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 10 Dec 2026 09:51:00 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:51:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-animation/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Spider Walker (marche procédurale pour tes créatures à plusieurs pattes)</title>
+      <link>https://olanlive.github.io/revue-animation/#2026-12-11-spider-walker-marche-procedurale-pour-tes-creatures-a-plusieurs-pattes</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-12-11-spider-walker-marche-procedurale-pour-tes-creatures-a-plusieurs-pattes</guid>
+      <pubDate>Fri, 11 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Publié le 10 déc. sous MIT : un add-on Blender 5.2+ où les pattes se posent seules sur le sol quand tu bouges le corps, puis un bake en clés qui planifie les pas pour qu'aucune patte ne dépasse sa chaîne IK. Démarche alternée façon araignée.</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>animation</category>
+      <category>creature</category>
+      <category>ik-fk</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>MetaHuman-Mocap (mocap MetaHuman Animator depuis un fichier vidéo, dans UE 5.8)</title>
+      <link>https://olanlive.github.io/revue-animation/#2026-12-11-metahuman-mocap-mocap-metahuman-animator-depuis-un-fichier-video-dans-ue-5-8</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-12-11-metahuman-mocap-mocap-metahuman-animator-depuis-un-fichier-video-dans-ue-5-8</guid>
+      <pubDate>Fri, 11 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Publié le 9 déc. sous MIT : un plugin éditeur Unreal Engine 5.8 qui passe un .mp4 ou .mov dans la mocap sans marqueurs de MetaHuman Animator, hors ligne, et exporte des AnimSequence sur ton squelette. Plafonds CPU, RAM et VRAM réglables. Windows uniquement.</description>
+      <category>open-source</category>
+      <category>unreal</category>
+      <category>metahuman</category>
+      <category>mocap</category>
+      <category>capture-video</category>
+      <category>local</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Adelia Motion (une vidéo devient une animation VRMA, dans ton navigateur)</title>
+      <link>https://olanlive.github.io/revue-animation/#2026-12-11-adelia-motion-une-video-devient-une-animation-vrma-dans-ton-navigateur</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-12-11-adelia-motion-une-video-devient-une-animation-vrma-dans-ton-navigateur</guid>
+      <pubDate>Fri, 11 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Publié le 11 déc. sous Apache 2.0 : une page web qui transforme un clip d'une personne (1 à 30 s) en animation VRMA pour avatars VRM, avec aperçu du squelette et mode haut du corps. La vidéo ne quitte pas ton navigateur (MediaPipe). Ni doigts ni visage.</description>
+      <category>open-source</category>
+      <category>mocap</category>
+      <category>capture-video</category>
+      <category>vrm</category>
+      <category>web</category>
+      <category>local</category>
+      <category>emerging</category>
+    </item>
     <item>
       <title>DEMoCap 1.12 (mocap en VR : simule l'acteur pour préparer la capture sans casque)</title>
       <link>https://olanlive.github.io/revue-animation/#2026-12-10-democap-1-12-mocap-en-vr-simule-l-acteur-pour-preparer-la-capture-sans-casque</link>
@@ -1249,41 +1290,6 @@
       <category>blender-addon</category>
       <category>animation</category>
       <category>keyframing</category>
-    </item>
-    <item>
-      <title>Retarget to Empties 1.0.0</title>
-      <link>https://olanlive.github.io/revue-animation/#2026-11-13-retarget-to-empties-1-0-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-11-13-retarget-to-empties-1-0-0</guid>
-      <pubDate>Fri, 13 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Add-on MIT publié le 13 nov. pour Blender 5.0+ : il transfère les contrôleurs IK d’un rig vers des Empties pour isoler translation et rotation, nettoyer les courbes, puis renvoie l’anim au rig : pratique pour mixer des clips dans le NLA ou extraire un root motion propre.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>retargeting</category>
-      <category>root-motion</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Toyxyz Blender Retargeter 0.4.30</title>
-      <link>https://olanlive.github.io/revue-animation/#2026-11-12-toyxyz-blender-retargeter-0-4-30</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-11-12-toyxyz-blender-retargeter-0-4-30</guid>
-      <pubDate>Thu, 12 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Sorti le 12 nov. sous GPL-3.0 : un add-on Blender 5.0+ qui retargete en direct une anim humanoïde entre rigs aux proportions différentes, avec trajet du root adapté, allonge des membres réglable et contact des pieds, puis cuit le tout en Action.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>retargeting</category>
-      <category>animation</category>
-    </item>
-    <item>
-      <title>Rig Tools 0.9.0-beta (rig Blender par assemblages)</title>
-      <link>https://olanlive.github.io/revue-animation/#2026-11-12-rig-tools-0-9-0-beta-rig-blender-par-assemblages</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-11-12-rig-tools-0-9-0-beta-rig-blender-par-assemblages</guid>
-      <pubDate>Thu, 12 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Bêta publiée le 7 nov. : un add-on Blender 4.1+ qui construit un rig humanoïde chaîne par chaîne (« assemblages » modifiables ou supprimables après coup), pour ne plus rester bloqué comme avec un rig Rigify finalisé. Gratuit sur GitHub, mais aucune licence indiquée.</description>
-      <category>gratuit</category>
-      <category>blender-addon</category>
-      <category>rigging</category>
-      <category>licence-absente</category>
-      <category>emerging</category>
     </item>
   </channel>
 </rss>

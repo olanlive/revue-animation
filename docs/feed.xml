@@ -5,8 +5,46 @@
     <link>https://olanlive.github.io/revue-animation/</link>
     <description>Veille animation — logiciels open source, add-ons Blender d’animation, rigging, mocap et capture vidéo, animation 2D (Grease Pencil, OpenToonz, Krita…).</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 11 Dec 2026 09:51:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:51:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-animation/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Rigit Curvenet (déformeur à courbes et Pose Space Deformer pour tes persos)</title>
+      <link>https://olanlive.github.io/revue-animation/#2026-12-12-rigit-curvenet-deformeur-a-courbes-et-pose-space-deformer-pour-tes-persos</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-12-12-rigit-curvenet-deformeur-a-courbes-et-pose-space-deformer-pour-tes-persos</guid>
+      <pubDate>Sat, 12 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Sorti le 11 déc. sur Superhive (35 $, GPL) : un déformeur à courbes pour modeler la peau de ton perso en surface (rides, expressions poussées), plus un Pose Space Deformer en Geometry Nodes qui déclenche tes corrections selon la pose. Blender 5.1 à 5.3.</description>
+      <category>payant</category>
+      <category>blender-addon</category>
+      <category>rigging</category>
+      <category>facial</category>
+      <category>deformation</category>
+    </item>
+    <item>
+      <title>Kimodo + NeDO 1.0.0 (mouvement généré par IA, retargeté sur ton rig dans Blender)</title>
+      <link>https://olanlive.github.io/revue-animation/#2026-12-12-kimodo-nedo-1-0-0-mouvement-genere-par-ia-retargete-sur-ton-rig-dans-blender</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-12-12-kimodo-nedo-1-0-0-mouvement-genere-par-ia-retargete-sur-ton-rig-dans-blender</guid>
+      <pubDate>Sat, 12 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Extension Blender sortie le 12 déc. (GPL-3.0) : génère un mouvement depuis un texte ou comble l'écart entre deux poses avec Kimodo, le retargete sur ton rig, puis peut y caler du tissu. Les serveurs Kimodo-API et NeDO-API tournent à part (GPU NVIDIA ou Ascend).</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>ia</category>
+      <category>retargeting</category>
+      <category>inbetweening</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Reverse Animate Anything (tes anims transférées sur des modèles 3D générés par IA)</title>
+      <link>https://olanlive.github.io/revue-animation/#2026-12-12-reverse-animate-anything-tes-anims-transferees-sur-des-modeles-3d-generes-par-ia</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-12-12-reverse-animate-anything-tes-anims-transferees-sur-des-modeles-3d-generes-par-ia</guid>
+      <pubDate>Sat, 12 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Moteur et CLI publiés le 11 déc. (MIT) : transfère l'animation d'un perso ou d'une créature riggée sur un modèle 3D généré par IA, avec reconstruction du squelette, IK des pieds et export GLB sans perte. Nouveau : un agent de code peut caler le mouvement d'une vidéo sur ton rig.</description>
+      <category>open-source</category>
+      <category>retargeting</category>
+      <category>ia</category>
+      <category>capture-video</category>
+      <category>glb</category>
+      <category>emerging</category>
+    </item>
     <item>
       <title>Spider Walker (marche procédurale pour tes créatures à plusieurs pattes)</title>
       <link>https://olanlive.github.io/revue-animation/#2026-12-11-spider-walker-marche-procedurale-pour-tes-creatures-a-plusieurs-pattes</link>
@@ -1254,42 +1292,6 @@
       <category>facial</category>
       <category>ia</category>
       <category>emerging</category>
-    </item>
-    <item>
-      <title>Mocap Cleanup for Blender 0.1.0 (nettoyage de mocap webcam)</title>
-      <link>https://olanlive.github.io/revue-animation/#2026-11-13-mocap-cleanup-for-blender-0-1-0-nettoyage-de-mocap-webcam</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-11-13-mocap-cleanup-for-blender-0-1-0-nettoyage-de-mocap-webcam</guid>
-      <pubDate>Fri, 13 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Add-on GPL-3.0 publié le 12 nov. : il nettoie la mocap sans combinaison (FreeMoCap, BlendArMocap…) en un clic : pops et jitter filtrés, retarget BVH vers Rigify, pieds verrouillés par IK puis export FBX, aussi en lot sur tout un dossier.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>mocap</category>
-      <category>retargeting</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>HMocapTool 1.0 (vidéo → animation dans Unreal 5.8)</title>
-      <link>https://olanlive.github.io/revue-animation/#2026-11-13-hmocaptool-1-0-video-animation-dans-unreal-5-8</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-11-13-hmocaptool-1-0-video-animation-dans-unreal-5-8</guid>
-      <pubDate>Fri, 13 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Plugin MIT sorti le 13 nov. pour Unreal 5.8 : file d’attente de vidéos, tracking du corps par le MetaHuman Body Tracker, retarget IK vers ton squelette, root motion et aperçu. Le plugin Markerless Motion Capture de MetaHuman (Fab) est à installer à part.</description>
-      <category>open-source</category>
-      <category>mocap</category>
-      <category>capture-video</category>
-      <category>unreal</category>
-      <category>metahuman</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Animation Auto Offset 1.5.0</title>
-      <link>https://olanlive.github.io/revue-animation/#2026-11-13-animation-auto-offset-1-5-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-11-13-animation-auto-offset-1-5-0</guid>
-      <pubDate>Fri, 13 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Extension Blender GPL-3.0, v1.5.0 du 5 nov. : tu bouges un os avec les outils habituels et le décalage s’applique à toutes les clés existantes. Nouveau : fenêtre de lissage asymétrique avant/après la sélection et overlay aussi dans le Dope Sheet.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>animation</category>
-      <category>keyframing</category>
     </item>
   </channel>
 </rss>

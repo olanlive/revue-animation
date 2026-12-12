@@ -5191,5 +5191,67 @@
       "label_en": "GitHub search — “motion capture”, repos created since Dec 8",
       "url": "https://github.com/search?q=motion+capture+created%3A%3E2026-12-08&type=repositories&s=updated"
     }
+  },
+  {
+    "date": "2026-12-12",
+    "name": "Rigit Curvenet (déformeur à courbes et Pose Space Deformer pour tes persos)",
+    "name_en": "Rigit Curvenet (curve deformer and Pose Space Deformer for your characters)",
+    "summary": "Sorti le 11 déc. sur Superhive (35 $, GPL) : un déformeur à courbes pour modeler la peau de ton perso en surface (rides, expressions poussées), plus un Pose Space Deformer en Geometry Nodes qui déclenche tes corrections selon la pose. Blender 5.1 à 5.3.",
+    "summary_en": "Released Dec 11 on Superhive ($35, GPL): a curve-based deformer to shape your character's skin right on the surface (wrinkles, pushed expressions), plus a Geometry Nodes Pose Space Deformer that triggers your corrections by pose. Blender 5.1 to 5.3.",
+    "url": "https://superhivemarket.com/products/rigit-curvenet",
+    "tags": [
+      "payant",
+      "blender-addon",
+      "rigging",
+      "facial",
+      "deformation"
+    ],
+    "source": {
+      "label": "Blender Artists — Released Add-ons and Extensions, fil « Rigit Curvenet »",
+      "label_en": "Blender Artists — Released Add-ons and Extensions, “Rigit Curvenet” thread",
+      "url": "https://blenderartists.org/t/rigit-curvenet/1660230"
+    }
+  },
+  {
+    "date": "2026-12-12",
+    "name": "Kimodo + NeDO 1.0.0 (mouvement généré par IA, retargeté sur ton rig dans Blender)",
+    "name_en": "Kimodo + NeDO 1.0.0 (AI-generated motion, retargeted onto your rig in Blender)",
+    "summary": "Extension Blender sortie le 12 déc. (GPL-3.0) : génère un mouvement depuis un texte ou comble l'écart entre deux poses avec Kimodo, le retargete sur ton rig, puis peut y caler du tissu. Les serveurs Kimodo-API et NeDO-API tournent à part (GPU NVIDIA ou Ascend).",
+    "summary_en": "Blender extension released Dec 12 (GPL-3.0): generates motion from text or fills the gap between two poses with Kimodo, retargets it onto your rig, and can then drive cloth on it. The Kimodo-API and NeDO-API servers run separately (NVIDIA or Ascend GPU).",
+    "url": "https://github.com/Moeary/Blender-Kimodo-NeDO",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "ia",
+      "retargeting",
+      "inbetweening",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — recherche « retarget » (dépôts créés depuis le 8 déc.)",
+      "label_en": "GitHub — “retarget” search (repos created since Dec 8)",
+      "url": "https://github.com/search?q=retarget+created%3A%3E2026-12-08&type=repositories&s=updated&o=desc"
+    }
+  },
+  {
+    "date": "2026-12-12",
+    "name": "Reverse Animate Anything (tes anims transférées sur des modèles 3D générés par IA)",
+    "name_en": "Reverse Animate Anything (your animations transferred onto AI-generated 3D models)",
+    "summary": "Moteur et CLI publiés le 11 déc. (MIT) : transfère l'animation d'un perso ou d'une créature riggée sur un modèle 3D généré par IA, avec reconstruction du squelette, IK des pieds et export GLB sans perte. Nouveau : un agent de code peut caler le mouvement d'une vidéo sur ton rig.",
+    "summary_en": "Engine and CLI released Dec 11 (MIT): transfers animation from a rigged character or creature onto an AI-generated 3D model, with skeleton reconstruction, foot IK and lossless GLB export. New: a coding agent can match the motion from a video onto your rig.",
+    "url": "https://github.com/GameFXAI/reverse-animate-anything",
+    "tags": [
+      "open-source",
+      "retargeting",
+      "ia",
+      "capture-video",
+      "glb",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — recherche « retarget » (dépôts créés depuis le 8 déc.)",
+      "label_en": "GitHub — “retarget” search (repos created since Dec 8)",
+      "url": "https://github.com/search?q=retarget+created%3A%3E2026-12-08&type=repositories&s=updated&o=desc"
+    }
   }
 ]

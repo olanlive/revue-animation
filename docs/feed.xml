@@ -5,8 +5,60 @@
     <link>https://olanlive.github.io/revue-animation/</link>
     <description>Veille animation — logiciels open source, add-ons Blender d’animation, rigging, mocap et capture vidéo, animation 2D (Grease Pencil, OpenToonz, Krita…).</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 12 Dec 2026 09:51:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 09:51:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-animation/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OctoRig Studio (anime ton perso GLB en local, lip-sync compris)</title>
+      <link>https://olanlive.github.io/revue-animation/#2026-12-13-octorig-studio-anime-ton-perso-glb-en-local-lip-sync-compris</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-12-13-octorig-studio-anime-ton-perso-glb-en-local-lip-sync-compris</guid>
+      <pubDate>Sun, 13 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Annoncé le 12 déc. (MIT) : une chaîne locale qui transforme un perso GLB en anims Blender éditables. Six actions de base, transfert de mouvement, mâchoire et formes de bouche calées sur une voix Qwen3-TTS via Rhubarb, et visionneuse de clips dans ton navigateur.</description>
+      <category>open-source</category>
+      <category>blender</category>
+      <category>animation</category>
+      <category>lip-sync</category>
+      <category>local</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>VoxWink 0.1.0 (ton iPhone anime le visage d'un perso dans Blender)</title>
+      <link>https://olanlive.github.io/revue-animation/#2026-12-13-voxwink-0-1-0-ton-iphone-anime-le-visage-d-un-perso-dans-blender</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-12-13-voxwink-0-1-0-ton-iphone-anime-le-visage-d-un-perso-dans-blender</guid>
+      <pubDate>Sun, 13 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Extension Blender 4.5 sortie le 12 déc. (GPL-3.0) : capture faciale iPhone via iFacialMocap sur ton réseau local, sans passerelle ni Python externe. Pilote le rig ChestnutMC et les shape keys ARKit, avec un mode aperçu des expressions hors ligne.</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>mocap</category>
+      <category>facial</category>
+      <category>shape-keys</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>WrapFit Rig (le skinning d'un rig source transféré sur ton perso humanoïde)</title>
+      <link>https://olanlive.github.io/revue-animation/#2026-12-13-wrapfit-rig-le-skinning-d-un-rig-source-transfere-sur-ton-perso-humanoide</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-12-13-wrapfit-rig-le-skinning-d-un-rig-source-transfere-sur-ton-perso-humanoide</guid>
+      <pubDate>Sun, 13 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Publié le 11 déc. (MPL-2.0) : transfère les poids d'un rig humanoïde vers ton perso GLB, avec os d'appoint et shape keys correctives pilotées, puis réajuste après déplacement des articulations. Sortie : rig Blender éditable + glTF animé. Windows x64.</description>
+      <category>open-source</category>
+      <category>blender</category>
+      <category>rigging</category>
+      <category>skinning</category>
+      <category>shape-keys</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Blender Harmony 0.1.0 (animation cut-out à pegs et déformeurs pour le Grease Pencil)</title>
+      <link>https://olanlive.github.io/revue-animation/#2026-12-13-blender-harmony-0-1-0-animation-cut-out-a-pegs-et-deformeurs-pour-le-grease-pencil</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-12-13-blender-harmony-0-1-0-animation-cut-out-a-pegs-et-deformeurs-pour-le-grease-pencil</guid>
+      <pubDate>Sun, 13 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Alpha sortie le 12 déc. (GPL-3.0) pour Blender 5.2 : fait du Grease Pencil un studio cut-out façon Toon Boom, avec pegs reliés en vue nodale, déformeurs enveloppe et courbes, timeline 2D avec expositions, onion skin de poses et Switch Pegs (face, ¾, dos).</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>grease-pencil</category>
+      <category>2d</category>
+      <category>rigging</category>
+      <category>emerging</category>
+    </item>
     <item>
       <title>Rigit Curvenet (déformeur à courbes et Pose Space Deformer pour tes persos)</title>
       <link>https://olanlive.github.io/revue-animation/#2026-12-12-rigit-curvenet-deformeur-a-courbes-et-pose-space-deformer-pour-tes-persos</link>
@@ -1244,53 +1296,6 @@
       <category>open-source</category>
       <category>rigging</category>
       <category>usd</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>CineSync Bridge 0.1.0 (référence vidéo synchro dans Maya)</title>
-      <link>https://olanlive.github.io/revue-animation/#2026-11-19-cinesync-bridge-0-1-0-reference-video-synchro-dans-maya</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-11-19-cinesync-bridge-0-1-0-reference-video-synchro-dans-maya</guid>
-      <pubDate>Thu, 19 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Préversion macOS sortie le 18 nov. sous MIT : elle croise un XML Premiere et une prise mocap FBX par timecode, découpe des FBX par plan à partir de 1001 et ouvre un lecteur de référence multicaméra calé sur la timeline de Maya.</description>
-      <category>open-source</category>
-      <category>maya</category>
-      <category>mocap</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>VeloMocap (mocap vidéo en Rust et C++)</title>
-      <link>https://olanlive.github.io/revue-animation/#2026-11-18-velomocap-mocap-video-en-rust-et-c</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-11-18-velomocap-mocap-video-en-rust-et-c</guid>
-      <pubDate>Wed, 18 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Mis en ligne le 14 nov. sous Apache 2.0 : une appli locale qui transforme une vidéo de téléphone en humain 3D riggé et animé (SAM 3D Body, FlowHMR), sans Python à l'exécution, exporté en .glb pour Blender, Unity ou Unreal. Les poids et SMPL-H gardent leurs licences.</description>
-      <category>open-source</category>
-      <category>mocap</category>
-      <category>capture-video</category>
-      <category>local</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Blender Rig Tweak et Pivot Rotate</title>
-      <link>https://olanlive.github.io/revue-animation/#2026-11-18-blender-rig-tweak-et-pivot-rotate</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-11-18-blender-rig-tweak-et-pivot-rotate</guid>
-      <pubDate>Wed, 18 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Deux petits add-ons GPL pour Blender 5.2, publiés le 15 nov. : Pivot Rotate fait tourner tout le rig autour d'un contrôleur en gardant l'IK, à la manière de Cascadeur, et Rig Tweak ajoute un décalage de position et rotation par-dessus l'anim existante. Pensés pour Auto-Rig Pro.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>rigging</category>
-      <category>posing</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>AI Speak (lip-sync ARKit depuis l'audio)</title>
-      <link>https://olanlive.github.io/revue-animation/#2026-11-18-ai-speak-lip-sync-arkit-depuis-l-audio</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-11-18-ai-speak-lip-sync-arkit-depuis-l-audio</guid>
-      <pubDate>Wed, 18 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Publié le 17 nov. : un petit modèle (HuBERT + BiLSTM, ~3M paramètres, poids fournis) qui prédit les 52 blendshapes ARKit à 60 i/s depuis une voix, avec clignements et bouche fermée sur les silences, exportés en CSV. Attention : aucune licence dans le dépôt.</description>
-      <category>licence-absente</category>
-      <category>lip-sync</category>
-      <category>facial</category>
-      <category>ia</category>
       <category>emerging</category>
     </item>
   </channel>

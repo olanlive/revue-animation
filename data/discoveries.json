@@ -5253,5 +5253,89 @@
       "label_en": "GitHub — “retarget” search (repos created since Dec 8)",
       "url": "https://github.com/search?q=retarget+created%3A%3E2026-12-08&type=repositories&s=updated&o=desc"
     }
+  },
+  {
+    "date": "2026-12-13",
+    "name": "OctoRig Studio (anime ton perso GLB en local, lip-sync compris)",
+    "name_en": "OctoRig Studio (animate your GLB character locally, lip-sync included)",
+    "summary": "Annoncé le 12 déc. (MIT) : une chaîne locale qui transforme un perso GLB en anims Blender éditables. Six actions de base, transfert de mouvement, mâchoire et formes de bouche calées sur une voix Qwen3-TTS via Rhubarb, et visionneuse de clips dans ton navigateur.",
+    "summary_en": "Announced Dec 12 (MIT): a local pipeline that turns a GLB character into editable Blender animation. Six base actions, motion transfer, jaw and mouth shapes timed to a Qwen3-TTS voice via Rhubarb, and an in-browser clip viewer.",
+    "url": "https://github.com/Octonove/octorig-studio",
+    "tags": [
+      "open-source",
+      "blender",
+      "animation",
+      "lip-sync",
+      "local",
+      "emerging"
+    ],
+    "source": {
+      "label": "Blender Artists — Released Add-ons and Extensions, fil « OctoRig Studio »",
+      "label_en": "Blender Artists — Released Add-ons and Extensions, “OctoRig Studio” thread",
+      "url": "https://blenderartists.org/t/octorig-studio-for-rigging-and-animation-in-blender/1660304"
+    }
+  },
+  {
+    "date": "2026-12-13",
+    "name": "VoxWink 0.1.0 (ton iPhone anime le visage d'un perso dans Blender)",
+    "name_en": "VoxWink 0.1.0 (your iPhone drives a character's face in Blender)",
+    "summary": "Extension Blender 4.5 sortie le 12 déc. (GPL-3.0) : capture faciale iPhone via iFacialMocap sur ton réseau local, sans passerelle ni Python externe. Pilote le rig ChestnutMC et les shape keys ARKit, avec un mode aperçu des expressions hors ligne.",
+    "summary_en": "Blender 4.5 extension released Dec 12 (GPL-3.0): iPhone facial capture through iFacialMocap over your LAN, no desktop bridge or external Python. Drives the ChestnutMC rig and ARKit shape keys, with an offline expression preview mode.",
+    "url": "https://github.com/onlynextstep/VoxWink",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "mocap",
+      "facial",
+      "shape-keys",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « facial », dépôts créés depuis le 9 déc.",
+      "label_en": "GitHub search — “facial”, repos created since Dec 9",
+      "url": "https://github.com/search?q=facial+blender+created%3A%3E2026-12-09&type=repositories&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-13",
+    "name": "WrapFit Rig (le skinning d'un rig source transféré sur ton perso humanoïde)",
+    "name_en": "WrapFit Rig (a source rig's skinning transferred onto your humanoid character)",
+    "summary": "Publié le 11 déc. (MPL-2.0) : transfère les poids d'un rig humanoïde vers ton perso GLB, avec os d'appoint et shape keys correctives pilotées, puis réajuste après déplacement des articulations. Sortie : rig Blender éditable + glTF animé. Windows x64.",
+    "summary_en": "Released Dec 11 (MPL-2.0): transfers a humanoid rig's weights to your GLB character, with helper bones and driven corrective shape keys, then refits after you move joints. Output: an editable Blender rig plus an animated glTF. Windows x64.",
+    "url": "https://github.com/criel2019/wrapfit-rig",
+    "tags": [
+      "open-source",
+      "blender",
+      "rigging",
+      "skinning",
+      "shape-keys",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « rig blender », dépôts créés depuis le 9 déc.",
+      "label_en": "GitHub search — “rig blender”, repos created since Dec 9",
+      "url": "https://github.com/search?q=rig+blender+created%3A%3E2026-12-09&type=repositories&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-13",
+    "name": "Blender Harmony 0.1.0 (animation cut-out à pegs et déformeurs pour le Grease Pencil)",
+    "name_en": "Blender Harmony 0.1.0 (peg and deformer cut-out animation for Grease Pencil)",
+    "summary": "Alpha sortie le 12 déc. (GPL-3.0) pour Blender 5.2 : fait du Grease Pencil un studio cut-out façon Toon Boom, avec pegs reliés en vue nodale, déformeurs enveloppe et courbes, timeline 2D avec expositions, onion skin de poses et Switch Pegs (face, ¾, dos).",
+    "summary_en": "Alpha released Dec 12 (GPL-3.0) for Blender 5.2: turns Grease Pencil into a Toon Boom-style cut-out studio, with pegs wired in a node view, envelope and curve deformers, a 2D timeline with exposures, pose onion skin and Switch Pegs (front, ¾, back).",
+    "url": "https://github.com/Kupeart/BlenderHarmony",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "grease-pencil",
+      "2d",
+      "rigging",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « blender extension », dépôts créés depuis le 9 déc.",
+      "label_en": "GitHub search — “blender extension”, repos created since Dec 9",
+      "url": "https://github.com/search?q=blender+extension+created%3A%3E2026-12-09&type=repositories&s=updated"
+    }
   }
 ]

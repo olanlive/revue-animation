@@ -5344,7 +5344,7 @@
     "name_en": "CEB Endorfina 0.0.1 (physics makes your characters walk, fall and take hits)",
     "summary": "Sorti le 12 déc. (freemium, licence non précisée, Windows) : add-on Blender qui anime Rigify, Auto-Rig Pro, CC5 ou Mixamo par des politiques RL sous MuJoCo, avec chemins, impacts et prises d'os, puis bake en clés. Add-on et 1 modèle gratuits, le reste sur Patreon.",
     "summary_en": "Released Dec 12 (freemium, license not stated, Windows): Blender add-on that drives Rigify, Auto-Rig Pro, CC5 or Mixamo rigs with RL policies in MuJoCo, with paths, impacts and bone grabs, then bakes to keys. Add-on and 1 model free, more on Patreon.",
-    "url": "https://www.patreon.com/cebstudios/posts/ceb-endorfina-v0-178046069",
+    "url": "https://www.patreon.com/cebstudios",
     "tags": [
       "freemium",
       "blender-addon",

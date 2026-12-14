@@ -5337,5 +5337,106 @@
       "label_en": "GitHub search — “blender extension”, repos created since Dec 9",
       "url": "https://github.com/search?q=blender+extension+created%3A%3E2026-12-09&type=repositories&s=updated"
     }
+  },
+  {
+    "date": "2026-12-14",
+    "name": "CEB Endorfina 0.0.1 (tes persos marchent, tombent et encaissent grâce à la physique)",
+    "name_en": "CEB Endorfina 0.0.1 (physics makes your characters walk, fall and take hits)",
+    "summary": "Sorti le 12 déc. (freemium, licence non précisée, Windows) : add-on Blender qui anime Rigify, Auto-Rig Pro, CC5 ou Mixamo par des politiques RL sous MuJoCo, avec chemins, impacts et prises d'os, puis bake en clés. Add-on et 1 modèle gratuits, le reste sur Patreon.",
+    "summary_en": "Released Dec 12 (freemium, license not stated, Windows): Blender add-on that drives Rigify, Auto-Rig Pro, CC5 or Mixamo rigs with RL policies in MuJoCo, with paths, impacts and bone grabs, then bakes to keys. Add-on and 1 model free, more on Patreon.",
+    "url": "https://www.patreon.com/cebstudios/posts/ceb-endorfina-v0-178046069",
+    "tags": [
+      "freemium",
+      "blender-addon",
+      "animation",
+      "ia",
+      "rigify",
+      "emerging"
+    ],
+    "source": {
+      "label": "Fil X — @carlosedubarret",
+      "label_en": "X feed — @carlosedubarret",
+      "url": "https://x.com/carlosedubarret/status/2131792833510068610"
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "name": "Lissom Motion Refine 1.0.0 (ta mocap nettoyée sans étirer les os)",
+    "name_en": "Lissom Motion Refine 1.0.0 (your mocap cleaned up without stretching bones)",
+    "summary": "Sorti le 14 déc. (GPL-3.0, Windows) : outil de bureau qui retire pops et tremblements, verrouille les pieds et dégèle les doigts d'une mocap, avec comparaison avant/après côte à côte. Lit FBX, BVH, glTF, DAE et .blend ; filtres IA SmoothNet et HuMoR en option.",
+    "summary_en": "Released Dec 14 (GPL-3.0, Windows): desktop tool that removes pops and jitter, locks feet and loosens frozen fingers in mocap, with a side-by-side before/after view. Reads FBX, BVH, glTF, DAE and .blend; optional SmoothNet and HuMoR AI filters.",
+    "url": "https://github.com/yesmannah/lissom-motion-refine",
+    "tags": [
+      "open-source",
+      "mocap",
+      "cleanup",
+      "ia",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « mocap », dépôts créés depuis le 11 déc.",
+      "label_en": "GitHub search — “mocap”, repos created since Dec 11",
+      "url": "https://github.com/search?q=mocap+created%3A%3E2026-12-11&type=repositories&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "name": "motion-polish (mocap, IA ou banque de clips retargetées et prêtes pour le jeu)",
+    "name_en": "motion-polish (mocap, AI or library clips retargeted and game-ready)",
+    "summary": "Publié le 14 déc. (MIT, Python) : pipeline qui retargete BVH, GLB/VRM, SMPL ou FBX (via Blender) sur ton squelette de jeu, puis enlève tremblements et glissades de pieds, recale les boucles et la vitesse, et mesure chaque clip avant/après avec un rapport.",
+    "summary_en": "Published Dec 14 (MIT, Python): pipeline that retargets BVH, GLB/VRM, SMPL or FBX (through Blender) onto your game skeleton, then removes jitter and foot sliding, fixes loops and speed, and measures every clip before/after with a report.",
+    "url": "https://github.com/khrtz/motion-polish",
+    "tags": [
+      "open-source",
+      "mocap",
+      "retargeting",
+      "cleanup",
+      "game",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « retarget », dépôts créés depuis le 11 déc.",
+      "label_en": "GitHub search — “retarget”, repos created since Dec 11",
+      "url": "https://github.com/search?q=retarget+created%3A%3E2026-12-11&type=repositories&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "name": "One Click Retarget 1.0.0 (retarget dans Unreal sans monter d'IK Rig)",
+    "name_en": "One Click Retarget 1.0.0 (Unreal retargeting without building an IK Rig)",
+    "summary": "Sorti le 14 déc. (MIT) pour Unreal Engine 5.6 : choisis un mesh source et un mesh cible, le plugin crée les deux IK Rigs et l'IK Retargeter, exporte les anims sur la cible et mesure à quel point le résultat suit la source.",
+    "summary_en": "Released Dec 14 (MIT) for Unreal Engine 5.6: pick a source and a target mesh, the plugin builds both IK Rigs and the IK Retargeter, exports the animations onto the target and measures how closely the result follows the source.",
+    "url": "https://github.com/yesmannah/OneClickRetarget",
+    "tags": [
+      "open-source",
+      "unreal",
+      "retargeting",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « retarget », dépôts créés depuis le 11 déc.",
+      "label_en": "GitHub search — “retarget”, repos created since Dec 11",
+      "url": "https://github.com/search?q=retarget+created%3A%3E2026-12-11&type=repositories&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "name": "Rig Spreadsheet 0.11.1 (les courbes de ton rig en tableur éditable)",
+    "name_en": "Rig Spreadsheet 0.11.1 (your rig's curves as an editable spreadsheet)",
+    "summary": "Publié le 13 déc. (GPL-3.0, expérimental) pour Blender 5.0+ : affiche les canaux de ton rig image par image dans un tableur, où tu scrubbes en glissant, édites plusieurs cellules d'un Ctrl+glisser et coupes des canaux. À tester sur une copie.",
+    "summary_en": "Published Dec 13 (GPL-3.0, experimental) for Blender 5.0+: shows your rig's channels frame by frame in a spreadsheet where you scrub by dragging, edit several cells with Ctrl+drag and mute channels. Try it on a copy.",
+    "url": "https://github.com/vanchuprince/Rig-spreadsheet-blender-addon",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "keyframing",
+      "animation",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « blender rig », dépôts créés depuis le 11 déc.",
+      "label_en": "GitHub search — “blender rig”, repos created since Dec 11",
+      "url": "https://github.com/search?q=blender+rig+created%3A%3E2026-12-11&type=repositories&s=updated"
+    }
   }
 ]

@@ -5,8 +5,69 @@
     <link>https://olanlive.github.io/revue-animation/en/</link>
     <description>Animation watch — open source software, Blender animation add-ons, rigging, mocap and video capture, 2D animation (Grease Pencil, OpenToonz, Krita…).</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 09:51:00 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:51:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-animation/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>CEB Endorfina 0.0.1 (physics makes your characters walk, fall and take hits)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-14-ceb-endorfina-0-0-1-tes-persos-marchent-tombent-et-encaissent-grace-a-la-physique</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-14-ceb-endorfina-0-0-1-tes-persos-marchent-tombent-et-encaissent-grace-a-la-physique</guid>
+      <pubDate>Mon, 14 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Released Dec 12 (freemium, license not stated, Windows): Blender add-on that drives Rigify, Auto-Rig Pro, CC5 or Mixamo rigs with RL policies in MuJoCo, with paths, impacts and bone grabs, then bakes to keys. Add-on and 1 model free, more on Patreon.</description>
+      <category>freemium</category>
+      <category>blender-addon</category>
+      <category>animation</category>
+      <category>ia</category>
+      <category>rigify</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Lissom Motion Refine 1.0.0 (your mocap cleaned up without stretching bones)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-14-lissom-motion-refine-1-0-0-ta-mocap-nettoyee-sans-etirer-les-os</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-14-lissom-motion-refine-1-0-0-ta-mocap-nettoyee-sans-etirer-les-os</guid>
+      <pubDate>Mon, 14 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Released Dec 14 (GPL-3.0, Windows): desktop tool that removes pops and jitter, locks feet and loosens frozen fingers in mocap, with a side-by-side before/after view. Reads FBX, BVH, glTF, DAE and .blend; optional SmoothNet and HuMoR AI filters.</description>
+      <category>open-source</category>
+      <category>mocap</category>
+      <category>cleanup</category>
+      <category>ia</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>motion-polish (mocap, AI or library clips retargeted and game-ready)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-14-motion-polish-mocap-ia-ou-banque-de-clips-retargetees-et-pretes-pour-le-jeu</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-14-motion-polish-mocap-ia-ou-banque-de-clips-retargetees-et-pretes-pour-le-jeu</guid>
+      <pubDate>Mon, 14 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Published Dec 14 (MIT, Python): pipeline that retargets BVH, GLB/VRM, SMPL or FBX (through Blender) onto your game skeleton, then removes jitter and foot sliding, fixes loops and speed, and measures every clip before/after with a report.</description>
+      <category>open-source</category>
+      <category>mocap</category>
+      <category>retargeting</category>
+      <category>cleanup</category>
+      <category>game</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>One Click Retarget 1.0.0 (Unreal retargeting without building an IK Rig)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-14-one-click-retarget-1-0-0-retarget-dans-unreal-sans-monter-d-ik-rig</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-14-one-click-retarget-1-0-0-retarget-dans-unreal-sans-monter-d-ik-rig</guid>
+      <pubDate>Mon, 14 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Released Dec 14 (MIT) for Unreal Engine 5.6: pick a source and a target mesh, the plugin builds both IK Rigs and the IK Retargeter, exports the animations onto the target and measures how closely the result follows the source.</description>
+      <category>open-source</category>
+      <category>unreal</category>
+      <category>retargeting</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Rig Spreadsheet 0.11.1 (your rig's curves as an editable spreadsheet)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-14-rig-spreadsheet-0-11-1-les-courbes-de-ton-rig-en-tableur-editable</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-14-rig-spreadsheet-0-11-1-les-courbes-de-ton-rig-en-tableur-editable</guid>
+      <pubDate>Mon, 14 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Published Dec 13 (GPL-3.0, experimental) for Blender 5.0+: shows your rig's channels frame by frame in a spreadsheet where you scrub by dragging, edit several cells with Ctrl+drag and mute channels. Try it on a copy.</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>keyframing</category>
+      <category>animation</category>
+      <category>emerging</category>
+    </item>
     <item>
       <title>OctoRig Studio (animate your GLB character locally, lip-sync included)</title>
       <link>https://olanlive.github.io/revue-animation/en/#2026-12-13-octorig-studio-anime-ton-perso-glb-en-local-lip-sync-compris</link>
@@ -1239,63 +1300,6 @@
       <category>blender-addon</category>
       <category>grease-pencil</category>
       <category>rigging</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Sign Language Mocap Archive (Nov 19 update)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-20-sign-language-mocap-archive-mise-a-jour-du-19-nov</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-20-sign-language-mocap-archive-mise-a-jour-du-19-nov</guid>
-      <pubDate>Fri, 20 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Studio Galt’s CC0 archive: about 2,700 American Sign Language mocap takes (2,100+ signs, fingerspelling alphabet) as FBX for Blender, Unreal and Mixamo rigs. The Nov 19 release adds a glTF pack and a Hugging Face mirror.</description>
-      <category>gratuit</category>
-      <category>mocap</category>
-      <category>animation</category>
-    </item>
-    <item>
-      <title>RigTap (2D rig-control picker for Blender)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-19-rigtap-picker-2d-de-controleurs-pour-blender</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-19-rigtap-picker-2d-de-controleurs-pour-blender</guid>
-      <pubDate>Thu, 19 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Released Nov 15 (pay what you want from $15): a Blender 4.5–5.3 add-on that lays your rig’s controls out on a 2D map (body, hands, face), with Q/E/F3 hotkeys, mirrored selection and Rigify, Auto-Rig Pro, CloudRig and MMD presets.</description>
-      <category>payant</category>
-      <category>blender-addon</category>
-      <category>rigging</category>
-      <category>picker</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>FlowHMR-Blender 1.1.0 (video mocap to MMD)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-19-flowhmr-blender-1-1-0-mocap-video-vers-mmd</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-19-flowhmr-blender-1-1-0-mocap-video-vers-mmd</guid>
-      <pubDate>Thu, 19 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Released Nov 18 under GPL-3.0: an unofficial Blender add-on that runs FlowHMR on a video and applies the motion to an MMD model, with VMD export and import. The code is free, but the FlowHMR and SMPL-H weights stay non-commercial.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>mocap</category>
-      <category>capture-video</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>GuitarRig (guitar-playing arms on your mocap)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-19-guitarrig-bras-de-guitariste-sur-ta-mocap</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-19-guitarrig-bras-de-guitariste-sur-ta-mocap</guid>
-      <pubDate>Thu, 19 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Blender 4.2+ add-on under GPL-3.0, updated Nov 18: it hangs a guitar on the chest of a mocap-driven character, keeps one hand on the neck and the other over the strings, then bakes it into new actions without touching your animation.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>mocap</category>
-      <category>animation</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>usdRig 0.2.0 (OpenUSD character rigging)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-19-usdrig-0-2-0-rigging-de-personnages-en-openusd</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-19-usdrig-0-2-0-rigging-de-personnages-en-openusd</guid>
-      <pubDate>Thu, 19 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Released Nov 15 under MIT: an OpenUSD rigging engine (RigExec) that evaluates controls, constraints and deformers so you can pose and play back a character in usdview, as a Windows, macOS or Linux bundle. Partly AI-generated prototype.</description>
-      <category>open-source</category>
-      <category>rigging</category>
-      <category>usd</category>
       <category>emerging</category>
     </item>
   </channel>

@@ -5438,5 +5438,66 @@
       "label_en": "GitHub search — “blender rig”, repos created since Dec 11",
       "url": "https://github.com/search?q=blender+rig+created%3A%3E2026-12-11&type=repositories&s=updated"
     }
+  },
+  {
+    "date": "2026-12-15",
+    "name": "QTM Connect for Blender 0.2.1 (ta mocap Qualisys en direct sur n'importe quel rig Blender)",
+    "name_en": "QTM Connect for Blender 0.2.1 (live Qualisys mocap on any Blender rig)",
+    "summary": "Publiée le 15 déc. par Qualisys (MIT, Blender 4.5+) : l'extension reçoit le flux temps réel de QTM et anime n'importe quel perso riggé, en A ou T-pose et quel que soit le nommage des os, avec mise à l'échelle auto, plusieurs persos à la fois et objets 6DOF.",
+    "summary_en": "Released Dec 15 by Qualisys (MIT, Blender 4.5+): the extension takes QTM's real-time stream and drives any rigged character, A or T-pose and any bone naming, with automatic scaling, several characters at once and 6DOF objects.",
+    "url": "https://github.com/qualisys/QTM-Connect-For-Blender",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "mocap",
+      "retargeting"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « mocap », dépôts créés depuis le 13 déc.",
+      "label_en": "GitHub search — “mocap”, repos created since Dec 13",
+      "url": "https://github.com/search?q=mocap+created%3A%3E2026-12-13&type=repositories&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "name": "Sculta Human Studio (un humain réglé, riggé, skinné et retargeté en local)",
+    "name_en": "Sculta Human Studio (a human shaped, rigged, skinned and retargeted locally)",
+    "summary": "Publié le 14 déc. (GPL-3.0, assets CC0) : atelier local dans le navigateur, pilotable aussi par MCP, pour régler un humain MPFB, le lier à l'un des 6 squelettes, peindre ses poids, lui appliquer 250 clips ou mocaps et exporter un GLB animé.",
+    "summary_en": "Published Dec 14 (GPL-3.0, CC0 assets): a local browser workshop, also driven over MCP, to shape an MPFB human, bind it to one of 6 skeletons, paint its weights, apply 250 clips or captures and export an animated GLB.",
+    "url": "https://github.com/jedichan/sculta-human-studio",
+    "tags": [
+      "open-source",
+      "rigging",
+      "skinning",
+      "retargeting",
+      "local",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « retarget », dépôts créés depuis le 13 déc.",
+      "label_en": "GitHub search — “retarget”, repos created since Dec 13",
+      "url": "https://github.com/search?q=retarget+created%3A%3E2026-12-13&type=repositories&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "name": "Auto Animator (un GLB statique devient un modèle riggé et animé dans Blender)",
+    "name_en": "Auto Animator (a static GLB becomes a rigged, animated model in Blender)",
+    "summary": "Publié le 15 déc. (MIT) : l'add-on devine le type du modèle (humanoïde, quadrupède, oiseau, poisson…), crée l'armature et les poids, génère des cycles idle, marche ou course vérifiés contre l'étirement et exporte un GLB complet ou allégé.",
+    "summary_en": "Released Dec 15 (MIT): the add-on guesses the model type (humanoid, quadruped, bird, fish…), builds the armature and weights, generates idle, walk or run cycles checked for stretching and exports a full or light GLB.",
+    "url": "https://github.com/Fahadub/blender-auto-animator",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "auto-rig",
+      "animation",
+      "game",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « rigging », dépôts créés depuis le 13 déc.",
+      "label_en": "GitHub search — “rigging”, repos created since Dec 13",
+      "url": "https://github.com/search?q=rigging+created%3A%3E2026-12-13&type=repositories&s=updated"
+    }
   }
 ]

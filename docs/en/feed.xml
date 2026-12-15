@@ -5,8 +5,45 @@
     <link>https://olanlive.github.io/revue-animation/en/</link>
     <description>Animation watch — open source software, Blender animation add-ons, rigging, mocap and video capture, 2D animation (Grease Pencil, OpenToonz, Krita…).</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 09:51:00 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:51:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-animation/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>QTM Connect for Blender 0.2.1 (live Qualisys mocap on any Blender rig)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-15-qtm-connect-for-blender-0-2-1-ta-mocap-qualisys-en-direct-sur-n-importe-quel-rig-blender</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-15-qtm-connect-for-blender-0-2-1-ta-mocap-qualisys-en-direct-sur-n-importe-quel-rig-blender</guid>
+      <pubDate>Tue, 15 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Released Dec 15 by Qualisys (MIT, Blender 4.5+): the extension takes QTM's real-time stream and drives any rigged character, A or T-pose and any bone naming, with automatic scaling, several characters at once and 6DOF objects.</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>mocap</category>
+      <category>retargeting</category>
+    </item>
+    <item>
+      <title>Sculta Human Studio (a human shaped, rigged, skinned and retargeted locally)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-15-sculta-human-studio-un-humain-regle-rigge-skinne-et-retargete-en-local</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-15-sculta-human-studio-un-humain-regle-rigge-skinne-et-retargete-en-local</guid>
+      <pubDate>Tue, 15 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Published Dec 14 (GPL-3.0, CC0 assets): a local browser workshop, also driven over MCP, to shape an MPFB human, bind it to one of 6 skeletons, paint its weights, apply 250 clips or captures and export an animated GLB.</description>
+      <category>open-source</category>
+      <category>rigging</category>
+      <category>skinning</category>
+      <category>retargeting</category>
+      <category>local</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Auto Animator (a static GLB becomes a rigged, animated model in Blender)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-15-auto-animator-un-glb-statique-devient-un-modele-rigge-et-anime-dans-blender</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-15-auto-animator-un-glb-statique-devient-un-modele-rigge-et-anime-dans-blender</guid>
+      <pubDate>Tue, 15 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Released Dec 15 (MIT): the add-on guesses the model type (humanoid, quadruped, bird, fish…), builds the armature and weights, generates idle, walk or run cycles checked for stretching and exports a full or light GLB.</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>auto-rig</category>
+      <category>animation</category>
+      <category>game</category>
+      <category>emerging</category>
+    </item>
     <item>
       <title>CEB Endorfina 0.0.1 (physics makes your characters walk, fall and take hits)</title>
       <link>https://olanlive.github.io/revue-animation/en/#2026-12-14-ceb-endorfina-0-0-1-tes-persos-marchent-tombent-et-encaissent-grace-a-la-physique</link>
@@ -1264,42 +1301,6 @@
       <category>blender-addon</category>
       <category>animation</category>
       <category>game</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>SloppyAnimatsu 0.3.0-alpha (akeytsu-style rigging and animation)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-20-sloppyanimatsu-0-3-0-alpha-rig-et-anim-facon-akeytsu</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-20-sloppyanimatsu-0-3-0-alpha-rig-et-anim-facon-akeytsu</guid>
-      <pubDate>Fri, 20 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Free (MIT) app for Windows and Linux inspired by akeytsu: character rigging, skinning, animation and retargeting, FBX import/export, opens .akt scenes, plus a CLI. The 0.3.0-alpha of Nov 19 adds its own .slopa format and templates.</description>
-      <category>open-source</category>
-      <category>rigging</category>
-      <category>skinning</category>
-      <category>retargeting</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Nakan Text Animator Tools 1.1.0 (After Effects-style text animators)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-20-nakan-text-animator-tools-1-1-0-animateurs-de-texte-facon-after-effects</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-20-nakan-text-animator-tools-1-1-0-animateurs-de-texte-facon-after-effects</guid>
-      <pubDate>Fri, 20 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Blender 5.0+ add-on under GPL-3.0, released Nov 19: After Effects’ text animators (opacity, position, scale, rotation, tracking), stackable and keyframable, plus per-character material, extrude and bevel, on a Text object that stays editable.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>animation</category>
-      <category>keyframing</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Nakan GP Tools and Bone Tools 1.0.0</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-20-nakan-gp-tools-et-bone-tools-1-0-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-20-nakan-gp-tools-et-bone-tools-1-0-0</guid>
-      <pubDate>Fri, 20 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Two free Blender add-ons (GPL-3.0) from Nov 19: GP Tools brings canvas flip, live mirror and select-by-layer to Grease Pencil; Bone Tools duplicates a Bone Collection with its bones and batch-renames with prefixes and sides.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>grease-pencil</category>
-      <category>rigging</category>
       <category>emerging</category>
     </item>
   </channel>

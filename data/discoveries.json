@@ -5499,5 +5499,92 @@
       "label_en": "GitHub search — “rigging”, repos created since Dec 13",
       "url": "https://github.com/search?q=rigging+created%3A%3E2026-12-13&type=repositories&s=updated"
     }
+  },
+  {
+    "date": "2026-12-16",
+    "name": "Shot_Rig 0.67.3 (contrôles d'animateur sur une armature existante)",
+    "name_en": "Shot_Rig 0.67.3 (animator controls on an existing armature)",
+    "summary": "Sorti le 15 déc. (GPL-3.0) : cet add-on Blender pose des contrôles FK, IK, splines et tweaks sur ton armature, ajoute dynamique secondaire et collisions, retarget ou cuit l'anim vers d'autres contrôles et exporte un squelette Root + DEF en FBX.",
+    "summary_en": "Released Dec 15 (GPL-3.0): this Blender add-on puts FK, IK, spline and tweak controls on your armature, adds secondary dynamics and collisions, retargets or bakes animation to other controls and exports a Root + DEF skeleton as FBX.",
+    "url": "https://github.com/shotkarin/Shot_Rig",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "rigging",
+      "ik-fk",
+      "retargeting",
+      "secondary-motion",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « animation retargeting », dépôts créés depuis le 14 déc.",
+      "label_en": "GitHub search — “animation retargeting”, repos created since Dec 14",
+      "url": "https://github.com/search?q=animation+retargeting+created%3A%3E2026-12-14&type=repositories&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "name": "springbake (os à ressort cuits en clés dans Blender)",
+    "name_en": "springbake (spring bones baked to keys in Blender)",
+    "summary": "Publié le 15 déc. (MIT) : du Python pur, sans dépendance, qui calcule ressort, gravité, amortissement, limites d'articulation et collisions sphériques pour tes chaînes d'os (queue, corde, antenne) et les écrit en clés éditables, même en headless.",
+    "summary_en": "Released Dec 15 (MIT): pure Python with no dependencies that computes spring, gravity, damping, joint limits and sphere collisions for your bone chains (tail, rope, antenna) and writes them as editable keys, even headless.",
+    "url": "https://github.com/Cray5TP/springbake",
+    "tags": [
+      "open-source",
+      "blender",
+      "spring-bones",
+      "secondary-motion",
+      "keyframing",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « rigging », dépôts créés depuis le 14 déc.",
+      "label_en": "GitHub search — “rigging”, repos created since Dec 14",
+      "url": "https://github.com/search?q=rigging+created%3A%3E2026-12-14&type=repositories&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "name": "REACH (mocap vidéo retargetée sur persos stylisés)",
+    "name_en": "REACH (video mocap retargeted onto stylized characters)",
+    "summary": "Publié le 15 déc. (MIT, expérimental) : depuis une vidéo, REACH enchaîne mocap FlowHMR et suivi des doigts MediaPipe, puis un solveur d'IK « d'intention » retargete sur des persos aux proportions différentes, avec contacts au sol et adaptateurs Blender 5.2.",
+    "summary_en": "Released Dec 15 (MIT, experimental): from a video, REACH chains FlowHMR mocap and MediaPipe finger tracking, then an “intent” IK solver retargets onto characters with different proportions, with ground contacts and Blender 5.2 adapters.",
+    "url": "https://github.com/leacvikas0/REACH",
+    "tags": [
+      "open-source",
+      "mocap",
+      "capture-video",
+      "retargeting",
+      "ia",
+      "local",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « mocap », dépôts créés depuis le 14 déc.",
+      "label_en": "GitHub search — “mocap”, repos created since Dec 14",
+      "url": "https://github.com/search?q=mocap+created%3A%3E2026-12-14&type=repositories&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "name": "Text2MMD (texte vers mouvement MMD avec ARDY)",
+    "name_en": "Text2MMD (text to MMD motion with ARDY)",
+    "summary": "Publié le 15 déc. (Apache-2.0) : un service local qui génère du mouvement humain depuis un texte avec ARDY (NVIDIA), le retargete sur un perso MMD/PMX avec IK des pieds et l'exporte en VMD 30 i/s, avec aperçu WebGPU. Le modèle demande un GPU local ou distant.",
+    "summary_en": "Released Dec 15 (Apache-2.0): a local service that generates human motion from text with ARDY (NVIDIA), retargets it onto an MMD/PMX character with foot IK and exports 30 fps VMD, with a WebGPU preview. The model needs a local or remote GPU.",
+    "url": "https://github.com/qa22official/text2mmd",
+    "tags": [
+      "open-source",
+      "ia",
+      "mmd",
+      "vmd",
+      "retargeting",
+      "local",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « retarget », dépôts créés depuis le 14 déc.",
+      "label_en": "GitHub search — “retarget”, repos created since Dec 14",
+      "url": "https://github.com/search?q=retarget+created%3A%3E2026-12-14&type=repositories&s=updated"
+    }
   }
 ]

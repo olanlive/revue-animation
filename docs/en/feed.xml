@@ -5,8 +5,63 @@
     <link>https://olanlive.github.io/revue-animation/en/</link>
     <description>Animation watch — open source software, Blender animation add-ons, rigging, mocap and video capture, 2D animation (Grease Pencil, OpenToonz, Krita…).</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 09:51:00 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:51:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-animation/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Shot_Rig 0.67.3 (animator controls on an existing armature)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-16-shot-rig-0-67-3-controles-d-animateur-sur-une-armature-existante</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-16-shot-rig-0-67-3-controles-d-animateur-sur-une-armature-existante</guid>
+      <pubDate>Wed, 16 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Released Dec 15 (GPL-3.0): this Blender add-on puts FK, IK, spline and tweak controls on your armature, adds secondary dynamics and collisions, retargets or bakes animation to other controls and exports a Root + DEF skeleton as FBX.</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>rigging</category>
+      <category>ik-fk</category>
+      <category>retargeting</category>
+      <category>secondary-motion</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>springbake (spring bones baked to keys in Blender)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-16-springbake-os-a-ressort-cuits-en-cles-dans-blender</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-16-springbake-os-a-ressort-cuits-en-cles-dans-blender</guid>
+      <pubDate>Wed, 16 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Released Dec 15 (MIT): pure Python with no dependencies that computes spring, gravity, damping, joint limits and sphere collisions for your bone chains (tail, rope, antenna) and writes them as editable keys, even headless.</description>
+      <category>open-source</category>
+      <category>blender</category>
+      <category>spring-bones</category>
+      <category>secondary-motion</category>
+      <category>keyframing</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>REACH (video mocap retargeted onto stylized characters)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-16-reach-mocap-video-retargetee-sur-persos-stylises</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-16-reach-mocap-video-retargetee-sur-persos-stylises</guid>
+      <pubDate>Wed, 16 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Released Dec 15 (MIT, experimental): from a video, REACH chains FlowHMR mocap and MediaPipe finger tracking, then an “intent” IK solver retargets onto characters with different proportions, with ground contacts and Blender 5.2 adapters.</description>
+      <category>open-source</category>
+      <category>mocap</category>
+      <category>capture-video</category>
+      <category>retargeting</category>
+      <category>ia</category>
+      <category>local</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Text2MMD (text to MMD motion with ARDY)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-16-text2mmd-texte-vers-mouvement-mmd-avec-ardy</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-16-text2mmd-texte-vers-mouvement-mmd-avec-ardy</guid>
+      <pubDate>Wed, 16 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Released Dec 15 (Apache-2.0): a local service that generates human motion from text with ARDY (NVIDIA), retargets it onto an MMD/PMX character with foot IK and exports 30 fps VMD, with a WebGPU preview. The model needs a local or remote GPU.</description>
+      <category>open-source</category>
+      <category>ia</category>
+      <category>mmd</category>
+      <category>vmd</category>
+      <category>retargeting</category>
+      <category>local</category>
+      <category>emerging</category>
+    </item>
     <item>
       <title>QTM Connect for Blender 0.2.1 (live Qualisys mocap on any Blender rig)</title>
       <link>https://olanlive.github.io/revue-animation/en/#2026-12-15-qtm-connect-for-blender-0-2-1-ta-mocap-qualisys-en-direct-sur-n-importe-quel-rig-blender</link>
@@ -1253,54 +1308,6 @@
       <category>blender-addon</category>
       <category>mocap</category>
       <category>retargeting</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>MotionForge 0.1.0-alpha.3 (webcam mocap)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-21-motionforge-0-1-0-alpha-3-mocap-webcam</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-21-motionforge-0-1-0-alpha-3-mocap-webcam</guid>
-      <pubDate>Sat, 21 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Free Windows app (MIT) for webcam mocap aimed at Blender and Unity: full body or face mesh, countdown, named takes reviewed before export. First previews released Nov 20 (alpha.3).</description>
-      <category>open-source</category>
-      <category>mocap</category>
-      <category>capture-video</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Video2VMD 0.2.0 (video → VMD/BVH)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-21-video2vmd-0-2-0-video-vmd-bvh</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-21-video2vmd-0-2-0-video-vmd-bvh</guid>
-      <pubDate>Sat, 21 Nov 2026 09:51:00 +0100</pubDate>
-      <description>CLI tool that pulls motion from a video or still (GVHMR + SMPL-X) into VMD (MMD) or BVH, with optional WiLoR hands and a Blender 4.2+ extension. 0.2.0 preview from Nov 20; Apache-2.0 code, but upstream models are non-commercial.</description>
-      <category>open-source</category>
-      <category>mocap</category>
-      <category>capture-video</category>
-      <category>ia</category>
-      <category>retargeting</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>AnyMachine (mechanical rigs by an AI agent)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-21-anymachine-rigs-mecaniques-par-agent-ia</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-21-anymachine-rigs-mecaniques-par-agent-ia</guid>
-      <pubDate>Sat, 21 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Free pipeline (MIT) where an AI agent builds working machines in Blender: mechanical rigs (hinges, legs, hydraulics), every control a 0-1 parameter. Added Nov 16: Stilt, a 30 m walker with 104 bones and three animations.</description>
-      <category>open-source</category>
-      <category>rigging</category>
-      <category>ia</category>
-      <category>blender</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Anim Doctor (animation clip checker)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-21-anim-doctor-diagnostic-des-clips-d-animation</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-21-anim-doctor-diagnostic-des-clips-d-animation</guid>
-      <pubDate>Sat, 21 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Paid Blender 4.2+ add-on ($24), launched Nov 20: it scans every clip on a rig, finds one-frame pops, quaternion flips, Euler jumps, loop seams and jitter, jumps to the broken frame and fixes the safe ones in one click.</description>
-      <category>payant</category>
-      <category>blender-addon</category>
-      <category>animation</category>
-      <category>game</category>
       <category>emerging</category>
     </item>
   </channel>

@@ -5586,5 +5586,116 @@
       "label_en": "GitHub search — “retarget”, repos created since Dec 14",
       "url": "https://github.com/search?q=retarget+created%3A%3E2026-12-14&type=repositories&s=updated"
     }
+  },
+  {
+    "date": "2026-12-17",
+    "name": "LocalMocap 0.1.0 (une vidéo devient une anim Rigify dans Blender, hors ligne)",
+    "name_en": "LocalMocap 0.1.0 (a video becomes a Rigify animation in Blender, offline)",
+    "summary": "Publié le 17 déc. (GPL-3.0) : une seule vidéo d'une personne passe par MediaPipe en local, puis l'add-on importe le mouvement dans Blender, sur un perso bâton ou en clés directement sur les os de déformation d'un rig Rigify. Testé sous Windows et Blender 5.0.1.",
+    "summary_en": "Released Dec 17 (GPL-3.0): a single video of one person runs through MediaPipe locally, then the add-on imports the motion into Blender, onto a stick figure or keyed straight onto the deform bones of a Rigify rig. Tested on Windows with Blender 5.0.1.",
+    "url": "https://github.com/KunalThakur10/LocalMocap",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "mocap",
+      "capture-video",
+      "rigify",
+      "local",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « mocap », dépôts créés depuis le 15 déc.",
+      "label_en": "GitHub search — “mocap”, repos created since Dec 15",
+      "url": "https://github.com/search?q=mocap+created%3A%3E2026-12-15&type=repositories&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-17",
+    "name": "Quest Mocap (ton Quest capture mains et corps en direct dans Blender, sous Linux)",
+    "name_en": "Quest Mocap (your Quest captures hands and body live in Blender, on Linux)",
+    "summary": "Publié le 16 déc. (GPL-3.0) : via WiVRn, un Meta Quest 2, 3 ou Pro envoie en direct à une extension Blender les 26 articulations de chaque main, la tête et, avec le body tracking, le buste et les jambes ; prises enregistrées, cuites en actions et retargetées (MMD compris).",
+    "summary_en": "Released Dec 16 (GPL-3.0): through WiVRn, a Meta Quest 2, 3 or Pro streams live to a Blender extension the 26 joints of each hand, the head and, with body tracking, the torso and estimated legs; takes are recorded, baked into actions and retargeted (MMD included).",
+    "url": "https://github.com/candycain5432/quest-mocap",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "mocap",
+      "vr",
+      "retargeting",
+      "mmd",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « motion capture », dépôts créés depuis le 15 déc.",
+      "label_en": "GitHub search — “motion capture”, repos created since Dec 15",
+      "url": "https://github.com/search?q=motion+capture+created%3A%3E2026-12-15&type=repositories&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-17",
+    "name": "Rigsmith AutoRig 1.0.0 (rig et skinning humanoïdes en un clic, hors ligne)",
+    "name_en": "Rigsmith AutoRig 1.0.0 (one-click humanoid rigging and skinning, offline)",
+    "summary": "Sorti le 17 déc. (GPL-3.0) : une appli Windows, avec Blender 3.6 en coulisse, place les joints d'après la forme du corps, skinne en poids voxel, teste le rig sur 11 anims et retargete Mixamo, BVH ou mannequin Unreal ; joints éditables, export FBX/GLB pour Unity et Unreal.",
+    "summary_en": "Released Dec 17 (GPL-3.0): a Windows app, with Blender 3.6 under the hood, places joints from the body's shape, skins with voxel weights, tests the rig on 11 animations and retargets Mixamo, BVH or Unreal mannequin clips; editable joints, FBX/GLB export for Unity and Unreal.",
+    "url": "https://github.com/yesmannah/Rigsmith-AutoRig",
+    "tags": [
+      "open-source",
+      "auto-rig",
+      "rigging",
+      "skinning",
+      "retargeting",
+      "game",
+      "local",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « rigging », dépôts créés depuis le 15 déc.",
+      "label_en": "GitHub search — “rigging”, repos created since Dec 15",
+      "url": "https://github.com/search?q=rigging+created%3A%3E2026-12-15&type=repositories&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-17",
+    "name": "PoseLoom (ta webcam anime un avatar VRM, en local dans le navigateur)",
+    "name_en": "PoseLoom (your webcam drives a VRM avatar, locally in the browser)",
+    "summary": "Publié le 17 déc. (MIT) : depuis une webcam ou une vidéo, MediaPipe estime le squelette en local, le convertit en rotations humanoïdes et anime un avatar VRM, avec clignements, mâchoire et sourire en option ; export des poses en JSON ou en vidéo WebM.",
+    "summary_en": "Released Dec 17 (MIT): from a webcam or a video, MediaPipe estimates the skeleton locally, turns it into humanoid rotations and drives a VRM avatar, with optional blink, jaw and smile; exports poses as JSON or a WebM video. One camera, one person.",
+    "url": "https://github.com/H0541yomi/PoseLoom",
+    "tags": [
+      "open-source",
+      "mocap",
+      "capture-video",
+      "webcam",
+      "vrm",
+      "web",
+      "local",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « motion capture », dépôts créés depuis le 15 déc.",
+      "label_en": "GitHub search — “motion capture”, repos created since Dec 15",
+      "url": "https://github.com/search?q=motion+capture+created%3A%3E2026-12-15&type=repositories&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-17",
+    "name": "SkinPress Free 1.0.0 (la peau se creuse là où un objet appuie, pendant l'anim)",
+    "name_en": "SkinPress Free 1.0.0 (skin dents where an object presses, during animation)",
+    "summary": "Sorti le 16 déc. : une extension Blender gratuite (GPL-3.0) qui ajoute un modificateur Geometry Nodes : la peau se creuse en direct là où un objet appuie, une sangle ou une main par exemple, et suit ton animation. Bourrelet, rebond et bake : version payante sur Gumroad.",
+    "summary_en": "Released Dec 16: a free Blender extension (GPL-3.0) that adds a Geometry Nodes modifier: skin dents live wherever an object presses into it, such as a strap or a hand, and follows your animation. Bulge, wobble and baking are in the paid version on Gumroad.",
+    "url": "https://github.com/mendbox/skinpress-free",
+    "tags": [
+      "freemium",
+      "open-source",
+      "blender-addon",
+      "deformation",
+      "animation",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « rigging », dépôts créés depuis le 15 déc.",
+      "label_en": "GitHub search — “rigging”, repos created since Dec 15",
+      "url": "https://github.com/search?q=rigging+created%3A%3E2026-12-15&type=repositories&s=updated"
+    }
   }
 ]

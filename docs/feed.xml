@@ -5,8 +5,79 @@
     <link>https://olanlive.github.io/revue-animation/</link>
     <description>Veille animation — logiciels open source, add-ons Blender d’animation, rigging, mocap et capture vidéo, animation 2D (Grease Pencil, OpenToonz, Krita…).</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:51:00 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:51:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-animation/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>LocalMocap 0.1.0 (une vidéo devient une anim Rigify dans Blender, hors ligne)</title>
+      <link>https://olanlive.github.io/revue-animation/#2026-12-17-localmocap-0-1-0-une-video-devient-une-anim-rigify-dans-blender-hors-ligne</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-12-17-localmocap-0-1-0-une-video-devient-une-anim-rigify-dans-blender-hors-ligne</guid>
+      <pubDate>Thu, 17 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Publié le 17 déc. (GPL-3.0) : une seule vidéo d'une personne passe par MediaPipe en local, puis l'add-on importe le mouvement dans Blender, sur un perso bâton ou en clés directement sur les os de déformation d'un rig Rigify. Testé sous Windows et Blender 5.0.1.</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>mocap</category>
+      <category>capture-video</category>
+      <category>rigify</category>
+      <category>local</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Quest Mocap (ton Quest capture mains et corps en direct dans Blender, sous Linux)</title>
+      <link>https://olanlive.github.io/revue-animation/#2026-12-17-quest-mocap-ton-quest-capture-mains-et-corps-en-direct-dans-blender-sous-linux</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-12-17-quest-mocap-ton-quest-capture-mains-et-corps-en-direct-dans-blender-sous-linux</guid>
+      <pubDate>Thu, 17 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Publié le 16 déc. (GPL-3.0) : via WiVRn, un Meta Quest 2, 3 ou Pro envoie en direct à une extension Blender les 26 articulations de chaque main, la tête et, avec le body tracking, le buste et les jambes ; prises enregistrées, cuites en actions et retargetées (MMD compris).</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>mocap</category>
+      <category>vr</category>
+      <category>retargeting</category>
+      <category>mmd</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Rigsmith AutoRig 1.0.0 (rig et skinning humanoïdes en un clic, hors ligne)</title>
+      <link>https://olanlive.github.io/revue-animation/#2026-12-17-rigsmith-autorig-1-0-0-rig-et-skinning-humanoides-en-un-clic-hors-ligne</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-12-17-rigsmith-autorig-1-0-0-rig-et-skinning-humanoides-en-un-clic-hors-ligne</guid>
+      <pubDate>Thu, 17 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Sorti le 17 déc. (GPL-3.0) : une appli Windows, avec Blender 3.6 en coulisse, place les joints d'après la forme du corps, skinne en poids voxel, teste le rig sur 11 anims et retargete Mixamo, BVH ou mannequin Unreal ; joints éditables, export FBX/GLB pour Unity et Unreal.</description>
+      <category>open-source</category>
+      <category>auto-rig</category>
+      <category>rigging</category>
+      <category>skinning</category>
+      <category>retargeting</category>
+      <category>game</category>
+      <category>local</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>PoseLoom (ta webcam anime un avatar VRM, en local dans le navigateur)</title>
+      <link>https://olanlive.github.io/revue-animation/#2026-12-17-poseloom-ta-webcam-anime-un-avatar-vrm-en-local-dans-le-navigateur</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-12-17-poseloom-ta-webcam-anime-un-avatar-vrm-en-local-dans-le-navigateur</guid>
+      <pubDate>Thu, 17 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Publié le 17 déc. (MIT) : depuis une webcam ou une vidéo, MediaPipe estime le squelette en local, le convertit en rotations humanoïdes et anime un avatar VRM, avec clignements, mâchoire et sourire en option ; export des poses en JSON ou en vidéo WebM.</description>
+      <category>open-source</category>
+      <category>mocap</category>
+      <category>capture-video</category>
+      <category>webcam</category>
+      <category>vrm</category>
+      <category>web</category>
+      <category>local</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>SkinPress Free 1.0.0 (la peau se creuse là où un objet appuie, pendant l'anim)</title>
+      <link>https://olanlive.github.io/revue-animation/#2026-12-17-skinpress-free-1-0-0-la-peau-se-creuse-la-ou-un-objet-appuie-pendant-l-anim</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-12-17-skinpress-free-1-0-0-la-peau-se-creuse-la-ou-un-objet-appuie-pendant-l-anim</guid>
+      <pubDate>Thu, 17 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Sorti le 16 déc. : une extension Blender gratuite (GPL-3.0) qui ajoute un modificateur Geometry Nodes : la peau se creuse en direct là où un objet appuie, une sangle ou une main par exemple, et suit ton animation. Bourrelet, rebond et bake : version payante sur Gumroad.</description>
+      <category>freemium</category>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>deformation</category>
+      <category>animation</category>
+      <category>emerging</category>
+    </item>
     <item>
       <title>Shot_Rig 0.67.3 (contrôles d'animateur sur une armature existante)</title>
       <link>https://olanlive.github.io/revue-animation/#2026-12-16-shot-rig-0-67-3-controles-d-animateur-sur-une-armature-existante</link>
@@ -1245,69 +1316,6 @@
       <category>blender</category>
       <category>retargeting</category>
       <category>non-commercial</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Motus Animator 1.0.0</title>
-      <link>https://olanlive.github.io/revue-animation/#2026-11-22-motus-animator-1-0-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-11-22-motus-animator-1-0-0</guid>
-      <pubDate>Sun, 22 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Boîte à outils d'animation de perso pour Blender 5.2+ (GPL-3.0, ex-Nexus Studio) : tu poses en tirant des points d'articulation, tu traces un chemin de marche, tu retargetes Mixamo/Unreal/Reallusion, puis Tween Machine, calques et lip-sync.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>animation</category>
-      <category>retargeting</category>
-      <category>lip-sync</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Motion Doll Studio 0.4.0</title>
-      <link>https://olanlive.github.io/revue-animation/#2026-11-22-motion-doll-studio-0-4-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-11-22-motion-doll-studio-0-4-0</guid>
-      <pubDate>Sun, 22 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Studio de pose et keyframes dans le navigateur (MIT), 100 % local : mannequin avec IK, mocap vidéo « Copy Dance » via MediaPipe (jusqu'à 4 personnes), export BVH/GLB pour Blender, Unity ou Unreal, et pilotage par agent IA via MCP.</description>
-      <category>open-source</category>
-      <category>mocap</category>
-      <category>capture-video</category>
-      <category>web</category>
-      <category>local</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Keyframe Reducer 1.1.1</title>
-      <link>https://olanlive.github.io/revue-animation/#2026-11-22-keyframe-reducer-1-1-1</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-11-22-keyframe-reducer-1-1-1</guid>
-      <pubDate>Sun, 22 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Extension Blender 5.2+ gratuite (GPL-3.0) qui allège les clés d'animation — pratique pour nettoyer de la mocap — en travaillant sur une copie protégée de l'Action, avec réduction stricte limitée aux clés sélectionnées.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>keyframing</category>
-      <category>cleanup</category>
-      <category>mocap</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>MultiLang LipSync pour iClone 8</title>
-      <link>https://olanlive.github.io/revue-animation/#2026-11-22-multilang-lipsync-pour-iclone-8</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-11-22-multilang-lipsync-pour-iclone-8</guid>
-      <pubDate>Sun, 22 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Plugin iClone 8 (code MIT) de lip-sync auto multilingue : AccuLips natif pour l'anglais, packs .iTalk pour chinois/japonais, alignement MMS sur CPU (~2 s pour 10 s) pour les autres langues. Attention : modèle MMS en CC-BY-NC (non commercial).</description>
-      <category>open-source</category>
-      <category>lip-sync</category>
-      <category>visemes</category>
-      <category>non-commercial</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Marionette Workflow Helper 1.4.0</title>
-      <link>https://olanlive.github.io/revue-animation/#2026-11-21-marionette-workflow-helper-1-4-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-11-21-marionette-workflow-helper-1-4-0</guid>
-      <pubDate>Sat, 21 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Add-on Blender 5.2+ libre (GPL-3.0) publié le 20 nov. : il prépare une armature de capture façon Mixamo pour la mocap Marionette, cale les persos Tripo, retouche les prises et les transfère dans le NLA du perso d'origine. L'appli Marionette reste requise.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>mocap</category>
-      <category>retargeting</category>
       <category>emerging</category>
     </item>
   </channel>

@@ -5697,5 +5697,114 @@
       "label_en": "GitHub search — “rigging”, repos created since Dec 15",
       "url": "https://github.com/search?q=rigging+created%3A%3E2026-12-15&type=repositories&s=updated"
     }
+  },
+  {
+    "date": "2026-12-18",
+    "name": "Animo for Blender 1.1.1 (calques d'animation additifs, arcs et tween sliders)",
+    "name_en": "Animo for Blender 1.1.1 (additive animation layers, arc tracker and tween sliders)",
+    "summary": "Portage Blender (v1.1.1, repéré le 18 déc.) de la boîte à outils Maya d'Ehsan Bayat : calques d'anim additifs/override, 16 sliders de tween, suivi d'arcs, pivots temporaires, space switching et miroir. Gratuit même en commercial, mais licence propriétaire non modifiable.",
+    "summary_en": "Blender port (v1.1.1, spotted Dec 18) of Ehsan Bayat's Maya toolkit: additive/override animation layers, 16 tween sliders, arc tracker, temp pivots, space switching and pose mirroring. Free even for commercial work, under a proprietary non-modifiable license.",
+    "url": "https://ehsanbayat.gumroad.com/l/AnimoForBlender",
+    "tags": [
+      "gratuit",
+      "blender-addon",
+      "animation",
+      "keyframing",
+      "rigging"
+    ],
+    "source": {
+      "label": "Mastodon #b3d — @assethoard@mastodon.gamedev.place",
+      "label_en": "Mastodon #b3d — @assethoard@mastodon.gamedev.place",
+      "url": "https://mastodon.gamedev.place/@assethoard/117804403395313300"
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "name": "MotionSmith Mocap 0.0.3 (mocap vidéo IA et Live Link corps/doigts/ARKit dans Blender)",
+    "name_en": "MotionSmith Mocap 0.0.3 (AI video mocap and body/finger/ARKit Live Link in Blender)",
+    "summary": "Publié le 17 déc. (GPL-3.0-or-later) : extension Blender 5.2 LTS autonome (Windows, GPU NVIDIA) avec 6 modèles de mocap vidéo hors ligne, Live Link webcam/IP corps, doigts et 52 shape keys ARKit, foot lock et retargeting Mixamo/Rigify vers des Actions à slots.",
+    "summary_en": "Released Dec 17 (GPL-3.0-or-later): standalone Blender 5.2 LTS extension (Windows, NVIDIA GPU) with 6 offline video mocap models, live webcam/IP body, finger and 52 ARKit shape key streaming, foot lock and Mixamo/Rigify retargeting into slotted Actions.",
+    "url": "https://github.com/webportalim/MotionSmith-Mocap-Blender-Addon",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "mocap",
+      "capture-video",
+      "facial",
+      "retargeting",
+      "rigify",
+      "local",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « mocap », dépôts créés depuis le 16 déc.",
+      "label_en": "GitHub search — “mocap”, repos created since Dec 16",
+      "url": "https://github.com/search?q=mocap+in%3Aname%2Cdescription+created%3A%3E%3D2026-12-16&type=repositories&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "name": "NaturalGaze 0.3.0 (regards et mouvements tête/yeux réalistes cuits dans Blender)",
+    "name_en": "NaturalGaze 0.3.0 (realistic eye and head gaze baked in Blender)",
+    "summary": "Sorti le 18 déc. (MIT) : bibliothèque Python utilisable directement dans Blender (sans dépendance) pour animer et cuire yeux et tête : stabilisation du regard (VOR) pendant un hochement, changements de cible coordonnés, poursuite fluide, saccades et vergence.",
+    "summary_en": "Released Dec 18 (MIT): zero-dependency Python library you can run straight inside Blender to animate and bake eyes and head: VOR gaze stabilization through nods, coordinated gaze shifts, smooth pursuit, catch-up saccades and vergence, plus a JSON CLI.",
+    "url": "https://github.com/AdamPallus/NaturalGaze",
+    "tags": [
+      "open-source",
+      "blender",
+      "facial",
+      "animation",
+      "keyframing",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « blender rig / animation », dépôts créés depuis le 15 déc.",
+      "label_en": "GitHub search — “blender rig / animation”, repos created since Dec 15",
+      "url": "https://github.com/search?q=blender+rig+animation+created%3A%3E%3D2026-12-15&type=repositories&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "name": "FormRig 0.17.1 (studio local de rigging, skinning, facial et retargeting en Rust)",
+    "name_en": "FormRig 0.17.1 (local Rust rigging, skinning, facial and retargeting studio)",
+    "summary": "Mis à jour le 16 déc. en v0.17.1 (Apache-2.0) : studio de rigging autonome (Rust + viewport Three.js, Windows/macOS/Linux et désormais Android 14+) qui génère squelette, skinning, contrôleurs, rig facial et retargeting depuis un maillage, en local et sans compte.",
+    "summary_en": "Updated Dec 16 to v0.17.1 (Apache-2.0): standalone rigging studio (Rust + Three.js viewport, Windows/macOS/Linux and now Android 14+) that builds skeleton, skinning, controls, facial rig and retargeting from any mesh, locally with no account.",
+    "url": "https://github.com/nodemode-dev/formrig",
+    "tags": [
+      "open-source",
+      "auto-rig",
+      "rigging",
+      "skinning",
+      "facial",
+      "retargeting",
+      "local",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub topic — rigging (trié par mise à jour récente)",
+      "label_en": "GitHub topic — rigging (sorted by recently updated)",
+      "url": "https://github.com/topics/rigging?o=desc&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "name": "MMD Auto Rig 1.2.0 (contrôleurs et switch IK/FK auto sur timeline pour rigs MMD)",
+    "name_en": "MMD Auto Rig 1.2.0 (control rig and timeline IK/FK snap for MMD rigs)",
+    "summary": "Publié le 17 déc. (GPL-3.0) : add-on Blender 4.2 à 5.3 (API native uniquement) qui génère une armature de contrôle indépendante sur un perso MMD déjà riggé ; la 1.2.0 ajoute la commutation IK/FK automatique avec pose matching, calcul de pole et transition sur N images.",
+    "summary_en": "Released Dec 17 (GPL-3.0): Blender 4.2–5.3 add-on (built-in API only) that builds a separate control rig over an existing MMD character; v1.2.0 adds one-click timeline IK/FK switching with automatic pose matching, pole calculation and N-frame blending.",
+    "url": "https://github.com/FAnGb114/mmd-auto-rig-blender",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "rigging",
+      "ik-fk",
+      "mmd",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « blender rig », dépôts créés depuis le 16 déc.",
+      "label_en": "GitHub search — “blender rig”, repos created since Dec 16",
+      "url": "https://github.com/search?q=blender+rig+in%3Aname%2Cdescription+created%3A%3E%3D2026-12-16&type=repositories&s=updated"
+    }
   }
 ]

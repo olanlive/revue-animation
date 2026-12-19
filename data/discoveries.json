@@ -5806,5 +5806,117 @@
       "label_en": "GitHub search — “blender rig”, repos created since Dec 16",
       "url": "https://github.com/search?q=blender+rig+in%3Aname%2Cdescription+created%3A%3E%3D2026-12-16&type=repositories&s=updated"
     }
+  },
+  {
+    "date": "2026-12-19",
+    "name": "Blender Cascadeur Window Link 2.5.3 (onglet Cascadeur intégré et aperçu de pose en direct)",
+    "name_en": "Blender Cascadeur Window Link 2.5.3 (docked Cascadeur tab and live pose preview)",
+    "summary": "Mis à jour le 19 déc. (GPL-3.0, Windows) : ajoute un onglet Cascadeur dans Blender et Bforartists pour ancrer l'éditeur, échanger les animations FBX, prévisualiser les poses en Live Sync et rapatrier la prise en action Blender d'un clic.",
+    "summary_en": "Updated Dec 19 (GPL-3.0, Windows): adds a docked Cascadeur workspace tab in Blender and Bforartists with FBX animation exchange, Live Sync pose preview and one-click Pull to save takes as Blender actions.",
+    "url": "https://github.com/Axleonex/Blender-Cascadeur-Window-Link",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "cascadeur",
+      "posing",
+      "fbx",
+      "live",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « blender pose », dépôts créés depuis le 15 déc.",
+      "label_en": "GitHub search — “blender pose”, repos created since Dec 15",
+      "url": "https://github.com/search?q=blender+pose+in%3Aname%2Cdescription+created%3A%3E%3D2026-12-15&type=repositories&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "name": "FootWork Walk Path 2.0.0 (marche sans glissement sur courbe 3D et terrain pour Rigify, en Rust)",
+    "name_en": "FootWork Walk Path 2.0.0 (zero-slide 3D path and terrain walk solver for Rigify in Rust)",
+    "summary": "Sorti le 17 déc. (GPL-3.0) : extension Blender 5.0–5.3 accélérée en Rust qui anime bipèdes, Rigify Human et créatures le long de courbes, pentes et escaliers sans glissement de pied, avec curseurs biomécaniques temps réel (<10 ms).",
+    "summary_en": "Released Dec 17 (GPL-3.0): Rust-accelerated Blender 5.0–5.3 extension that animates Rigify Human, bipeds and creatures along 3D curves, slopes and stairs with zero foot sliding and real-time biomechanics sliders (<10 ms).",
+    "url": "https://github.com/Dinesh0N/footwork-walk",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "rigify",
+      "animation",
+      "procedural",
+      "rust",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « blender rigify », dépôts mis à jour depuis le 17 déc.",
+      "label_en": "GitHub search — “blender rigify”, repos pushed since Dec 17",
+      "url": "https://github.com/search?q=blender+rigify+in%3Aname%2Cdescription+pushed%3A%3E%3D2026-12-17&type=repositories&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "name": "BlenderGameRig 1.8.3 (fork de Rigify pour le temps réel et le jeu)",
+    "name_en": "BlenderGameRig 1.8.3 (Rigify fork built for game and real-time rigs)",
+    "summary": "Sorti le 19 déc. (GPL-3.0) : fork de Rigify conçu pour le jeu (hiérarchie d'os propre, multi-face rig, mix anim/physique). La 1.8.3 affiche la progression de génération dans la barre d'état et corrige le rig générique avec switch physique.",
+    "summary_en": "Released Dec 19 (GPL-3.0): Rigify fork tailored for game development (clean hierarchy, multi-face rig, animation/physics blending). v1.8.3 adds rig generation progress in Blender's status bar and fixes generic rigs with physics switch.",
+    "url": "https://github.com/SAM-tak/BlenderGameRig",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "rigging",
+      "rigify",
+      "game"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « blender rig », dépôts mis à jour depuis le 17 déc.",
+      "label_en": "GitHub search — “blender rig”, repos pushed since Dec 17",
+      "url": "https://github.com/search?q=blender+rig+in%3Aname%2Cdescription+pushed%3A%3E%3D2026-12-17&type=repositories&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "name": "TriaxisArmory 1.1.1 (armes et accessoires UE5/Unity vers Blender prêts à animer)",
+    "name_en": "TriaxisArmory 1.1.1 (send UE5/Unity weapons and attachments to Blender ready to animate)",
+    "summary": "Sorti le 17 déc. (GPL-3.0) : envoie armes et accessoires d'Unreal Engine 5 ou Unity vers Blender avec Assign Rig (Auto-Rig Pro, Rigify, Mixamo, UE Mannequin) et changement de main à n'importe quelle image sans saut d'objet.",
+    "summary_en": "Released Dec 17 (GPL-3.0): sends weapons and attachments from Unreal Engine 5 or Unity to Blender with Assign Rig (Auto-Rig Pro, Rigify, Mixamo, UE Mannequin) and mid-animation hand switching without weapon popping.",
+    "url": "https://github.com/DiamondEraGames/TriaxisArmory",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "animation",
+      "rigging",
+      "rigify",
+      "unreal",
+      "unity",
+      "game",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « blender rigify », dépôts mis à jour depuis le 17 déc.",
+      "label_en": "GitHub search — “blender rigify”, repos pushed since Dec 17",
+      "url": "https://github.com/search?q=blender+rigify+in%3Aname%2Cdescription+pushed%3A%3E%3D2026-12-17&type=repositories&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "name": "T-rex Mocap (mocap webcam en direct sur un T-rex dans Blender via Core ML)",
+    "name_en": "T-rex Mocap (live webcam mocap driving a rigged T-rex in Blender via Core ML)",
+    "summary": "Publié le 18 déc. (MIT, macOS Apple Silicon) : 3 réseaux PyTorch/Core ML suivent 133 points corps/mains/visage par webcam (~35 ms/image) et envoient les angles articulaires à un add-on Blender qui pilote un T-rex riggé en temps réel.",
+    "summary_en": "Published Dec 18 (MIT, Apple Silicon macOS): three PyTorch/Core ML networks track 133 body/hand/face keypoints from a webcam (~35 ms/frame) and stream joint angles to a Blender add-on driving a rigged T-rex in real time.",
+    "url": "https://github.com/JHONNYB01/trex-mocap",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "mocap",
+      "webcam",
+      "retargeting",
+      "creature",
+      "macos",
+      "local",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — « blender mocap », dépôts mis à jour depuis le 17 déc.",
+      "label_en": "GitHub search — “blender mocap”, repos pushed since Dec 17",
+      "url": "https://github.com/search?q=blender+mocap+in%3Aname%2Cdescription+pushed%3A%3E%3D2026-12-17&type=repositories&s=updated"
+    }
   }
 ]

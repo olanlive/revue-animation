@@ -5,8 +5,80 @@
     <link>https://olanlive.github.io/revue-animation/</link>
     <description>Veille animation — logiciels open source, add-ons Blender d’animation, rigging, mocap et capture vidéo, animation 2D (Grease Pencil, OpenToonz, Krita…).</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:51:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:51:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-animation/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Blender Cascadeur Window Link 2.5.3 (onglet Cascadeur intégré et aperçu de pose en direct)</title>
+      <link>https://olanlive.github.io/revue-animation/#2026-12-19-blender-cascadeur-window-link-2-5-3-onglet-cascadeur-integre-et-apercu-de-pose-en-direct</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-12-19-blender-cascadeur-window-link-2-5-3-onglet-cascadeur-integre-et-apercu-de-pose-en-direct</guid>
+      <pubDate>Sat, 19 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Mis à jour le 19 déc. (GPL-3.0, Windows) : ajoute un onglet Cascadeur dans Blender et Bforartists pour ancrer l'éditeur, échanger les animations FBX, prévisualiser les poses en Live Sync et rapatrier la prise en action Blender d'un clic.</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>cascadeur</category>
+      <category>posing</category>
+      <category>fbx</category>
+      <category>live</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>FootWork Walk Path 2.0.0 (marche sans glissement sur courbe 3D et terrain pour Rigify, en Rust)</title>
+      <link>https://olanlive.github.io/revue-animation/#2026-12-19-footwork-walk-path-2-0-0-marche-sans-glissement-sur-courbe-3d-et-terrain-pour-rigify-en-rust</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-12-19-footwork-walk-path-2-0-0-marche-sans-glissement-sur-courbe-3d-et-terrain-pour-rigify-en-rust</guid>
+      <pubDate>Sat, 19 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Sorti le 17 déc. (GPL-3.0) : extension Blender 5.0–5.3 accélérée en Rust qui anime bipèdes, Rigify Human et créatures le long de courbes, pentes et escaliers sans glissement de pied, avec curseurs biomécaniques temps réel (&lt;10 ms).</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>rigify</category>
+      <category>animation</category>
+      <category>procedural</category>
+      <category>rust</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>BlenderGameRig 1.8.3 (fork de Rigify pour le temps réel et le jeu)</title>
+      <link>https://olanlive.github.io/revue-animation/#2026-12-19-blendergamerig-1-8-3-fork-de-rigify-pour-le-temps-reel-et-le-jeu</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-12-19-blendergamerig-1-8-3-fork-de-rigify-pour-le-temps-reel-et-le-jeu</guid>
+      <pubDate>Sat, 19 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Sorti le 19 déc. (GPL-3.0) : fork de Rigify conçu pour le jeu (hiérarchie d'os propre, multi-face rig, mix anim/physique). La 1.8.3 affiche la progression de génération dans la barre d'état et corrige le rig générique avec switch physique.</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>rigging</category>
+      <category>rigify</category>
+      <category>game</category>
+    </item>
+    <item>
+      <title>TriaxisArmory 1.1.1 (armes et accessoires UE5/Unity vers Blender prêts à animer)</title>
+      <link>https://olanlive.github.io/revue-animation/#2026-12-19-triaxisarmory-1-1-1-armes-et-accessoires-ue5-unity-vers-blender-prets-a-animer</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-12-19-triaxisarmory-1-1-1-armes-et-accessoires-ue5-unity-vers-blender-prets-a-animer</guid>
+      <pubDate>Sat, 19 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Sorti le 17 déc. (GPL-3.0) : envoie armes et accessoires d'Unreal Engine 5 ou Unity vers Blender avec Assign Rig (Auto-Rig Pro, Rigify, Mixamo, UE Mannequin) et changement de main à n'importe quelle image sans saut d'objet.</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>animation</category>
+      <category>rigging</category>
+      <category>rigify</category>
+      <category>unreal</category>
+      <category>unity</category>
+      <category>game</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>T-rex Mocap (mocap webcam en direct sur un T-rex dans Blender via Core ML)</title>
+      <link>https://olanlive.github.io/revue-animation/#2026-12-19-t-rex-mocap-mocap-webcam-en-direct-sur-un-t-rex-dans-blender-via-core-ml</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-12-19-t-rex-mocap-mocap-webcam-en-direct-sur-un-t-rex-dans-blender-via-core-ml</guid>
+      <pubDate>Sat, 19 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Publié le 18 déc. (MIT, macOS Apple Silicon) : 3 réseaux PyTorch/Core ML suivent 133 points corps/mains/visage par webcam (~35 ms/image) et envoient les angles articulaires à un add-on Blender qui pilote un T-rex riggé en temps réel.</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>mocap</category>
+      <category>webcam</category>
+      <category>retargeting</category>
+      <category>creature</category>
+      <category>macos</category>
+      <category>local</category>
+      <category>emerging</category>
+    </item>
     <item>
       <title>Animo for Blender 1.1.1 (calques d'animation additifs, arcs et tween sliders)</title>
       <link>https://olanlive.github.io/revue-animation/#2026-12-18-animo-for-blender-1-1-1-calques-d-animation-additifs-arcs-et-tween-sliders</link>
@@ -1255,72 +1327,6 @@
       <category>facial</category>
       <category>2d</category>
       <category>keyframing</category>
-    </item>
-    <item>
-      <title>MetaHuman for Blender 1.0.0</title>
-      <link>https://olanlive.github.io/revue-animation/#2026-11-26-metahuman-for-blender-1-0-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-11-26-metahuman-for-blender-1-0-0</guid>
-      <pubDate>Thu, 26 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Sorti le 25 nov. : add-on GPL-3.0 (non officiel) qui monte tes MetaHumans dans Blender avec rigs visage et corps en direct (RigLogic réécrit en Python), éditeurs d'expressions et de poses correctives, puis renvoie DNA, FBX et anim faciale vers UE5. Persos sous licence Epic.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>rigging</category>
-      <category>facial</category>
-      <category>metahuman</category>
-      <category>shape-keys</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>lipsync-2d (visèmes multilingues, ONNX)</title>
-      <link>https://olanlive.github.io/revue-animation/#2026-11-26-lipsync-2d-visemes-multilingues-onnx</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-11-26-lipsync-2d-visemes-multilingues-onnx</guid>
-      <pubDate>Thu, 26 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Publié le 24 nov. : modèle ONNX de 6,5 Mo qui prédit les formes de bouche en 7 langues (dont français et japonais), en direct dans le navigateur, avec CLI compatible Rhubarb et exports Live2D, Godot et Blender. Code et poids Apache-2.0.</description>
-      <category>open-source</category>
-      <category>lip-sync</category>
-      <category>visemes</category>
-      <category>ia</category>
-      <category>web</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>FlowHMR2Warudo (mocap vidéo temps réel vers Warudo)</title>
-      <link>https://olanlive.github.io/revue-animation/#2026-11-26-flowhmr2warudo-mocap-video-temps-reel-vers-warudo</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-11-26-flowhmr2warudo-mocap-video-temps-reel-vers-warudo</guid>
-      <pubDate>Thu, 26 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Publié le 25 nov. : mocap temps réel en local sous Windows (GPU NVIDIA) à partir d'une webcam, DroidCam ou vidéo, basée sur FlowHMR, avec sortie VMC vers Warudo. Code AGPL-3.0 ; modèles tiers (SAM 3D Body, DINOv3) sous leurs propres licences Meta.</description>
-      <category>open-source</category>
-      <category>mocap</category>
-      <category>capture-video</category>
-      <category>local</category>
-      <category>vtuber</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>FlexForge 1.1.0 (muscles pilotés par la pose)</title>
-      <link>https://olanlive.github.io/revue-animation/#2026-11-26-flexforge-1-1-0-muscles-pilotes-par-la-pose</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-11-26-flexforge-1-1-0-muscles-pilotes-par-la-pose</guid>
-      <pubDate>Thu, 26 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Sortie le 23 nov. (alpha) : extension GPL-3.0 qui ajoute à ton rig des muscles avec os d'aide et skinning auto, qui se gonflent selon la pose, avec réglage du gonflement par shape key, rebond secondaire baké et export glTF/FBX pour Godot et Unity.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>rigging</category>
-      <category>muscles</category>
-      <category>shape-keys</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>GaitKeeper 0.9.0</title>
-      <link>https://olanlive.github.io/revue-animation/#2026-11-25-gaitkeeper-0-9-0</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/#2026-11-25-gaitkeeper-0-9-0</guid>
-      <pubDate>Wed, 25 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Sorti le 25 nov. (bêta) : add-on Blender qui passe tes clips au crible (pieds qui glissent, genoux à l'envers, pops, boucles qui accrochent, attaques sans anticipation) avec un verdict PASS/WARN/FAIL, et peut corriger une copie du clip.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>animation</category>
-      <category>cleanup</category>
-      <category>game</category>
-      <category>emerging</category>
     </item>
   </channel>
 </rss>

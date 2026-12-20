@@ -5,8 +5,59 @@
     <link>https://olanlive.github.io/revue-animation/en/</link>
     <description>Animation watch — open source software, Blender animation add-ons, rigging, mocap and video capture, 2D animation (Grease Pencil, OpenToonz, Krita…).</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 09:51:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 09:51:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-animation/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pepe-School-Land Video to Grease Pencil 0.5.15 beta (convert 2D video into editable Grease Pencil strokes)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-20-pepe-school-land-video-to-grease-pencil-0-5-15-beta-video-2d-convertie-en-traits-grease-pencil-editables</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-20-pepe-school-land-video-to-grease-pencil-0-5-15-beta-video-2d-convertie-en-traits-grease-pencil-editables</guid>
+      <pubDate>Sun, 20 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Released Dec 20 (GPL-3.0, Blender 4.5–5.3, tested on Windows): Pepe-School-Land add-on that turns 2D video, image sequences or stills into editable Grease Pencil strokes and fills you can sculpt and recolor right in 3D.</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>grease-pencil</category>
+      <category>2d</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>MocapDial Retarget 1.1.0 (one-click BVH/FBX retargeting onto Rigify, Human or custom bone maps)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-20-mocapdial-retarget-1-1-0-retargeting-bvh-fbx-en-un-clic-vers-rigify-human-ou-mapping-perso</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-20-mocapdial-retarget-1-1-0-retargeting-bvh-fbx-en-un-clic-vers-rigify-human-ou-mapping-perso</guid>
+      <pubDate>Sun, 20 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Published Dec 19 (GPL-3.0, Blender 4.2+ / 5.2 LTS): free add-on that retargets and bakes BVH/FBX motion from MocapDial, Mixamo or custom skeletons onto Rigify, Human or manual bone maps in one click, leaving no constraints behind.</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>retargeting</category>
+      <category>mocap</category>
+      <category>rigify</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>camera-flux (single-camera video to SOMA BVH/FBX skeleton, camera and actor matte locally)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-20-camera-flux-video-monocamera-vers-squelette-soma-bvh-fbx-camera-et-masque-en-local</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-20-camera-flux-video-monocamera-vers-squelette-soma-bvh-fbx-camera-et-masque-en-local</guid>
+      <pubDate>Sun, 20 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Published Dec 19 (Apache-2.0 code; GEM-X/SAM weights under NVIDIA/Meta licenses): local PC tool that turns a single-camera video into a 77-joint SOMA skeleton (BVH and FBX with static camera via Blender 4.5+) plus a per-frame actor matte.</description>
+      <category>open-source</category>
+      <category>mocap</category>
+      <category>capture-video</category>
+      <category>blender</category>
+      <category>local</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>three.ws Video to Motion (BlazePose video mocap to GLB/BVH, seamless loops and retargeting, CLI + MCP)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-20-three-ws-video-to-motion-mocap-video-blazepose-vers-glb-bvh-boucles-et-retargeting-cli-mcp</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-20-three-ws-video-to-motion-mocap-video-blazepose-vers-glb-bvh-boucles-et-retargeting-cli-mcp</guid>
+      <pubDate>Sun, 20 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Published Dec 19 (Apache-2.0, Python): markerless video mocap via BlazePose GHUM 3D outputting GLB/BVH, seamless loops and retargeting onto any humanoid GLB/VRM (Rigify, Mixamo, UE), usable via local CLI or a free hosted remote MCP server.</description>
+      <category>open-source</category>
+      <category>mocap</category>
+      <category>capture-video</category>
+      <category>retargeting</category>
+      <category>mcp</category>
+      <category>emerging</category>
+    </item>
     <item>
       <title>Blender Cascadeur Window Link 2.5.3 (docked Cascadeur tab and live pose preview)</title>
       <link>https://olanlive.github.io/revue-animation/en/#2026-12-19-blender-cascadeur-window-link-2-5-3-onglet-cascadeur-integre-et-apercu-de-pose-en-direct</link>
@@ -1278,55 +1329,6 @@
       <category>rigging</category>
       <category>skinning</category>
       <category>emerging</category>
-    </item>
-    <item>
-      <title>Cascadeur 2026.3 (MetaHuman facial, IK Chains)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-27-cascadeur-2026-3-facial-metahuman-ik-chains</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-27-cascadeur-2026-3-facial-metahuman-ik-chains</guid>
-      <pubDate>Fri, 27 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Released Nov 26: Cascadeur (freemium, limited free tier) adds alpha MetaHuman facial animation with body + face Unreal Live Link, IK Chains for tentacles, tails and spider legs, automatic mocap cleanup and Override animation layers.</description>
-      <category>freemium</category>
-      <category>animation</category>
-      <category>facial</category>
-      <category>metahuman</category>
-      <category>creature</category>
-      <category>cleanup</category>
-    </item>
-    <item>
-      <title>RGB MoCap Connect 0.5.1 (Unreal Live Link)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-27-rgb-mocap-connect-0-5-1-live-link-unreal</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-27-rgb-mocap-connect-0-5-1-live-link-unreal</guid>
-      <pubDate>Fri, 27 Nov 2026 09:51:00 +0100</pubDate>
-      <description>First seen Oct 28, RGB MoCap (MIT) has streamed video-captured bones to Unreal 5.6 to 5.8 through Live Link since Nov 24, following playback and scrubbing; 0.5.1 (Nov 27) fixes clavicles and A-pose, with ready-made Win64 bundles.</description>
-      <category>open-source</category>
-      <category>mocap</category>
-      <category>capture-video</category>
-      <category>unreal</category>
-      <category>local</category>
-    </item>
-    <item>
-      <title>AZKimodo 2.5 (text-to-motion in Maya)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-27-azkimodo-2-5-texte-mouvement-dans-maya</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-27-azkimodo-2-5-texte-mouvement-dans-maya</guid>
-      <pubDate>Fri, 27 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Version 2.5 from Nov 26 (MIT): a Windows installer for NVIDIA's Kimodo text-to-motion model running locally via kimodo.cpp, plus a Maya tool that generates from text or your key poses and bakes onto an Advanced Skeleton rig. Model weights under their own license.</description>
-      <category>open-source</category>
-      <category>ia</category>
-      <category>maya</category>
-      <category>local</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Blender Face Picker (2D faces without a rig)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-27-blender-face-picker-visages-2d-sans-rig</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-27-blender-face-picker-visages-2d-sans-rig</guid>
-      <pubDate>Fri, 27 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Released around Nov 21 by SouthernShotty, free (GPL code): animate a drawn face by clicking thumbnails from PNG sequences, with auto keys and markers, separate eyes and mouth in advanced mode. Blender 5.3; optional 300+ face pack for $15.</description>
-      <category>gratuit</category>
-      <category>blender-addon</category>
-      <category>facial</category>
-      <category>2d</category>
-      <category>keyframing</category>
     </item>
   </channel>
 </rss>

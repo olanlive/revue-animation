@@ -5918,5 +5918,88 @@
       "label_en": "GitHub search — “blender mocap”, repos pushed since Dec 17",
       "url": "https://github.com/search?q=blender+mocap+in%3Aname%2Cdescription+pushed%3A%3E%3D2026-12-17&type=repositories&s=updated"
     }
+  },
+  {
+    "date": "2026-12-20",
+    "name": "Pepe-School-Land Video to Grease Pencil 0.5.15 beta (vidéo 2D convertie en traits Grease Pencil éditables)",
+    "name_en": "Pepe-School-Land Video to Grease Pencil 0.5.15 beta (convert 2D video into editable Grease Pencil strokes)",
+    "summary": "Sorti le 20 déc. (GPL-3.0, Blender 4.5–5.3, testé sous Windows) : add-on de Pepe-School-Land qui convertit une vidéo, une séquence d'images ou une image 2D en traits et aplats Grease Pencil éditables, sculptables et recolorables directement en 3D.",
+    "summary_en": "Released Dec 20 (GPL-3.0, Blender 4.5–5.3, tested on Windows): Pepe-School-Land add-on that turns 2D video, image sequences or stills into editable Grease Pencil strokes and fills you can sculpt and recolor right in 3D.",
+    "url": "https://github.com/PepeSchoolLand/video-to-grease-pencil",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "grease-pencil",
+      "2d",
+      "emerging"
+    ],
+    "source": {
+      "label": "Recherche GitHub — topic animation + « blender », dépôts mis à jour depuis le 18 déc.",
+      "label_en": "GitHub search — animation topic + “blender”, repos updated since Dec 18",
+      "url": "https://github.com/search?q=blender+topic%3Aanimation+pushed%3A%3E%3D2026-12-18&type=repositories&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "name": "MocapDial Retarget 1.1.0 (retargeting BVH/FBX en un clic vers Rigify, Human ou mapping perso)",
+    "name_en": "MocapDial Retarget 1.1.0 (one-click BVH/FBX retargeting onto Rigify, Human or custom bone maps)",
+    "summary": "Publié le 19 déc. (GPL-3.0, Blender 4.2+ / 5.2 LTS) : add-on gratuit qui retargette et bake en un clic les animations BVH/FBX (MocapDial, Mixamo ou squelettes perso) vers Rigify, Human ou un mapping manuel, sans contrainte résiduelle.",
+    "summary_en": "Published Dec 19 (GPL-3.0, Blender 4.2+ / 5.2 LTS): free add-on that retargets and bakes BVH/FBX motion from MocapDial, Mixamo or custom skeletons onto Rigify, Human or manual bone maps in one click, leaving no constraints behind.",
+    "url": "https://github.com/arterorx/mocapdial-retarget",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "retargeting",
+      "mocap",
+      "rigify",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — topic motion-capture, trié par mise à jour",
+      "label_en": "GitHub — motion-capture topic, sorted by recently updated",
+      "url": "https://github.com/topics/motion-capture?o=desc&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "name": "camera-flux (vidéo monocaméra vers squelette SOMA BVH/FBX, caméra et masque en local)",
+    "name_en": "camera-flux (single-camera video to SOMA BVH/FBX skeleton, camera and actor matte locally)",
+    "summary": "Publié le 19 déc. (code Apache-2.0, poids GEM-X/SAM sous licences NVIDIA/Meta) : outil local qui transforme une vidéo monocaméra en squelette SOMA 77 joints (BVH et FBX avec caméra via Blender 4.5+) et en masque d'acteur par image.",
+    "summary_en": "Published Dec 19 (Apache-2.0 code; GEM-X/SAM weights under NVIDIA/Meta licenses): local PC tool that turns a single-camera video into a 77-joint SOMA skeleton (BVH and FBX with static camera via Blender 4.5+) plus a per-frame actor matte.",
+    "url": "https://github.com/toowasmir/camera-flux",
+    "tags": [
+      "open-source",
+      "mocap",
+      "capture-video",
+      "blender",
+      "local",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — topic motion-capture, trié par mise à jour",
+      "label_en": "GitHub — motion-capture topic, sorted by recently updated",
+      "url": "https://github.com/topics/motion-capture?o=desc&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "name": "three.ws Video to Motion (mocap vidéo BlazePose vers GLB/BVH, boucles et retargeting, CLI + MCP)",
+    "name_en": "three.ws Video to Motion (BlazePose video mocap to GLB/BVH, seamless loops and retargeting, CLI + MCP)",
+    "summary": "Publié le 19 déc. (Apache-2.0, Python) : mocap vidéo sans marqueurs via BlazePose GHUM 3D avec export GLB/BVH, boucles propres et retargeting vers tout humanoïde GLB/VRM (Rigify, Mixamo, UE), utilisable en CLI local ou en serveur MCP distant gratuit.",
+    "summary_en": "Published Dec 19 (Apache-2.0, Python): markerless video mocap via BlazePose GHUM 3D outputting GLB/BVH, seamless loops and retargeting onto any humanoid GLB/VRM (Rigify, Mixamo, UE), usable via local CLI or a free hosted remote MCP server.",
+    "url": "https://github.com/nirholas/three-ws-video-to-motion",
+    "tags": [
+      "open-source",
+      "mocap",
+      "capture-video",
+      "retargeting",
+      "mcp",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — topic motion-capture, trié par mise à jour",
+      "label_en": "GitHub — motion-capture topic, sorted by recently updated",
+      "url": "https://github.com/topics/motion-capture?o=desc&s=updated"
+    }
   }
 ]

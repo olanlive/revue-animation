@@ -6001,5 +6001,94 @@
       "label_en": "GitHub — motion-capture topic, sorted by recently updated",
       "url": "https://github.com/topics/motion-capture?o=desc&s=updated"
     }
+  },
+  {
+    "date": "2026-12-21",
+    "name": "Kimodo Qwen3-0.6B Text Encoder (NVIDIA Kimodo texte → anim sous 1 Go de VRAM, retarget GLB)",
+    "name_en": "Kimodo Qwen3-0.6B Text Encoder (NVIDIA Kimodo text-to-motion under 1 GB VRAM, GLB retargeting)",
+    "summary": "Publié le 18 déc. (Apache-2.0 annoncé dans le README, pas de fichier LICENSE à la racine) : adaptateur de 67 Mo qui remplace Llama-3-8B par Qwen3-0.6B dans Kimodo-SOMA-RP-v1.2, passe de 17,2 à 2,43 Go de VRAM (moins d'1 Go en q4) et retargete sur ton perso GLB.",
+    "summary_en": "Published Dec 18 (Apache-2.0 stated in README, no root LICENSE file): 67 MB adapter swapping Llama-3-8B for Qwen3-0.6B in Kimodo-SOMA-RP-v1.2, cutting VRAM from 17.2 GB to 2.43 GB (under 1 GB in q4) and retargeting generated motion onto your rigged GLB character.",
+    "url": "https://github.com/ubaada/kimodo-qwen-adapter",
+    "tags": [
+      "open-source",
+      "ia",
+      "text-to-motion",
+      "retargeting",
+      "local",
+      "emerging"
+    ],
+    "source": {
+      "label": "X — @Stefan_3D_AI",
+      "label_en": "X — @Stefan_3D_AI",
+      "url": "https://x.com/Stefan_3D_AI/status/2134698401338098055"
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "name": "Handcraft (64 animations de mains à 60 fps en calque doigts, prêtes pour Blender 5.2 et glTF)",
+    "name_en": "Handcraft (64 hand animations at 60 fps as a finger layer, ready for Blender 5.2 and glTF)",
+    "summary": "Publié le 17 déc. (MIT) : bibliothèque de 64 animations de mains gauche/droite à 60 fps générées par code (sans mocap), avec calque doigts séparé à poser sur ton IK de bras, fichiers Blender 5.2, glTF et Unreal 5.9, plus aperçu 3D et export GLB dans le navigateur.",
+    "summary_en": "Published Dec 17 (MIT): library of 64 procedural left/right hand animations at 60 fps (no mocap), with a separate finger layer that drops onto your character's arm IK, ready-to-use Blender 5.2, glTF and Unreal 5.9 libraries, plus browser 3D preview and GLB export.",
+    "url": "https://github.com/kevintngo/handcraft",
+    "tags": [
+      "open-source",
+      "blender",
+      "animation",
+      "hands",
+      "procedural",
+      "gltf",
+      "unreal",
+      "emerging"
+    ],
+    "source": {
+      "label": "X — @Retik_S",
+      "label_en": "X — @Retik_S",
+      "url": "https://x.com/Retik_S/status/2134888659950416035"
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "name": "Clayvoyant 0.4.1 (pipeline Blender open source de stop-motion pâte à modeler depuis du YAML)",
+    "name_en": "Clayvoyant 0.4.1 (open-source Blender pipeline for procedural SDF clay stop-motion from YAML)",
+    "summary": "Version 0.4.1 du 19 déc. (MIT, Python + Blender) : transforme un scénario YAML en film stop-motion en pâte à modeler SDF 100 % local, en sculptant les personnages, montant le décor, animant, éclairant et doublant les voix sans modèle vidéo IA ni clé API.",
+    "summary_en": "v0.4.1 released Dec 19 (MIT, Python + Blender): turns a plain YAML screenplay into a voiced, subtitled procedural SDF clay stop-motion film entirely locally — sculpting the cast, building the set, lighting, animating and rendering with no video AI or API key.",
+    "url": "https://github.com/xIBBAx/clayvoyant",
+    "tags": [
+      "open-source",
+      "blender",
+      "stop-motion",
+      "animation",
+      "procedural",
+      "local",
+      "emerging"
+    ],
+    "source": {
+      "label": "Mastodon #b3d — @blendernation@mastodon.online",
+      "label_en": "Mastodon #b3d — @blendernation@mastodon.online",
+      "url": "https://mastodon.online/@blendernation/117823242364841860"
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "name": "Ruyi Motion Engine 2.0.0 (moteur local d'animation 3D et Kimodo pour Blender/UE/Godot via MCP)",
+    "name_en": "Ruyi Motion Engine 2.0.0 (local 3D character animation and Kimodo engine for Blender/UE/Godot via MCP)",
+    "summary": "Version 2.0.0 du 20 déc. (BSL 1.1, source-available à restriction commerciale, Windows) : moteur local pilotable par MCP qui interpole des poses clés, lance Kimodo, importe FBX/Actions Blender/NLA/BVH vers SOMA 77, contrôle le glissement de pieds et gère une vidéo réf.",
+    "summary_en": "v2.0.0 released Dec 20 (BSL 1.1, source-available with commercial restrictions, Windows): local MCP-driven engine that fills in key poses, runs Kimodo locally, imports FBX/Blender Actions & NLA/BVH to SOMA 77, checks foot-sliding and accepts a local video reference.",
+    "url": "https://github.com/wangzhe04/ruyi-motion",
+    "tags": [
+      "gratuit",
+      "ia",
+      "animation",
+      "retargeting",
+      "blender",
+      "mcp",
+      "local",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — topic motion-capture, trié par mise à jour",
+      "label_en": "GitHub — motion-capture topic, sorted by recently updated",
+      "url": "https://github.com/topics/motion-capture?o=desc&s=updated"
+    }
   }
 ]

@@ -5,8 +5,65 @@
     <link>https://olanlive.github.io/revue-animation/en/</link>
     <description>Animation watch — open source software, Blender animation add-ons, rigging, mocap and video capture, 2D animation (Grease Pencil, OpenToonz, Krita…).</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 09:51:00 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:51:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-animation/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Kimodo Qwen3-0.6B Text Encoder (NVIDIA Kimodo text-to-motion under 1 GB VRAM, GLB retargeting)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-21-kimodo-qwen3-0-6b-text-encoder-nvidia-kimodo-texte-anim-sous-1-go-de-vram-retarget-glb</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-21-kimodo-qwen3-0-6b-text-encoder-nvidia-kimodo-texte-anim-sous-1-go-de-vram-retarget-glb</guid>
+      <pubDate>Mon, 21 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Published Dec 18 (Apache-2.0 stated in README, no root LICENSE file): 67 MB adapter swapping Llama-3-8B for Qwen3-0.6B in Kimodo-SOMA-RP-v1.2, cutting VRAM from 17.2 GB to 2.43 GB (under 1 GB in q4) and retargeting generated motion onto your rigged GLB character.</description>
+      <category>open-source</category>
+      <category>ia</category>
+      <category>text-to-motion</category>
+      <category>retargeting</category>
+      <category>local</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Handcraft (64 hand animations at 60 fps as a finger layer, ready for Blender 5.2 and glTF)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-21-handcraft-64-animations-de-mains-a-60-fps-en-calque-doigts-pretes-pour-blender-5-2-et-gltf</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-21-handcraft-64-animations-de-mains-a-60-fps-en-calque-doigts-pretes-pour-blender-5-2-et-gltf</guid>
+      <pubDate>Mon, 21 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Published Dec 17 (MIT): library of 64 procedural left/right hand animations at 60 fps (no mocap), with a separate finger layer that drops onto your character's arm IK, ready-to-use Blender 5.2, glTF and Unreal 5.9 libraries, plus browser 3D preview and GLB export.</description>
+      <category>open-source</category>
+      <category>blender</category>
+      <category>animation</category>
+      <category>hands</category>
+      <category>procedural</category>
+      <category>gltf</category>
+      <category>unreal</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Clayvoyant 0.4.1 (open-source Blender pipeline for procedural SDF clay stop-motion from YAML)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-21-clayvoyant-0-4-1-pipeline-blender-open-source-de-stop-motion-pate-a-modeler-depuis-du-yaml</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-21-clayvoyant-0-4-1-pipeline-blender-open-source-de-stop-motion-pate-a-modeler-depuis-du-yaml</guid>
+      <pubDate>Mon, 21 Dec 2026 09:51:00 +0100</pubDate>
+      <description>v0.4.1 released Dec 19 (MIT, Python + Blender): turns a plain YAML screenplay into a voiced, subtitled procedural SDF clay stop-motion film entirely locally — sculpting the cast, building the set, lighting, animating and rendering with no video AI or API key.</description>
+      <category>open-source</category>
+      <category>blender</category>
+      <category>stop-motion</category>
+      <category>animation</category>
+      <category>procedural</category>
+      <category>local</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>Ruyi Motion Engine 2.0.0 (local 3D character animation and Kimodo engine for Blender/UE/Godot via MCP)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-21-ruyi-motion-engine-2-0-0-moteur-local-d-animation-3d-et-kimodo-pour-blender-ue-godot-via-mcp</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-21-ruyi-motion-engine-2-0-0-moteur-local-d-animation-3d-et-kimodo-pour-blender-ue-godot-via-mcp</guid>
+      <pubDate>Mon, 21 Dec 2026 09:51:00 +0100</pubDate>
+      <description>v2.0.0 released Dec 20 (BSL 1.1, source-available with commercial restrictions, Windows): local MCP-driven engine that fills in key poses, runs Kimodo locally, imports FBX/Blender Actions &amp; NLA/BVH to SOMA 77, checks foot-sliding and accepts a local video reference.</description>
+      <category>gratuit</category>
+      <category>ia</category>
+      <category>animation</category>
+      <category>retargeting</category>
+      <category>blender</category>
+      <category>mcp</category>
+      <category>local</category>
+      <category>emerging</category>
+    </item>
     <item>
       <title>Pepe-School-Land Video to Grease Pencil 0.5.15 beta (convert 2D video into editable Grease Pencil strokes)</title>
       <link>https://olanlive.github.io/revue-animation/en/#2026-12-20-pepe-school-land-video-to-grease-pencil-0-5-15-beta-video-2d-convertie-en-traits-grease-pencil-editables</link>
@@ -1278,57 +1335,6 @@
       <category>mocap</category>
       <category>capture-video</category>
       <category>facial</category>
-    </item>
-    <item>
-      <title>Retarget 6.0.0 (CloudRig integration)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-28-retarget-6-0-0-integration-cloudrig</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-28-retarget-6-0-0-integration-cloudrig</guid>
-      <pubDate>Sat, 28 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Nov 28 release of this Expy Kit and AnimAide fork (GPL-3.0): convert any humanoid rig to CloudRig, non-destructive option, 'Stabilize' foot-slide fix, mirror and reverse actions, Daz Genesis 9 preset. Blender 5+.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>retargeting</category>
-      <category>rigging</category>
-      <category>cleanup</category>
-    </item>
-    <item>
-      <title>callable-lipsync (streaming voice → ARKit face)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-28-callable-lipsync-voix-visage-arkit-en-streaming</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-28-callable-lipsync-voix-visage-arkit-en-streaming</guid>
-      <pubDate>Sat, 28 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Published Nov 28 (Apache-2.0, weights included): a tiny model turning speech into FLAME parameters or 51 ARKit blendshapes, streaming with 160 ms lookahead, 36–95× realtime on one CPU thread, in Python or the browser. Trained on English.</description>
-      <category>open-source</category>
-      <category>lip-sync</category>
-      <category>facial</category>
-      <category>ia</category>
-      <category>local</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>likeness (face and hand capture in the browser)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-28-likeness-capture-visage-et-mains-dans-le-navigateur</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-28-likeness-capture-visage-et-mains-dans-le-navigateur</guid>
-      <pubDate>Sat, 28 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Created Nov 27 (MIT): markerless capture from webcam, video or screen share that outputs 52 ARKit blendshapes, head pose and 21 joints per hand, driving your VRM or any app over VMC or WebSocket.</description>
-      <category>open-source</category>
-      <category>mocap</category>
-      <category>facial</category>
-      <category>capture-video</category>
-      <category>vrm</category>
-      <category>web</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Rig Updater (migrate animations and weights to a new rig)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-28-rig-updater-migrer-anims-et-poids-vers-un-nouveau-rig</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-28-rig-updater-migrer-anims-et-poids-vers-un-nouveau-rig</guid>
-      <pubDate>Sat, 28 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Blender add-on (MIT) created Nov 13, updated Nov 27: three JSON rule files (deform, controls, scene) are enough to update actions, skin weights and scenes when your rig changes version.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>rigging</category>
-      <category>skinning</category>
-      <category>emerging</category>
     </item>
   </channel>
 </rss>

@@ -5,8 +5,84 @@
     <link>https://olanlive.github.io/revue-animation/en/</link>
     <description>Animation watch — open source software, Blender animation add-ons, rigging, mocap and video capture, 2D animation (Grease Pencil, OpenToonz, Krita…).</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:51:00 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:51:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-animation/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ActionMeshV2 (Meta: monocular video to animated 3D mesh or 3D Gaussians)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-23-actionmeshv2-meta-video-monoculaire-maillage-3d-anime-ou-3d-gaussians</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-23-actionmeshv2-meta-video-monoculaire-maillage-3d-anime-ou-3d-gaussians</guid>
+      <pubDate>Wed, 23 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Released Dec 22 by Meta Reality Labs &amp; UCL (FAIR non-commercial research license): generates animated 3D meshes or 3D Gaussians from long monocular videos and transfers live video motion onto your own custom 3D mesh, playable in Blender.</description>
+      <category>gratuit</category>
+      <category>ia</category>
+      <category>animation</category>
+      <category>mocap</category>
+      <category>capture-video</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>PoseCap (real-time markerless webcam/video mocap into Blender)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-23-posecap-mocap-sans-marqueurs-temps-reel-webcam-video-vers-blender</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-23-posecap-mocap-sans-marqueurs-temps-reel-webcam-video-vers-blender</guid>
+      <pubDate>Wed, 23 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Built with Corridor Digital (Apache-2.0, Blender 4.2+ on Windows): streams full-body markerless mocap from a webcam or video into Blender for live preview, retargeting and keyframe recording via MediaPipe Lite (CPU) or PEAR SMPL-X (body models separately licensed).</description>
+      <category>open-source</category>
+      <category>blender-addon</category>
+      <category>mocap</category>
+      <category>capture-video</category>
+      <category>retargeting</category>
+      <category>local</category>
+    </item>
+    <item>
+      <title>TalkAlive 0.3.2 (real-time 25 fps WebRTC lip-sync runtime in 3.4 GB VRAM)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-23-talkalive-0-3-2-runtime-lip-sync-webrtc-temps-reel-25-fps-sur-3-4-go-de-vram</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-23-talkalive-0-3-2-runtime-lip-sync-webrtc-temps-reel-25-fps-sur-3-4-go-de-vram</guid>
+      <pubDate>Wed, 23 Dec 2026 09:51:00 +0100</pubDate>
+      <description>v0.3.2 released Dec 22 (Apache-2.0): modular real-time digital human and lip-sync runtime (MuseTalk / Wav2Lip) running at 25 fps locally (~3.4 GB VRAM) over WebRTC, with 9-state emotion choreography, swappable LLM/TTS plugins and a zero-GPU browser demo.</description>
+      <category>open-source</category>
+      <category>lip-sync</category>
+      <category>facial</category>
+      <category>ia</category>
+      <category>local</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>photo2avatar (single photo to rigged Mixamo 3D avatar with 52 ARKit blendshapes &amp; visemes)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-23-photo2avatar-1-photo-avatar-3d-rigge-mixamo-52-blendshapes-arkit-et-visemes</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-23-photo2avatar-1-photo-avatar-3d-rigge-mixamo-52-blendshapes-arkit-et-visemes</guid>
+      <pubDate>Wed, 23 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Published Dec 20, updated Dec 23 (MIT, Colab notebook included): turns a single photo into a rigged, talking 3D avatar with a Mixamo skeleton, 52 ARKit blendshapes and Oculus visemes ready for facial animation and lip-sync (TalkingHead).</description>
+      <category>open-source</category>
+      <category>rigging</category>
+      <category>facial</category>
+      <category>lip-sync</category>
+      <category>shape-keys</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>VRM Cleanup Kit (Blender 5.x + Three-VRM cleanup scripts for VRM 1.0 skinning &amp; SpringBone)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-23-vrm-cleanup-kit-scripts-blender-5-x-three-vrm-pour-skinning-et-springbone-vrm-1-0</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-23-vrm-cleanup-kit-scripts-blender-5-x-three-vrm-pour-skinning-et-springbone-vrm-1-0</guid>
+      <pubDate>Wed, 23 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Published Dec 22, updated Dec 23 (MIT): Blender 5.x and Three-VRM toolkit automating weight audits, zero-bleed skinning, UV-seam anti-flaking and elastic SpringBone physics on auto-rigged VRM 1.0 avatars (Mixamo, Meshy, Tripo, VRoid).</description>
+      <category>open-source</category>
+      <category>blender</category>
+      <category>rigging</category>
+      <category>skinning</category>
+      <category>vrm</category>
+      <category>emerging</category>
+    </item>
+    <item>
+      <title>KawaiiPhysics 1.22.1 (secondary bone physics for hair &amp; cloth in Unreal Engine 5.9)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-23-kawaiiphysics-1-22-1-dynamique-d-os-secondaire-cheveux-vetements-pour-unreal-engine-5-9</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-23-kawaiiphysics-1-22-1-dynamique-d-os-secondaire-cheveux-vetements-pour-unreal-engine-5-9</guid>
+      <pubDate>Wed, 23 Dec 2026 09:51:00 +0100</pubDate>
+      <description>v1.22.1 released Dec 13 (MIT, spotted Dec 22): free secondary bone physics plugin (hair, skirts, accessories) for UE 5.3–5.9 AnimGraph, with improved wall/furniture collisions in 1.22 and a Root Bone preview crash fix.</description>
+      <category>open-source</category>
+      <category>unreal</category>
+      <category>rigging</category>
+      <category>animation</category>
+    </item>
     <item>
       <title>Kimodo Qwen3-0.6B Text Encoder (NVIDIA Kimodo text-to-motion under 1 GB VRAM, GLB retargeting)</title>
       <link>https://olanlive.github.io/revue-animation/en/#2026-12-21-kimodo-qwen3-0-6b-text-encoder-nvidia-kimodo-texte-anim-sous-1-go-de-vram-retarget-glb</link>
@@ -1260,81 +1336,6 @@
       <category>local</category>
       <category>retargeting</category>
       <category>emerging</category>
-    </item>
-    <item>
-      <title>talkinghead (one photo + one voice → real-time lip-synced face)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-30-talkinghead-une-photo-une-voix-visage-lip-synce-en-temps-reel</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-30-talkinghead-une-photo-une-voix-visage-lip-synce-en-temps-reel</guid>
-      <pubDate>Mon, 30 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Open lip-sync model (Apache-2.0, released late Nov) that animates one photo from a speech clip, in real time on a laptop, from a download of about 170 MB. Python CLI and an in-browser demo; trained on English and Nepali.</description>
-      <category>open-source</category>
-      <category>lip-sync</category>
-      <category>facial</category>
-      <category>ia</category>
-      <category>local</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Make It Alive 1.0.2 (a prompt → keyframes on the rig, local AI)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-30-make-it-alive-1-0-2-un-prompt-des-cles-sur-le-rig-ia-en-local</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-30-make-it-alive-1-0-2-un-prompt-des-cles-sur-le-rig-ia-en-local</guid>
-      <pubDate>Mon, 30 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Paid ($12, $9 until Dec 1): a Blender add-on where you type “do a backflip” and a small local LLM (Qwen3.5 via llama.cpp) writes real, editable keyframes on the rig. Humans, quadrupeds, vehicles; no fingers or faces. Windows only.</description>
-      <category>payant</category>
-      <category>blender-addon</category>
-      <category>animation</category>
-      <category>ia</category>
-      <category>local</category>
-      <category>keyframing</category>
-    </item>
-    <item>
-      <title>CS2 Rigs 0.5.0-alpha (71-control full-body rig)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-29-cs2-rigs-0-5-0-alpha-rig-complet-71-controleurs</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-29-cs2-rigs-0-5-0-alpha-rig-complet-71-controleurs</guid>
-      <pubDate>Sun, 29 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Blender 5.3 extension (MIT, Windows) released Nov 28: imports Counter-Strike 2 agents from your own game install and builds a 71-control rig (IK/FK, fingers, eye target, blink) with a Rig/Clip mode switch to chain the game's clips.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>rigging</category>
-      <category>ik-fk</category>
-      <category>game</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Pulse Sync 1.2.0 (animate to the beat)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-29-pulse-sync-1-2-0-animer-sur-le-rythme</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-29-pulse-sync-1-2-0-animer-sur-le-rythme</guid>
-      <pubDate>Sun, 29 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Blender 4.2+ add-on (GPL-3.0) published Nov 28, 1.2.0 on Nov 29: right-click any property and it reacts live to a BPM or a frequency band of an audio file, then you bake it all into real keyframes.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>keyframing</category>
-      <category>animation</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>Gacha Setup 3.9.2 (auto-rig and face rig for gacha characters)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-29-gacha-setup-3-9-2-auto-rig-et-facerig-de-persos-gacha</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-29-gacha-setup-3-9-2-auto-rig-et-facerig-de-persos-gacha</guid>
-      <pubDate>Sun, 29 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Blender 5.2+ add-on (GPL-3.0) that auto-rigs Genshin, Honkai… characters with face rig and shaders. The 3.9 series (Nov 18-28) unifies rig layers and settings, adds an animated mode for every game and a new face rig for HI3.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>rigging</category>
-      <category>auto-rig</category>
-      <category>facial</category>
-    </item>
-    <item>
-      <title>BlendCap 1.1 (multi-camera video mocap)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-28-blendcap-1-1-mocap-video-multi-camera</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-28-blendcap-1-1-mocap-video-multi-camera</guid>
-      <pubDate>Sat, 28 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Released Nov 27: this body, hands and face capture add-on from video now handles up to 4 cameras and several performers (one armature each), with rebuilt retargeting and a built-in updater. GPL-3.0 code on GitHub; ready-made build is paid.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>mocap</category>
-      <category>capture-video</category>
-      <category>facial</category>
     </item>
   </channel>
 </rss>

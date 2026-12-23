@@ -6090,5 +6090,129 @@
       "label_en": "GitHub — motion-capture topic, sorted by recently updated",
       "url": "https://github.com/topics/motion-capture?o=desc&s=updated"
     }
+  },
+  {
+    "date": "2026-12-23",
+    "name": "ActionMeshV2 (Meta : vidéo monoculaire → maillage 3D animé ou 3D Gaussians)",
+    "name_en": "ActionMeshV2 (Meta: monocular video to animated 3D mesh or 3D Gaussians)",
+    "summary": "Publié le 22 déc. par Meta Reality Labs et UCL (licence recherche non commerciale FAIR) : génère un maillage 3D ou des 3D Gaussians animés depuis une longue vidéo monoculaire et transfère le mouvement sur ton propre maillage, exploitable dans Blender.",
+    "summary_en": "Released Dec 22 by Meta Reality Labs & UCL (FAIR non-commercial research license): generates animated 3D meshes or 3D Gaussians from long monocular videos and transfers live video motion onto your own custom 3D mesh, playable in Blender.",
+    "url": "https://github.com/facebookresearch/ActionMeshV2",
+    "tags": [
+      "gratuit",
+      "ia",
+      "animation",
+      "mocap",
+      "capture-video",
+      "emerging"
+    ],
+    "source": {
+      "label": "Fil X — @NotInYourFeed",
+      "label_en": "X feed — @NotInYourFeed",
+      "url": "https://x.com/NotInYourFeed/status/2135484272064508393"
+    }
+  },
+  {
+    "date": "2026-12-23",
+    "name": "PoseCap (mocap sans marqueurs temps réel webcam/vidéo vers Blender)",
+    "name_en": "PoseCap (real-time markerless webcam/video mocap into Blender)",
+    "summary": "Conçu avec Corridor Digital (Apache-2.0, Blender 4.2+ sur Windows) : streame la mocap corps entier depuis webcam ou vidéo en temps réel dans Blender pour prévisualiser, retargeter et enregistrer des clés, via MediaPipe Lite (CPU) ou PEAR SMPL-X (modèles sous licence séparée).",
+    "summary_en": "Built with Corridor Digital (Apache-2.0, Blender 4.2+ on Windows): streams full-body markerless mocap from a webcam or video into Blender for live preview, retargeting and keyframe recording via MediaPipe Lite (CPU) or PEAR SMPL-X (body models separately licensed).",
+    "url": "https://github.com/CorridorTech/PoseCap",
+    "tags": [
+      "open-source",
+      "blender-addon",
+      "mocap",
+      "capture-video",
+      "retargeting",
+      "local"
+    ],
+    "source": {
+      "label": "Fil X — @cutetoxicguy",
+      "label_en": "X feed — @cutetoxicguy",
+      "url": "https://x.com/cutetoxicguy/status/2135639044985852144"
+    }
+  },
+  {
+    "date": "2026-12-23",
+    "name": "TalkAlive 0.3.2 (runtime lip-sync WebRTC temps réel 25 fps sur 3,4 Go de VRAM)",
+    "name_en": "TalkAlive 0.3.2 (real-time 25 fps WebRTC lip-sync runtime in 3.4 GB VRAM)",
+    "summary": "Version 0.3.2 du 22 déc. (Apache-2.0) : runtime modulaire d'humains numériques et lip-sync (MuseTalk / Wav2Lip) à 25 fps en local (~3,4 Go VRAM) via WebRTC, avec chorégraphie d'émotions à 9 états, plugins LLM/TTS interchangeables et démo navigateur sans GPU.",
+    "summary_en": "v0.3.2 released Dec 22 (Apache-2.0): modular real-time digital human and lip-sync runtime (MuseTalk / Wav2Lip) running at 25 fps locally (~3.4 GB VRAM) over WebRTC, with 9-state emotion choreography, swappable LLM/TTS plugins and a zero-GPU browser demo.",
+    "url": "https://github.com/dingguoliang8-eng/TalkAlive",
+    "tags": [
+      "open-source",
+      "lip-sync",
+      "facial",
+      "ia",
+      "local",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — topic lip-sync, trié par mise à jour",
+      "label_en": "GitHub — lip-sync topic, sorted by recently updated",
+      "url": "https://github.com/topics/lip-sync?o=desc&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-23",
+    "name": "photo2avatar (1 photo → avatar 3D riggé Mixamo, 52 blendshapes ARKit et visèmes)",
+    "name_en": "photo2avatar (single photo to rigged Mixamo 3D avatar with 52 ARKit blendshapes & visemes)",
+    "summary": "Publié le 20 déc., mis à jour le 23 déc. (MIT, notebook Colab inclus) : transforme une seule photo en avatar 3D riggé prêt à parler avec squelette Mixamo, 52 blendshapes ARKit et visèmes Oculus pour l'animation faciale et le lip-sync (TalkingHead).",
+    "summary_en": "Published Dec 20, updated Dec 23 (MIT, Colab notebook included): turns a single photo into a rigged, talking 3D avatar with a Mixamo skeleton, 52 ARKit blendshapes and Oculus visemes ready for facial animation and lip-sync (TalkingHead).",
+    "url": "https://github.com/cigdem-gokdas/photo2avatar",
+    "tags": [
+      "open-source",
+      "rigging",
+      "facial",
+      "lip-sync",
+      "shape-keys",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — topic lip-sync, trié par mise à jour",
+      "label_en": "GitHub — lip-sync topic, sorted by recently updated",
+      "url": "https://github.com/topics/lip-sync?o=desc&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-23",
+    "name": "VRM Cleanup Kit (scripts Blender 5.x + Three-VRM pour skinning et SpringBone VRM 1.0)",
+    "name_en": "VRM Cleanup Kit (Blender 5.x + Three-VRM cleanup scripts for VRM 1.0 skinning & SpringBone)",
+    "summary": "Publié le 22 déc., mis à jour le 23 déc. (MIT) : boîte à outils Blender 5.x et Three-VRM qui automatise l'audit des poids, le skinning sans bavures, la correction des coutures UV et les réglages SpringBone élastiques sur avatars VRM 1.0 auto-riggés (Mixamo, Meshy, Tripo, VRoid).",
+    "summary_en": "Published Dec 22, updated Dec 23 (MIT): Blender 5.x and Three-VRM toolkit automating weight audits, zero-bleed skinning, UV-seam anti-flaking and elastic SpringBone physics on auto-rigged VRM 1.0 avatars (Mixamo, Meshy, Tripo, VRoid).",
+    "url": "https://github.com/icarussgames/vrm-cleanup-kit",
+    "tags": [
+      "open-source",
+      "blender",
+      "rigging",
+      "skinning",
+      "vrm",
+      "emerging"
+    ],
+    "source": {
+      "label": "GitHub — topic rigging, trié par mise à jour",
+      "label_en": "GitHub — rigging topic, sorted by recently updated",
+      "url": "https://github.com/topics/rigging?o=desc&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-23",
+    "name": "KawaiiPhysics 1.22.1 (dynamique d'os secondaire cheveux/vêtements pour Unreal Engine 5.9)",
+    "name_en": "KawaiiPhysics 1.22.1 (secondary bone physics for hair & cloth in Unreal Engine 5.9)",
+    "summary": "Version 1.22.1 du 13 déc. (MIT, repéré le 22 déc.) : plugin gratuit d'animation secondaire d'os (cheveux, jupes, accessoires) pour AnimGraph UE 5.3–5.9, avec meilleure gestion des collisions murs/meubles dans la 1.22 et correctif de crash sur Root Bone en prévisualisation.",
+    "summary_en": "v1.22.1 released Dec 13 (MIT, spotted Dec 22): free secondary bone physics plugin (hair, skirts, accessories) for UE 5.3–5.9 AnimGraph, with improved wall/furniture collisions in 1.22 and a Root Bone preview crash fix.",
+    "url": "https://github.com/pafuhana1213/KawaiiPhysics",
+    "tags": [
+      "open-source",
+      "unreal",
+      "rigging",
+      "animation"
+    ],
+    "source": {
+      "label": "ModelingTechNote — KawaiiPhysics 1.22",
+      "label_en": "ModelingTechNote — KawaiiPhysics 1.22",
+      "url": "https://modelingtechnote.com/2026/12/22/kawaiiphysics-1-22/"
+    }
   }
 ]

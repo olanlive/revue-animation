@@ -5,8 +5,69 @@
     <link>https://olanlive.github.io/revue-animation/en/</link>
     <description>Animation watch — open source software, Blender animation add-ons, rigging, mocap and video capture, 2D animation (Grease Pencil, OpenToonz, Krita…).</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:51:00 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:51:00 +0100</lastBuildDate>
     <atom:link href="https://olanlive.github.io/revue-animation/en/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>HY Motion Studio (local text/video-to-3D animation via ComfyUI, Blender &amp; Cascadeur)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-25-hy-motion-studio-texte-ou-video-anim-3d-locale-via-comfyui-blender-et-cascadeur</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-25-hy-motion-studio-texte-ou-video-anim-3d-locale-via-comfyui-blender-et-cascadeur</guid>
+      <pubDate>Fri, 25 Dec 2026 09:51:00 +0100</pubDate>
+      <description>v1.0.0 released Sep 23 (spotted Dec 24): GPL-3.0 Windows desktop app driving Tencent HY-Motion 1.0 (text-to-motion) and GVHMR (video mocap) via local ComfyUI, retargeting in Blender (Mixamo/UE/Biped) with hand-off to Blender, Cascadeur or Unity. AI weights are non-commercial.</description>
+      <category>open-source</category>
+      <category>ia</category>
+      <category>mocap</category>
+      <category>capture-video</category>
+      <category>retargeting</category>
+      <category>comfyui</category>
+      <category>blender</category>
+      <category>local</category>
+    </item>
+    <item>
+      <title>AndroidMoCap 0.4.0 (Android facial mocap streamed live to Blender and Unity)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-25-androidmocap-0-4-0-mocap-faciale-sur-android-streamee-en-direct-vers-blender-et-unity</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-25-androidmocap-0-4-0-mocap-faciale-sur-android-streamee-en-direct-vers-blender-et-unity</guid>
+      <pubDate>Fri, 25 Dec 2026 09:51:00 +0100</pubDate>
+      <description>v0.4.0 released Dec 24 (PolyForm Shield 1.0.0, source-available, non-OSI): cloud-free Android facial mocap streaming blendshapes over LAN to Blender, Unity, VBridger or VTube Studio. Adds calibration-free winks, puffed cheeks &amp; tongue tracking, ~half the CPU load, 30 fps.</description>
+      <category>gratuit</category>
+      <category>mocap</category>
+      <category>facial</category>
+      <category>blender</category>
+      <category>local</category>
+    </item>
+    <item>
+      <title>Rumba 3.0 (procedural node-based Rumba Rig and Unreal LiveLink for 3D animation)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-25-rumba-3-0-rigging-procedural-nodal-rumba-rig-et-unreal-livelink-pour-l-animation-3d</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-25-rumba-3-0-rigging-procedural-nodal-rumba-rig-et-unreal-livelink-pour-l-animation-3d</guid>
+      <pubDate>Fri, 25 Dec 2026 09:51:00 +0100</pubDate>
+      <description>v3.0 covered Dec 24 (rental €200/yr Freelance, €1,000/yr Studio; free non-commercial Enthusiast/Edu): Mercenaries Engineering's Maya-compatible animation tool adds Rumba Rig (node-based modular rigging, layered skinning, RBF/Delta Mush) plus a beta real-time Unreal LiveLink.</description>
+      <category>payant</category>
+      <category>rigging</category>
+      <category>animation</category>
+      <category>unreal</category>
+      <category>maya</category>
+    </item>
+    <item>
+      <title>Lazy Path (edit animation motion paths and speed directly in Blender's 3D viewport)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-25-lazy-path-edition-de-trajectoires-et-vitesse-d-animation-dans-le-viewport-3d-blender</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-25-lazy-path-edition-de-trajectoires-et-vitesse-d-animation-dans-le-viewport-3d-blender</guid>
+      <pubDate>Fri, 25 Dec 2026 09:51:00 +0100</pubDate>
+      <description>Released Dec 16 ($39, GPL, Blender 4.2–5.3, spotted Dec 23): MeiU's Blender add-on lets you drag motion paths, timing and speed (m/s, Speed Ghosts, 30 easing presets) right in the 3D viewport with live updates to native F-curves and no baking required.</description>
+      <category>payant</category>
+      <category>blender-addon</category>
+      <category>animation</category>
+    </item>
+    <item>
+      <title>Shape Key Smoother 1.5 (volume-preserving shape key smoothing in Blender)</title>
+      <link>https://olanlive.github.io/revue-animation/en/#2026-12-25-shape-key-smoother-1-5-lissage-de-shape-keys-sans-perte-de-volume-dans-blender</link>
+      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-25-shape-key-smoother-1-5-lissage-de-shape-keys-sans-perte-de-volume-dans-blender</guid>
+      <pubDate>Fri, 25 Dec 2026 09:51:00 +0100</pubDate>
+      <description>v1.5 covered Dec 24 ($10, GPL, Blender 3.6–5.3): Mizzauro's add-on smooths shape keys while preserving Basis volume and shape (with detail recovery), great for facial expressions. v1.5 fixes a bug on objects with drivers.</description>
+      <category>payant</category>
+      <category>blender-addon</category>
+      <category>shape-keys</category>
+      <category>facial</category>
+      <category>rigging</category>
+    </item>
     <item>
       <title>ActionMeshV2 (Meta: monocular video to animated 3D mesh or 3D Gaussians)</title>
       <link>https://olanlive.github.io/revue-animation/en/#2026-12-23-actionmeshv2-meta-video-monoculaire-maillage-3d-anime-ou-3d-gaussians</link>
@@ -1269,73 +1330,6 @@
       <category>retargeting</category>
       <category>vrm</category>
       <category>mmd</category>
-    </item>
-    <item>
-      <title>PIX 3D Tracking Realtime 0.1.0 (webcam → shape keys and hands in Blender)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-12-01-pix-3d-tracking-realtime-0-1-0-webcam-shape-keys-et-mains-dans-blender</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-01-pix-3d-tracking-realtime-0-1-0-webcam-shape-keys-et-mains-dans-blender</guid>
-      <pubDate>Tue, 01 Dec 2026 09:51:00 +0100</pubDate>
-      <description>Released Nov 30 (MIT): a MediaPipe tracker reads face and hands from your webcam, smooths the signal and sends it over UDP to a Blender add-on that live-drives your character's shape keys (jaw, eyes, brows, mouth) and finger bones.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>mocap</category>
-      <category>facial</category>
-      <category>shape-keys</category>
-      <category>webcam</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>RoAnime (video → Roblox R6 animation in the browser)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-12-01-roanime-video-animation-roblox-r6-dans-le-navigateur</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-12-01-roanime-video-animation-roblox-r6-dans-le-navigateur</guid>
-      <pubDate>Tue, 01 Dec 2026 09:51:00 +0100</pubDate>
-      <description>Published Nov 30 (MIT): drop in a video, MediaPipe captures it locally in the browser and a solver retargets it onto Roblox's R6 rig; polish it on a timeline, then export to Roblox Studio. Optional BVH import (GVHMR/ExMR via RGBMocap).</description>
-      <category>open-source</category>
-      <category>mocap</category>
-      <category>capture-video</category>
-      <category>retargeting</category>
-      <category>web</category>
-      <category>game</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>BlenderGameRig 1.8.2 (Rigify for games, bone hierarchy kept intact)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-30-blendergamerig-1-8-2-rigify-pour-le-jeu-hierarchie-d-os-intacte</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-30-blendergamerig-1-8-2-rigify-pour-le-jeu-hierarchie-d-os-intacte</guid>
-      <pubDate>Mon, 30 Nov 2026 09:51:00 +0100</pubDate>
-      <description>A Rigify fork (GPL-3.0) built for games: it generates an IK/FK rig without adding deform bones or touching the original bone names and hierarchy. The 1.8 series (Nov 27) supports Blender 5.3 and restores actions/NLA when you regenerate the rig.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>rigging</category>
-      <category>rigify</category>
-      <category>ik-fk</category>
-      <category>game</category>
-    </item>
-    <item>
-      <title>Bob's Rig 0.2.1 (animation controls around your game skeleton)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-30-bob-s-rig-0-2-1-controles-d-anim-autour-du-squelette-de-jeu</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-30-bob-s-rig-0-2-1-controles-d-anim-autour-du-squelette-de-jeu</guid>
-      <pubDate>Mon, 30 Nov 2026 09:51:00 +0100</pubDate>
-      <description>Free Blender 5.2+ extension (GPL-3.0, Nov 28) that builds animation controls around your existing skeleton: arm/leg IK with stretch, automatic foot and toe floor contact, an Animation Offset mode, then a bake back onto the original game skeleton.</description>
-      <category>open-source</category>
-      <category>blender-addon</category>
-      <category>rigging</category>
-      <category>ik-fk</category>
-      <category>game</category>
-      <category>emerging</category>
-    </item>
-    <item>
-      <title>RGB MoCap for Mac (local video mocap on Apple Silicon)</title>
-      <link>https://olanlive.github.io/revue-animation/en/#2026-11-30-rgb-mocap-for-mac-mocap-video-locale-sur-apple-silicon</link>
-      <guid isPermaLink="true">https://olanlive.github.io/revue-animation/en/#2026-11-30-rgb-mocap-for-mac-mocap-video-locale-sur-apple-silicon</guid>
-      <pubDate>Mon, 30 Nov 2026 09:51:00 +0100</pubDate>
-      <description>macOS port of RGB MoCap (already covered Oct 28), MIT-licensed, model weights under their own licenses: video → 3D animation with GVHMR on Metal, no CUDA or cloud, hands, feet, multi-person, FBX/BVH/.blend export and bone streaming to Blender. Updated Nov 30.</description>
-      <category>open-source</category>
-      <category>mocap</category>
-      <category>capture-video</category>
-      <category>local</category>
-      <category>retargeting</category>
-      <category>emerging</category>
     </item>
   </channel>
 </rss>

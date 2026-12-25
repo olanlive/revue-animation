@@ -6214,5 +6214,106 @@
       "label_en": "ModelingTechNote — KawaiiPhysics 1.22",
       "url": "https://modelingtechnote.com/2026/12/22/kawaiiphysics-1-22/"
     }
+  },
+  {
+    "date": "2026-12-25",
+    "name": "HY Motion Studio (texte ou vidéo → anim 3D locale via ComfyUI, Blender et Cascadeur)",
+    "name_en": "HY Motion Studio (local text/video-to-3D animation via ComfyUI, Blender & Cascadeur)",
+    "summary": "Sorti le 23 sept. (v1.0.0, repéré le 24 déc.) : appli Windows GPL-3.0 qui pilote Tencent HY-Motion 1.0 (texte → anim) et GVHMR (mocap vidéo) via ComfyUI local, retargette via Blender (Mixamo/UE/Biped) et exporte vers Blender, Cascadeur ou Unity. Poids IA non commerciaux.",
+    "summary_en": "v1.0.0 released Sep 23 (spotted Dec 24): GPL-3.0 Windows desktop app driving Tencent HY-Motion 1.0 (text-to-motion) and GVHMR (video mocap) via local ComfyUI, retargeting in Blender (Mixamo/UE/Biped) with hand-off to Blender, Cascadeur or Unity. AI weights are non-commercial.",
+    "url": "https://github.com/wa-ys/HY-Motion-Pipeline",
+    "tags": [
+      "open-source",
+      "ia",
+      "mocap",
+      "capture-video",
+      "retargeting",
+      "comfyui",
+      "blender",
+      "local"
+    ],
+    "source": {
+      "label": "Fil X — @cutetoxicguy",
+      "label_en": "X feed — @cutetoxicguy",
+      "url": "https://x.com/cutetoxicguy/status/2135888195489591703"
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "name": "AndroidMoCap 0.4.0 (mocap faciale sur Android streamée en direct vers Blender et Unity)",
+    "name_en": "AndroidMoCap 0.4.0 (Android facial mocap streamed live to Blender and Unity)",
+    "summary": "Version 0.4.0 du 24 déc. (PolyForm Shield 1.0.0, source dispo mais non-OSI) : mocap faciale Android sans cloud streamant les blendshapes en réseau local vers Blender, Unity, VBridger ou VTube Studio. Clins d'œil, joues et langue sans calibration, 2× moins de CPU.",
+    "summary_en": "v0.4.0 released Dec 24 (PolyForm Shield 1.0.0, source-available, non-OSI): cloud-free Android facial mocap streaming blendshapes over LAN to Blender, Unity, VBridger or VTube Studio. Adds calibration-free winks, puffed cheeks & tongue tracking, ~half the CPU load, 30 fps.",
+    "url": "https://github.com/guyiome/AndroidMoCap",
+    "tags": [
+      "gratuit",
+      "mocap",
+      "facial",
+      "blender",
+      "local"
+    ],
+    "source": {
+      "label": "GitHub — topic motion-capture, trié par mise à jour",
+      "label_en": "GitHub — motion-capture topic, sorted by recently updated",
+      "url": "https://github.com/topics/motion-capture?o=desc&s=updated"
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "name": "Rumba 3.0 (rigging procédural nodal Rumba Rig et Unreal LiveLink pour l'animation 3D)",
+    "name_en": "Rumba 3.0 (procedural node-based Rumba Rig and Unreal LiveLink for 3D animation)",
+    "summary": "Version 3.0 couverte le 24 déc. (location 200 €/an Freelance, 1 000 €/an Studio ; gratuit non commercial) : le logiciel d'animation de Mercenaries Engineering ajoute Rumba Rig (rigging nodal, skinning en calques, RBF/Delta Mush) et un Unreal LiveLink bêta en temps réel.",
+    "summary_en": "v3.0 covered Dec 24 (rental €200/yr Freelance, €1,000/yr Studio; free non-commercial Enthusiast/Edu): Mercenaries Engineering's Maya-compatible animation tool adds Rumba Rig (node-based modular rigging, layered skinning, RBF/Delta Mush) plus a beta real-time Unreal LiveLink.",
+    "url": "https://rumba-animation.com/",
+    "tags": [
+      "payant",
+      "rigging",
+      "animation",
+      "unreal",
+      "maya"
+    ],
+    "source": {
+      "label": "CG Channel — Rumba 3.0",
+      "label_en": "CG Channel — Rumba 3.0",
+      "url": "https://www.cgchannel.com/2026/12/mercenaries-engineering-adds-character-rigging-to-rumba-3-0/"
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "name": "Lazy Path (édition de trajectoires et vitesse d'animation dans le viewport 3D Blender)",
+    "name_en": "Lazy Path (edit animation motion paths and speed directly in Blender's 3D viewport)",
+    "summary": "Sorti le 16 déc. (39 $, GPL, Blender 4.2–5.3, repéré le 23 déc.) : add-on de MeiU pour manipuler directement en 3D les trajectoires, le timing et la vitesse (m/s, Speed Ghosts, 30 presets d'easing) avec mise à jour en direct des F-curves natives, sans bake.",
+    "summary_en": "Released Dec 16 ($39, GPL, Blender 4.2–5.3, spotted Dec 23): MeiU's Blender add-on lets you drag motion paths, timing and speed (m/s, Speed Ghosts, 30 easing presets) right in the 3D viewport with live updates to native F-curves and no baking required.",
+    "url": "https://superhivemarket.com/products/path",
+    "tags": [
+      "payant",
+      "blender-addon",
+      "animation"
+    ],
+    "source": {
+      "label": "ModelingTechNote — Lazy Path",
+      "label_en": "ModelingTechNote — Lazy Path",
+      "url": "https://modelingtechnote.com/2026/12/23/lazy-path/"
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "name": "Shape Key Smoother 1.5 (lissage de shape keys sans perte de volume dans Blender)",
+    "name_en": "Shape Key Smoother 1.5 (volume-preserving shape key smoothing in Blender)",
+    "summary": "Version 1.5 couverte le 24 déc. (10 $, GPL, Blender 3.6–5.3) : add-on de Mizzauro qui lisse les shape keys en préservant le volume et la forme du Basis (avec restauration de détails), idéal pour les expressions faciales. La 1.5 corrige un bug sur les objets avec drivers.",
+    "summary_en": "v1.5 covered Dec 24 ($10, GPL, Blender 3.6–5.3): Mizzauro's add-on smooths shape keys while preserving Basis volume and shape (with detail recovery), great for facial expressions. v1.5 fixes a bug on objects with drivers.",
+    "url": "https://superhivemarket.com/products/shape-key-smoother",
+    "tags": [
+      "payant",
+      "blender-addon",
+      "shape-keys",
+      "facial",
+      "rigging"
+    ],
+    "source": {
+      "label": "ModelingTechNote — Shape Key Smoother",
+      "label_en": "ModelingTechNote — Shape Key Smoother",
+      "url": "https://modelingtechnote.com/2026/12/24/shape-key-smoother/"
+    }
   }
 ]
